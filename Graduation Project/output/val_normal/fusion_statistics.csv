@@ -1,0 +1,2 @@
+﻿dataset,standard_event_count,fused_event_count,compression_ratio,multi_source_fused_count,attack_fused_count_for_evaluation,normal_fused_count_for_evaluation,avg_fusion_confidence
+val_normal,289,274,0.9481,1,0,274,0.2199

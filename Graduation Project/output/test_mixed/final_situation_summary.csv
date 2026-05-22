@@ -1,0 +1,2 @@
+﻿dataset,rule_chain_count,gnn_candidate_chain_count,final_chain_count,high_risk_count,medium_risk_count,low_risk_count,overall_risk_score,overall_risk_level,top_attack_types,top_assets,top_src_ips,attack_chain_count_for_evaluation,normal_chain_count_for_evaluation
+test_mixed,101,2,30,14,10,6,0.8239,高危,"SMB_MULTI_STEP,SSH_BRUTE_FORCE,UNKNOWN_OR_COMPLEX,WEB_SQLI_RCE","Web服务器,Windows7漏洞主机,办公终端,安全网关,数据库服务器","103.45.67.89,156.245.88.23,185.199.108.153,192.168.83.101,192.168.83.118,192.168.83.123,192.168.83.126,192.168.83.132,192.168.83.147,192.168.83.148,...",29,1

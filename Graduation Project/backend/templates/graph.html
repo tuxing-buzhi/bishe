@@ -1,0 +1,149 @@
+{% extends "base.html" %}
+
+{% block title %}攻击链图谱{% endblock %}
+
+{% block head %}
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
+{% endblock %}
+
+{% block content %}
+<div class="row g-4">
+
+    <div class="col-12">
+        <div class="card p-4">
+            <div class="d-flex justify-content-between align-items-center flex-wrap gap-2">
+                <div>
+                    <h3 class="mb-2">攻击链关联图谱</h3>
+                    <p class="text-muted mb-0">
+                        以攻击源、攻击链、攻击类型、目标资产、攻击阶段和风险等级为节点，展示最终攻击链关联关系。
+                    </p>
+                </div>
+
+                <a href="{{ url_for('results_page') }}" class="btn btn-outline-dark">
+                    返回结果评估
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card p-4">
+            <h5 class="card-title">攻击链选择</h5>
+            <p class="text-muted">
+                默认展示风险最高的前 10 条攻击链，也可以选择单条攻击链查看。
+            </p>
+
+            <select id="chainSelect" class="form-select">
+                <option value="">展示 Top 10 攻击链</option>
+                {% for chain in chains %}
+                <option value="{{ chain.final_chain_id }}">
+                    {{ chain.final_chain_id }} - {{ chain.attack_type }} - {{ chain.risk_level }}
+                </option>
+                {% endfor %}
+            </select>
+
+            <button id="btnReloadGraph" class="btn btn-primary w-100 mt-3">
+                刷新图谱
+            </button>
+
+            <div class="mt-4">
+                <h6 class="fw-bold">图谱说明</h6>
+                <ul class="text-muted small mb-0">
+                    <li>攻击源节点表示可疑源 IP。</li>
+                    <li>资产节点表示受影响资产。</li>
+                    <li>攻击阶段节点展示攻击链过程。</li>
+                    <li>风险节点展示最终风险等级。</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-9">
+        <div id="attackGraph" class="graph-box"></div>
+    </div>
+
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+const graphDom = document.getElementById("attackGraph");
+const graphChart = echarts.init(graphDom);
+
+async function loadGraph() {
+    const chainId = document.getElementById("chainSelect").value;
+    let url = "/api/graph";
+
+    if (chainId) {
+        url += "?chain_id=" + encodeURIComponent(chainId);
+    }
+
+    const response = await fetch(url);
+    const data = await response.json();
+
+    if (!data.nodes || data.nodes.length === 0) {
+        graphChart.setOption({
+            title: {
+                text: "暂无攻击链图谱数据",
+                left: "center",
+                top: "center",
+                textStyle: {
+                    color: "#999",
+                    fontSize: 20
+                }
+            }
+        });
+        return;
+    }
+
+    graphChart.setOption({
+        tooltip: {},
+        legend: [{
+            data: data.categories.map(c => c.name),
+            bottom: 10
+        }],
+        series: [
+            {
+                type: "graph",
+                layout: "force",
+                roam: true,
+                draggable: true,
+                categories: data.categories,
+                data: data.nodes,
+                links: data.links,
+                label: {
+                    show: true,
+                    fontSize: 12
+                },
+                edgeLabel: {
+                    fontSize: 11
+                },
+                force: {
+                    repulsion: 420,
+                    edgeLength: 140,
+                    gravity: 0.08
+                },
+                lineStyle: {
+                    opacity: 0.8,
+                    width: 1.5,
+                    curveness: 0.15
+                },
+                emphasis: {
+                    focus: "adjacency",
+                    lineStyle: {
+                        width: 3
+                    }
+                }
+            }
+        ]
+    });
+}
+
+document.getElementById("btnReloadGraph").addEventListener("click", loadGraph);
+document.getElementById("chainSelect").addEventListener("change", loadGraph);
+
+window.addEventListener("resize", () => graphChart.resize());
+
+loadGraph();
+</script>
+{% endblock %}

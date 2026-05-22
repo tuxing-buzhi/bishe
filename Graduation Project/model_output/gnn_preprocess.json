@@ -1,0 +1,58 @@
+{
+  "vocab": {
+    "sources": {
+      "values": [
+        "firewall",
+        "host",
+        "ids"
+      ],
+      "unk": "sources__UNK"
+    },
+    "protocols": {
+      "values": [
+        "LOCAL",
+        "TCP"
+      ],
+      "unk": "protocols__UNK"
+    },
+    "event_types": {
+      "values": [
+        "connection",
+        "low_risk_alert",
+        "normal_process"
+      ],
+      "unk": "event_types__UNK"
+    },
+    "attack_stages": {
+      "values": [
+        "Normal"
+      ],
+      "unk": "attack_stages__UNK"
+    }
+  },
+  "stats": {
+    "event_count": {
+      "mean": 1.1220159151193634,
+      "std": 0.3869117615825469
+    },
+    "max_severity": {
+      "mean": 1.0,
+      "std": 1.0
+    },
+    "avg_severity": {
+      "mean": 1.0,
+      "std": 1.0
+    },
+    "max_asset_importance": {
+      "mean": 4.184792219274978,
+      "std": 1.1803623360644748
+    },
+    "fusion_confidence": {
+      "mean": 0.22352245800176831,
+      "std": 0.022833477005987698
+    }
+  },
+  "input_dim": 18,
+  "hidden_dim": 64,
+  "embed_dim": 32
+}

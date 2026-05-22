@@ -1,0 +1,383 @@
+{% extends "base.html" %}
+
+{% block title %}关联结果与评估{% endblock %}
+
+{% block head %}
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
+{% endblock %}
+
+{% block content %}
+<div class="row g-4">
+
+    <div class="col-12">
+        <div class="card p-4">
+            <div class="d-flex justify-content-between align-items-center flex-wrap gap-2">
+                <div>
+                    <h3 class="mb-2">关联结果与参数评估</h3>
+                    <p class="text-muted mb-0">
+                        展示规则关联、GNN 异常检测与最终融合后的攻击链实例、风险等级和态势评估参数。
+                    </p>
+                </div>
+
+                <a href="{{ url_for('graph_page') }}" class="btn btn-outline-primary">
+                    查看攻击链图谱
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card metric-card p-4 text-center">
+            <div class="metric-label">整体风险等级</div>
+            <div class="metric-value risk-level-text">
+                {{ summary.overall_risk_level if summary.exists else "暂无" }}
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card metric-card p-4 text-center">
+            <div class="metric-label">整体风险分数</div>
+            <div class="metric-value">
+                {{ summary.overall_risk_score if summary.exists else "0" }}
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card metric-card p-4 text-center">
+            <div class="metric-label">最终攻击链数量</div>
+            <div class="metric-value">
+                {{ summary.final_chain_count }}
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card metric-card p-4 text-center">
+            <div class="metric-label">高危攻击链数量</div>
+            <div class="metric-value text-danger">
+                {{ summary.high_risk_count }}
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card p-4">
+            <h5 class="card-title">风险等级分布</h5>
+            <div id="riskChart" style="height: 380px;"></div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card p-4">
+            <h5 class="card-title">规则 / GNN 来源分布</h5>
+            <div id="methodChart" style="height: 380px;"></div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card p-4">
+            <h5 class="card-title">攻击类型分布</h5>
+            <div id="attackTypeChart" style="height: 380px;"></div>
+        </div>
+    </div>
+
+    <div class="col-md-6">
+        <div class="card p-4">
+            <h5 class="card-title">受影响资产 Top 10</h5>
+            <div id="assetChart" style="height: 360px;"></div>
+        </div>
+    </div>
+
+    <div class="col-md-6">
+        <div class="card p-4">
+            <h5 class="card-title">攻击源 IP Top 10</h5>
+            <div id="srcIpChart" style="height: 360px;"></div>
+        </div>
+    </div>
+
+    <div class="col-12">
+        <div class="card p-4">
+            <h5 class="card-title mb-3">最终攻击链实例</h5>
+
+            {% if chains %}
+            <div class="table-wrapper">
+                <table class="table table-hover align-middle table-sm">
+                    <thead>
+                    <tr>
+                        <th>攻击链编号</th>
+                        <th>来源</th>
+                        <th>攻击类型</th>
+                        <th>攻击源</th>
+                        <th>目标 IP</th>
+                        <th>资产</th>
+                        <th>攻击阶段</th>
+                        <th>风险分数</th>
+                        <th>风险等级</th>
+                    </tr>
+                    </thead>
+                    <tbody>
+                    {% for chain in chains %}
+                    <tr>
+                        <td>{{ chain.final_chain_id }}</td>
+                        <td>
+                            {% if chain.source_method == "规则关联" %}
+                            <span class="badge bg-primary">规则关联</span>
+                            {% elif chain.source_method == "GNN模型" %}
+                            <span class="badge bg-success">GNN模型</span>
+                            {% else %}
+                            <span class="badge bg-secondary">{{ chain.source_method }}</span>
+                            {% endif %}
+                        </td>
+                        <td>{{ chain.attack_type }}</td>
+                        <td><small>{{ chain.src_ips }}</small></td>
+                        <td><small>{{ chain.dst_ips }}</small></td>
+                        <td><small>{{ chain.asset_ids }}</small></td>
+                        <td><small>{{ chain.attack_stages }}</small></td>
+                        <td>{{ chain.risk_score }}</td>
+                        <td>
+                            {% if chain.risk_level == "高危" %}
+                            <span class="badge bg-danger">高危</span>
+                            {% elif chain.risk_level == "中危" %}
+                            <span class="badge bg-warning text-dark">中危</span>
+                            {% else %}
+                            <span class="badge bg-success">低危</span>
+                            {% endif %}
+                        </td>
+                    </tr>
+                    {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+            {% else %}
+            <div class="alert alert-warning mb-0">
+                暂无最终攻击链结果，请先在首页点击“生成数据”和“开始分析”。
+            </div>
+            {% endif %}
+        </div>
+    </div>
+
+    <div class="col-12">
+        <div class="card p-4">
+            <div class="d-flex justify-content-between align-items-center flex-wrap gap-2">
+                <div>
+                    <h5 class="card-title mb-1">参数说明</h5>
+                    <p class="text-muted mb-0">
+                        该部分说明结果表中主要参数含义。
+                    </p>
+                </div>
+
+                <button class="btn btn-outline-secondary btn-sm"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#paramHelpCollapse">
+                    展开 / 收起
+                </button>
+            </div>
+
+            <div class="collapse mt-4" id="paramHelpCollapse">
+                <div class="table-wrapper">
+                    <table class="table table-bordered align-middle">
+                        <thead>
+                        <tr>
+                            <th>参数</th>
+                            <th>含义</th>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td>source_method</td>
+                            <td>攻击链来源，规则关联表示由规则库识别，GNN模型表示由图神经网络异常检测发现。</td>
+                        </tr>
+                        <tr>
+                            <td>risk_score</td>
+                            <td>风险评分，综合攻击链阶段完整度、事件严重程度、资产重要度和异常检测结果计算得到。</td>
+                        </tr>
+                        <tr>
+                            <td>risk_level</td>
+                            <td>风险等级，分为高危、中危、低危。</td>
+                        </tr>
+                        <tr>
+                            <td>attack_stages</td>
+                            <td>攻击链涉及的攻击阶段，参考 ATT&CK 战术阶段思想进行简化表示。</td>
+                        </tr>
+                        <tr>
+                            <td>未知或复杂攻击</td>
+                            <td>表示由 GNN 异常检测发现的规则未覆盖候选攻击链。</td>
+                        </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+const distributions = {{ distributions | safe }};
+
+function wrapLegendText(name) {
+    const maxLength = 7;
+
+    if (!name || name.length <= maxLength) {
+        return name;
+    }
+
+    let result = "";
+    for (let i = 0; i < name.length; i += maxLength) {
+        result += name.slice(i, i + maxLength);
+        if (i + maxLength < name.length) {
+            result += "\n";
+        }
+    }
+
+    return result;
+}
+
+function renderPieChart(domId, title, data, options = {}) {
+    const chart = echarts.init(document.getElementById(domId));
+
+    const center = options.center || ['50%', '38%'];
+    const radius = options.radius || ['36%', '58%'];
+    const legendBottom = options.legendBottom ?? 0;
+    const showOuterLabel = options.showOuterLabel ?? true;
+    const wrapLegend = options.wrapLegend ?? false;
+    const legendItemGap = options.legendItemGap ?? 12;
+
+    chart.setOption({
+        tooltip: {
+            trigger: 'item',
+            formatter: '{b}<br/>数量：{c}<br/>占比：{d}%'
+        },
+        legend: {
+            type: 'plain',
+            orient: 'horizontal',
+            bottom: legendBottom,
+            left: 'center',
+            itemWidth: 14,
+            itemHeight: 10,
+            itemGap: legendItemGap,
+            textStyle: {
+                fontSize: 12,
+                lineHeight: 15
+            },
+            formatter: function (name) {
+                return wrapLegend ? wrapLegendText(name) : name;
+            }
+        },
+        series: [
+            {
+                name: title,
+                type: 'pie',
+                radius: radius,
+                center: center,
+                avoidLabelOverlap: true,
+                label: {
+                    show: showOuterLabel,
+                    formatter: '{b}',
+                    fontSize: 12
+                },
+                labelLine: {
+                    show: showOuterLabel,
+                    length: 10,
+                    length2: 8
+                },
+                emphasis: {
+                    label: {
+                        show: true,
+                        fontSize: 13,
+                        fontWeight: 'bold',
+                        formatter: '{b}\n{d}%'
+                    }
+                },
+                data: data
+            }
+        ]
+    });
+
+    return chart;
+}
+
+function renderBarChart(domId, title, data) {
+    const chart = echarts.init(document.getElementById(domId));
+
+    chart.setOption({
+        tooltip: {
+            trigger: 'axis'
+        },
+        grid: {
+            left: 60,
+            right: 25,
+            top: 30,
+            bottom: 85
+        },
+        xAxis: {
+            type: 'category',
+            data: data.map(item => item.name),
+            axisLabel: {
+                rotate: 30,
+                fontSize: 12
+            }
+        },
+        yAxis: {
+            type: 'value'
+        },
+        series: [
+            {
+                name: title,
+                type: 'bar',
+                data: data.map(item => item.value),
+                label: {
+                    show: true,
+                    position: 'top'
+                },
+                barMaxWidth: 36
+            }
+        ]
+    });
+
+    return chart;
+}
+
+const charts = [];
+
+charts.push(renderPieChart("riskChart", "风险等级", distributions.risk_level || [], {
+    center: ['50%', '38%'],
+    radius: ['36%', '58%'],
+    legendBottom: 0,
+    showOuterLabel: true,
+    wrapLegend: false,
+    legendItemGap: 12
+}));
+
+charts.push(renderPieChart("methodChart", "来源方法", distributions.source_method || [], {
+    center: ['50%', '38%'],
+    radius: ['36%', '58%'],
+    legendBottom: 0,
+    showOuterLabel: true,
+    wrapLegend: false,
+    legendItemGap: 12
+}));
+
+charts.push(renderPieChart("attackTypeChart", "攻击类型", distributions.attack_type || [], {
+    center: ['50%', '38%'],
+    radius: ['36%', '58%'],
+    legendBottom: 0,
+    showOuterLabel: true,
+    wrapLegend: true,
+    legendItemGap: 10
+}));
+
+charts.push(renderBarChart("assetChart", "资产", distributions.assets || []));
+charts.push(renderBarChart("srcIpChart", "攻击源 IP", distributions.src_ips || []));
+
+window.addEventListener("resize", () => {
+    charts.forEach(chart => chart.resize());
+});
+</script>
+{% endblock %}

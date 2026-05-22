@@ -1,0 +1,51 @@
+﻿ids_log_id,timestamp,src_ip,dst_ip,src_port,dst_port,protocol,signature,category,severity,attack_stage,description,label_chain_id,is_attack,attack_family
+IDS-494993ca40,2026-03-02 08:01:27,45.77.12.21,192.168.83.150,45254,22,TCP,ET POLICY Possible Self Signed SSL Certificate,low_risk_alert,1,Normal,Low-risk or informational IDS alert,,0,normal
+IDS-fb6c11bbec,2026-03-02 08:11:32,192.168.83.118,192.168.83.151,35868,443,TCP,ET INFO DNS Query,low_risk_alert,1,Normal,Low-risk or informational IDS alert,,0,normal
+IDS-76f1093336,2026-03-02 08:20:36,192.168.83.180,192.168.83.151,33076,80,TCP,ET POLICY Possible Self Signed SSL Certificate,low_risk_alert,1,Normal,Low-risk or informational IDS alert,,0,normal
+IDS-d6f72bfcdb,2026-03-02 08:23:43,192.168.83.97,192.168.83.1,50929,445,TCP,ET INFO External IP Lookup,low_risk_alert,1,Normal,Low-risk or informational IDS alert,,0,normal
+IDS-ed1836a700,2026-03-02 08:45:11,156.245.88.23,192.168.83.151,43012,80,TCP,ET POLICY Suspicious User-Agent,low_risk_alert,1,Normal,Low-risk or informational IDS alert,,0,normal
+IDS-986ca23391,2026-03-02 08:48:22,185.199.108.153,192.168.83.1,45482,443,TCP,ET INFO DNS Query,low_risk_alert,1,Normal,Low-risk or informational IDS alert,,0,normal
+IDS-b756650643,2026-03-02 08:51:32,202.120.36.11,192.168.83.149,49759,22,TCP,ET POLICY Possible Self Signed SSL Certificate,low_risk_alert,1,Normal,Low-risk or informational IDS alert,,0,normal
+IDS-2a868cf99d,2026-03-02 08:54:53,156.245.88.23,192.168.83.151,34549,3306,TCP,ET INFO DNS Query,low_risk_alert,1,Normal,Low-risk or informational IDS alert,,0,normal
+IDS-815035b694,2026-03-02 09:00:13,77.88.55.10,192.168.83.151,38539,53,TCP,ET POLICY Suspicious User-Agent,low_risk_alert,1,Normal,Low-risk or informational IDS alert,,0,normal
+IDS-0b1d6f7da2,2026-03-02 09:09:26,156.245.88.23,192.168.83.1,57162,53,TCP,ET POLICY Suspicious User-Agent,low_risk_alert,1,Normal,Low-risk or informational IDS alert,,0,normal
+IDS-2c991f9772,2026-03-02 09:11:23,77.88.55.10,192.168.83.151,45174,80,TCP,ET INFO DNS Query,low_risk_alert,1,Normal,Low-risk or informational IDS alert,,0,normal
+IDS-47b9684dc9,2026-03-02 09:44:20,192.168.83.5,192.168.83.151,51675,445,TCP,ET POLICY Possible Self Signed SSL Certificate,low_risk_alert,1,Normal,Low-risk or informational IDS alert,,0,normal
+IDS-4f41bfa80e,2026-03-02 09:53:56,192.168.83.59,192.168.83.150,33875,443,TCP,ET POLICY Possible Self Signed SSL Certificate,low_risk_alert,1,Normal,Low-risk or informational IDS alert,,0,normal
+IDS-f02214f2af,2026-03-02 09:55:39,192.168.83.63,192.168.83.149,44459,3389,TCP,ET INFO External IP Lookup,low_risk_alert,1,Normal,Low-risk or informational IDS alert,,0,normal
+IDS-e834401ff9,2026-03-02 09:58:12,192.168.83.220,192.168.83.151,51891,3389,TCP,ET POLICY Suspicious User-Agent,low_risk_alert,1,Normal,Low-risk or informational IDS alert,,0,normal
+IDS-49b8c8a330,2026-03-02 10:03:43,192.168.83.143,192.168.83.160,37962,3389,TCP,ET INFO External IP Lookup,low_risk_alert,1,Normal,Low-risk or informational IDS alert,,0,normal
+IDS-038b4955b1,2026-03-02 10:09:33,192.168.83.252,192.168.83.151,44603,53,TCP,ET INFO DNS Query,low_risk_alert,1,Normal,Low-risk or informational IDS alert,,0,normal
+IDS-7cdc977848,2026-03-02 10:31:03,192.168.83.60,192.168.83.160,33947,3306,TCP,ET POLICY Possible Self Signed SSL Certificate,low_risk_alert,1,Normal,Low-risk or informational IDS alert,,0,normal
+IDS-028fe63079,2026-03-02 10:31:15,45.77.12.21,192.168.83.150,35082,22,TCP,ET INFO DNS Query,low_risk_alert,1,Normal,Low-risk or informational IDS alert,,0,normal
+IDS-2a77837e73,2026-03-02 10:36:31,192.168.83.88,192.168.83.150,46635,80,TCP,ET INFO DNS Query,low_risk_alert,1,Normal,Low-risk or informational IDS alert,,0,normal
+IDS-a18f446deb,2026-03-02 10:38:26,103.45.67.89,192.168.83.151,42545,53,TCP,ET POLICY Possible Self Signed SSL Certificate,low_risk_alert,1,Normal,Low-risk or informational IDS alert,,0,normal
+IDS-80d8798223,2026-03-02 10:48:34,192.168.83.117,192.168.83.149,41657,445,TCP,ET INFO External IP Lookup,low_risk_alert,1,Normal,Low-risk or informational IDS alert,,0,normal
+IDS-7de777ee3c,2026-03-02 11:00:17,192.168.83.6,192.168.83.1,57649,443,TCP,ET INFO External IP Lookup,low_risk_alert,1,Normal,Low-risk or informational IDS alert,,0,normal
+IDS-846b67e4ab,2026-03-02 11:03:15,192.168.83.161,192.168.83.1,53044,3389,TCP,ET INFO External IP Lookup,low_risk_alert,1,Normal,Low-risk or informational IDS alert,,0,normal
+IDS-760269f162,2026-03-02 11:10:10,8.219.88.10,192.168.83.1,45731,53,TCP,ET POLICY Possible Self Signed SSL Certificate,low_risk_alert,1,Normal,Low-risk or informational IDS alert,,0,normal
+IDS-37bcd18fb4,2026-03-02 11:32:05,185.199.108.153,192.168.83.149,43859,53,TCP,ET POLICY Possible Self Signed SSL Certificate,low_risk_alert,1,Normal,Low-risk or informational IDS alert,,0,normal
+IDS-5bcacb0909,2026-03-02 11:41:58,185.199.108.153,192.168.83.151,30993,53,TCP,ET INFO DNS Query,low_risk_alert,1,Normal,Low-risk or informational IDS alert,,0,normal
+IDS-3573af2dbb,2026-03-02 11:49:06,192.168.83.54,192.168.83.1,30561,3389,TCP,ET POLICY Suspicious User-Agent,low_risk_alert,1,Normal,Low-risk or informational IDS alert,,0,normal
+IDS-b559c72ebd,2026-03-02 11:50:46,192.168.83.36,192.168.83.149,59443,445,TCP,ET INFO External IP Lookup,low_risk_alert,1,Normal,Low-risk or informational IDS alert,,0,normal
+IDS-6e6565e7e1,2026-03-02 11:56:53,192.168.83.208,192.168.83.150,30250,53,TCP,ET INFO DNS Query,low_risk_alert,1,Normal,Low-risk or informational IDS alert,,0,normal
+IDS-eb0e8f490b,2026-03-02 12:00:59,192.168.83.31,192.168.83.160,42203,80,TCP,ET INFO DNS Query,low_risk_alert,1,Normal,Low-risk or informational IDS alert,,0,normal
+IDS-45ece6dbf5,2026-03-02 12:03:31,185.199.108.153,192.168.83.149,52170,3306,TCP,ET POLICY Possible Self Signed SSL Certificate,low_risk_alert,1,Normal,Low-risk or informational IDS alert,,0,normal
+IDS-10bc64e573,2026-03-02 12:07:35,156.245.88.23,192.168.83.149,59380,443,TCP,ET POLICY Suspicious User-Agent,low_risk_alert,1,Normal,Low-risk or informational IDS alert,,0,normal
+IDS-a8492a3a49,2026-03-02 12:16:19,192.168.83.198,192.168.83.1,40421,445,TCP,ET INFO DNS Query,low_risk_alert,1,Normal,Low-risk or informational IDS alert,,0,normal
+IDS-dda86a7649,2026-03-02 12:34:22,192.168.83.241,192.168.83.150,41341,443,TCP,ET POLICY Suspicious User-Agent,low_risk_alert,1,Normal,Low-risk or informational IDS alert,,0,normal
+IDS-f15f5eac8a,2026-03-02 12:48:54,156.245.88.23,192.168.83.160,55179,445,TCP,ET POLICY Suspicious User-Agent,low_risk_alert,1,Normal,Low-risk or informational IDS alert,,0,normal
+IDS-538027229d,2026-03-02 13:27:08,192.168.83.4,192.168.83.160,46458,443,TCP,ET POLICY Possible Self Signed SSL Certificate,low_risk_alert,1,Normal,Low-risk or informational IDS alert,,0,normal
+IDS-8f9162c404,2026-03-02 13:40:36,192.168.83.46,192.168.83.150,45709,445,TCP,ET POLICY Possible Self Signed SSL Certificate,low_risk_alert,1,Normal,Low-risk or informational IDS alert,,0,normal
+IDS-7cf081f5ed,2026-03-02 13:50:15,192.168.83.3,192.168.83.160,35114,3389,TCP,ET POLICY Suspicious User-Agent,low_risk_alert,1,Normal,Low-risk or informational IDS alert,,0,normal
+IDS-d73257ae1f,2026-03-02 14:08:17,192.168.83.33,192.168.83.1,41755,22,TCP,ET INFO External IP Lookup,low_risk_alert,1,Normal,Low-risk or informational IDS alert,,0,normal
+IDS-d1e46803dc,2026-03-02 14:09:02,103.45.67.89,192.168.83.151,34211,80,TCP,ET INFO External IP Lookup,low_risk_alert,1,Normal,Low-risk or informational IDS alert,,0,normal
+IDS-f83404d65a,2026-03-02 14:13:31,192.168.83.132,192.168.83.149,59849,3389,TCP,ET POLICY Suspicious User-Agent,low_risk_alert,1,Normal,Low-risk or informational IDS alert,,0,normal
+IDS-55c8176ce6,2026-03-02 14:14:43,192.168.83.96,192.168.83.151,44732,80,TCP,ET INFO DNS Query,low_risk_alert,1,Normal,Low-risk or informational IDS alert,,0,normal
+IDS-71ede6e023,2026-03-02 14:23:13,192.168.83.126,192.168.83.149,39962,445,TCP,ET POLICY Suspicious User-Agent,low_risk_alert,1,Normal,Low-risk or informational IDS alert,,0,normal
+IDS-dbdad30185,2026-03-02 14:34:09,156.245.88.23,192.168.83.1,50413,80,TCP,ET POLICY Suspicious User-Agent,low_risk_alert,1,Normal,Low-risk or informational IDS alert,,0,normal
+IDS-e22ed3e3ac,2026-03-02 14:35:07,8.219.88.10,192.168.83.1,36647,22,TCP,ET POLICY Suspicious User-Agent,low_risk_alert,1,Normal,Low-risk or informational IDS alert,,0,normal
+IDS-de20700d2c,2026-03-02 14:57:35,192.168.83.118,192.168.83.151,57489,53,TCP,ET POLICY Suspicious User-Agent,low_risk_alert,1,Normal,Low-risk or informational IDS alert,,0,normal
+IDS-c13bf8788b,2026-03-02 15:21:25,192.168.83.215,192.168.83.1,54969,3389,TCP,ET POLICY Possible Self Signed SSL Certificate,low_risk_alert,1,Normal,Low-risk or informational IDS alert,,0,normal
+IDS-4e690f830c,2026-03-02 15:24:08,77.88.55.10,192.168.83.150,32472,3306,TCP,ET INFO External IP Lookup,low_risk_alert,1,Normal,Low-risk or informational IDS alert,,0,normal
+IDS-902e9f2c7e,2026-03-02 15:27:55,185.199.108.153,192.168.83.150,59388,443,TCP,ET POLICY Suspicious User-Agent,low_risk_alert,1,Normal,Low-risk or informational IDS alert,,0,normal

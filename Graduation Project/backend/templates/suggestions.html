@@ -1,0 +1,136 @@
+{% extends "base.html" %}
+
+{% block title %}安全处置建议{% endblock %}
+
+{% block content %}
+<div class="row g-4">
+
+    <div class="col-12">
+        <div class="card p-4">
+            <div class="d-flex justify-content-between align-items-center flex-wrap gap-2">
+                <div>
+                    <h3 class="mb-2">安全态势建议</h3>
+                    <p class="text-muted mb-0">
+                        根据最终攻击链类型、风险等级和受影响资产，给出对应的安全处置与加固建议。
+                    </p>
+                </div>
+
+                <a href="{{ url_for('results_page') }}" class="btn btn-outline-dark">
+                    查看关联结果
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card metric-card p-4 text-center">
+            <div class="metric-label">整体风险等级</div>
+            <div class="metric-value risk-level-text">
+                {{ summary.overall_risk_level if summary.exists else "暂无" }}
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card metric-card p-4 text-center">
+            <div class="metric-label">整体风险分数</div>
+            <div class="metric-value">
+                {{ summary.overall_risk_score if summary.exists else "0" }}
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card metric-card p-4 text-center">
+            <div class="metric-label">最终攻击链数量</div>
+            <div class="metric-value">
+                {{ summary.final_chain_count }}
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card metric-card p-4 text-center">
+            <div class="metric-label">高危攻击链数量</div>
+            <div class="metric-value text-danger">
+                {{ summary.high_risk_count }}
+            </div>
+        </div>
+    </div>
+
+    <div class="col-12">
+        <div class="card p-4">
+            <h5 class="card-title mb-3">处置建议列表</h5>
+
+            {% if suggestions %}
+                {% for item in suggestions %}
+                    {% if item.level == "danger" %}
+                    <div class="alert alert-danger">
+                        <h5 class="alert-heading">{{ item.title }}</h5>
+                        <p class="mb-0">{{ item.content }}</p>
+                    </div>
+                    {% elif item.level == "warning" %}
+                    <div class="alert alert-warning">
+                        <h5 class="alert-heading">{{ item.title }}</h5>
+                        <p class="mb-0">{{ item.content }}</p>
+                    </div>
+                    {% elif item.level == "success" %}
+                    <div class="alert alert-success">
+                        <h5 class="alert-heading">{{ item.title }}</h5>
+                        <p class="mb-0">{{ item.content }}</p>
+                    </div>
+                    {% else %}
+                    <div class="alert alert-info">
+                        <h5 class="alert-heading">{{ item.title }}</h5>
+                        <p class="mb-0">{{ item.content }}</p>
+                    </div>
+                    {% endif %}
+                {% endfor %}
+            {% else %}
+            <div class="alert alert-info mb-0">
+                暂无安全建议，请先完成态势关联分析。
+            </div>
+            {% endif %}
+        </div>
+    </div>
+
+    <div class="col-12">
+        <div class="card p-4">
+            <h5 class="card-title mb-3">通用加固建议</h5>
+
+            <div class="row g-3">
+                <div class="col-md-4">
+                    <div class="feature-box">
+                        <div class="feature-number">A</div>
+                        <h6 class="fw-bold">资产与端口收敛</h6>
+                        <p class="text-muted mb-0">
+                            梳理关键资产暴露面，关闭不必要的 22、445、3306 等高风险端口，限制外部访问来源。
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="feature-box">
+                        <div class="feature-number">B</div>
+                        <h6 class="fw-bold">日志留存与溯源</h6>
+                        <p class="text-muted mb-0">
+                            保留防火墙、IDS、主机进程和认证日志，对攻击源 IP、异常进程和横向访问路径进行关联排查。
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="feature-box">
+                        <div class="feature-number">C</div>
+                        <h6 class="fw-bold">规则和模型持续优化</h6>
+                        <p class="text-muted mb-0">
+                            根据误报和漏报情况调整规则阈值、时间窗口、实体关联策略和 GNN 异常阈值。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+{% endblock %}

@@ -1,0 +1,396 @@
+﻿host_log_id,timestamp,host_ip,username,event_type,process_name,parent_process,command_line,severity,attack_stage,description,label_chain_id,is_attack,attack_family
+HOST-b0ea0162de,2026-03-03 08:00:57,192.168.83.150,user,normal_process,mysqld,systemd,database service,1,Normal,Normal host activity,,0,normal
+HOST-0b9381346f,2026-03-03 08:02:51,192.168.83.150,system,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-ad9fbf175a,2026-03-03 08:03:23,192.168.83.149,www-data,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-b9fa9c9451,2026-03-03 08:04:20,192.168.83.151,admin,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-c25b056ba0,2026-03-03 08:05:11,192.168.83.149,user,normal_process,mysqld,systemd,database service,1,Normal,Normal host activity,,0,normal
+HOST-f368af3cdb,2026-03-03 08:06:01,192.168.83.150,system,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-6531e7fde3,2026-03-03 08:06:09,192.168.83.149,system,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-cc888902e2,2026-03-03 08:08:06,192.168.83.150,www-data,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-42c968a071,2026-03-03 08:10:22,192.168.83.160,user,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-f8acec562f,2026-03-03 08:10:23,192.168.83.1,admin,normal_process,mysqld,systemd,database service,1,Normal,Normal host activity,,0,normal
+HOST-853592fdb2,2026-03-03 08:10:59,192.168.83.160,admin,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-fe92316328,2026-03-03 08:12:07,192.168.83.1,admin,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-b776d7c543,2026-03-03 08:13:25,192.168.83.1,www-data,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-e72c4f1baf,2026-03-03 08:14:50,192.168.83.160,www-data,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-68c7f4d133,2026-03-03 08:15:27,192.168.83.160,www-data,normal_process,mysqld,systemd,database service,1,Normal,Normal host activity,,0,normal
+HOST-690a303e1d,2026-03-03 08:18:16,192.168.83.1,user,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-8c0e9bc7d6,2026-03-03 08:21:04,192.168.83.150,system,normal_process,mysqld,systemd,database service,1,Normal,Normal host activity,,0,normal
+HOST-514f95a595,2026-03-03 08:21:24,192.168.83.160,www-data,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-055be6779a,2026-03-03 08:22:18,192.168.83.1,admin,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-a409897d3d,2026-03-03 08:22:24,192.168.83.151,user,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-71eef2e213,2026-03-03 08:22:50,192.168.83.1,www-data,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-2739b037a2,2026-03-03 08:26:10,192.168.83.150,www-data,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-14fabf3bf5,2026-03-03 08:26:21,192.168.83.149,system,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-997c545891,2026-03-03 08:28:49,192.168.83.151,admin,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-1940acc67d,2026-03-03 08:34:01,192.168.83.150,www-data,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-1ea56fe4b4,2026-03-03 08:34:10,192.168.83.160,admin,normal_process,python.exe,cmd.exe,script execution,1,Normal,Normal host activity,,0,normal
+HOST-fef7d3b930,2026-03-03 08:35:23,192.168.83.149,system,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-c4c0fc1eb1,2026-03-03 08:36:07,192.168.83.150,user,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-b7a3b2bfef,2026-03-03 08:37:47,192.168.83.150,www-data,normal_process,mysqld,systemd,database service,1,Normal,Normal host activity,,0,normal
+HOST-a5c49c2cd3,2026-03-03 08:38:21,192.168.83.160,user,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-a3ff683a3c,2026-03-03 08:38:42,192.168.83.149,system,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-7742cd2aeb,2026-03-03 08:38:54,192.168.83.160,user,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-768bad64c6,2026-03-03 08:38:58,192.168.83.160,admin,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-aabbddefbf,2026-03-03 08:44:48,192.168.83.151,admin,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-7d7308f412,2026-03-03 08:45:07,192.168.83.150,www-data,normal_process,python.exe,cmd.exe,script execution,1,Normal,Normal host activity,,0,normal
+HOST-b732810a5a,2026-03-03 08:47:02,192.168.83.151,admin,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-8622b8e499,2026-03-03 08:48:16,192.168.83.1,admin,normal_process,python.exe,cmd.exe,script execution,1,Normal,Normal host activity,,0,normal
+HOST-db329a087d,2026-03-03 08:49:41,192.168.83.150,system,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-15adfbc98b,2026-03-03 08:49:48,192.168.83.149,user,normal_process,mysqld,systemd,database service,1,Normal,Normal host activity,,0,normal
+HOST-6338f204ef,2026-03-03 08:49:59,192.168.83.150,user,normal_process,python.exe,cmd.exe,script execution,1,Normal,Normal host activity,,0,normal
+HOST-0a28f2210d,2026-03-03 08:50:02,192.168.83.151,www-data,normal_process,mysqld,systemd,database service,1,Normal,Normal host activity,,0,normal
+HOST-99198ddd63,2026-03-03 08:51:09,192.168.83.151,www-data,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-4bf92c41a8,2026-03-03 08:54:13,192.168.83.1,system,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-7406bb0fc1,2026-03-03 08:57:27,192.168.83.149,admin,normal_process,python.exe,cmd.exe,script execution,1,Normal,Normal host activity,,0,normal
+HOST-8348082274,2026-03-03 09:00:09,192.168.83.1,user,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-d016ca7fe5,2026-03-03 09:01:18,192.168.83.150,admin,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-b542122e1d,2026-03-03 09:02:27,192.168.83.149,user,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-dd54a79dff,2026-03-03 09:03:21,192.168.83.1,admin,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-3037d841e2,2026-03-03 09:03:23,192.168.83.149,www-data,normal_process,mysqld,systemd,database service,1,Normal,Normal host activity,,0,normal
+HOST-827423b72d,2026-03-03 09:03:57,192.168.83.160,www-data,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-6ed7f0878a,2026-03-03 09:06:28,192.168.83.149,system,normal_process,python.exe,cmd.exe,script execution,1,Normal,Normal host activity,,0,normal
+HOST-a8d7165065,2026-03-03 09:07:12,192.168.83.160,system,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-8d8c6dff3f,2026-03-03 09:13:45,192.168.83.1,system,normal_process,python.exe,cmd.exe,script execution,1,Normal,Normal host activity,,0,normal
+HOST-91c969cae2,2026-03-03 09:16:14,192.168.83.150,admin,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-dfb1d6808a,2026-03-03 09:18:21,192.168.83.151,www-data,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-9c949b347f,2026-03-03 09:19:50,192.168.83.160,admin,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-6754f393fb,2026-03-03 09:20:06,192.168.83.149,user,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-c16d99768e,2026-03-03 09:20:09,192.168.83.1,user,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-e3f6fb1b5d,2026-03-03 09:21:28,192.168.83.160,admin,normal_process,python.exe,cmd.exe,script execution,1,Normal,Normal host activity,,0,normal
+HOST-10fb9388c6,2026-03-03 09:21:29,192.168.83.149,system,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-dc6bf23e46,2026-03-03 09:25:48,192.168.83.150,user,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-e047a9a481,2026-03-03 09:28:26,192.168.83.149,admin,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-cab6022802,2026-03-03 09:29:37,192.168.83.150,admin,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-ee8ddae1c7,2026-03-03 09:30:37,192.168.83.149,www-data,normal_process,python.exe,cmd.exe,script execution,1,Normal,Normal host activity,,0,normal
+HOST-07d2e24d8a,2026-03-03 09:31:31,192.168.83.160,user,normal_process,python.exe,cmd.exe,script execution,1,Normal,Normal host activity,,0,normal
+HOST-1ed7bdce8c,2026-03-03 09:32:51,192.168.83.160,www-data,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-26ac4fc571,2026-03-03 09:33:30,192.168.83.1,www-data,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-93ee2e710d,2026-03-03 09:35:11,192.168.83.149,admin,normal_process,python.exe,cmd.exe,script execution,1,Normal,Normal host activity,,0,normal
+HOST-8240590ca1,2026-03-03 09:38:10,192.168.83.160,user,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-19299901f2,2026-03-03 09:43:11,192.168.83.160,system,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-b392323fb5,2026-03-03 09:45:48,192.168.83.1,system,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-a6d1980f86,2026-03-03 09:46:18,192.168.83.149,www-data,normal_process,mysqld,systemd,database service,1,Normal,Normal host activity,,0,normal
+HOST-366952e05a,2026-03-03 09:49:22,192.168.83.149,user,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-9b102899ae,2026-03-03 09:49:53,192.168.83.151,admin,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-ad77541054,2026-03-03 09:52:49,192.168.83.1,www-data,normal_process,python.exe,cmd.exe,script execution,1,Normal,Normal host activity,,0,normal
+HOST-3c8becff67,2026-03-03 09:53:41,192.168.83.1,system,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-1b31892f29,2026-03-03 09:55:11,192.168.83.160,user,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-715a175dac,2026-03-03 10:03:12,192.168.83.149,admin,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-8ec60a8a6e,2026-03-03 10:07:02,192.168.83.150,user,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-b726e0b676,2026-03-03 10:08:30,192.168.83.151,admin,auth_event,sshd,systemd,Accepted password for root,5,Initial Access,HIGH risk host event related to login_success,KNOWN-HIGH-00001,1,SSH_BRUTE_FORCE
+HOST-4fbaaf46b3,2026-03-03 10:08:37,192.168.83.150,admin,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-67b6e6ec89,2026-03-03 10:08:37,192.168.83.151,admin,process_create,mysql,systemd,mysql -u root -p -h 127.0.0.1,4,Discovery,HIGH risk host event related to database_discovery,KNOWN-HIGH-00001,1,SSH_BRUTE_FORCE
+HOST-336f343172,2026-03-03 10:14:48,192.168.83.150,admin,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-22e15bde09,2026-03-03 10:14:56,192.168.83.149,root,process_create,cmd.exe,services.exe,cmd.exe /c whoami,5,Execution,HIGH risk host event related to remote_command,KNOWN-HIGH-00002,1,SMB_MULTI_STEP
+HOST-179ff20f0b,2026-03-03 10:16:01,192.168.83.149,admin,process_create,cmd.exe,services.exe,cmd.exe /c net view,3,Discovery,HIGH risk host event related to system_discovery,KNOWN-HIGH-00002,1,SMB_MULTI_STEP
+HOST-c918e42f7e,2026-03-03 10:19:22,192.168.83.151,admin,process_create,mysql,systemd,mysql -u root -p -h 127.0.0.1,4,Discovery,HIGH risk host event related to database_discovery,KNOWN-HIGH-00003,1,SSH_BRUTE_FORCE
+HOST-b44839bb0a,2026-03-03 10:19:46,192.168.83.151,root,auth_event,sshd,systemd,Accepted password for root,5,Initial Access,HIGH risk host event related to login_success,KNOWN-HIGH-00003,1,SSH_BRUTE_FORCE
+HOST-f255ad0764,2026-03-03 10:21:25,192.168.83.150,www-data,normal_process,python.exe,cmd.exe,script execution,1,Normal,Normal host activity,,0,normal
+HOST-34cdeedea3,2026-03-03 10:22:49,192.168.83.150,admin,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-30a6340739,2026-03-03 10:23:05,192.168.83.151,www-data,normal_process,python.exe,cmd.exe,script execution,1,Normal,Normal host activity,,0,normal
+HOST-f50b043f54,2026-03-03 10:28:37,192.168.83.160,user,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-a6fbb323ec,2026-03-03 10:28:37,192.168.83.1,user,normal_process,mysqld,systemd,database service,1,Normal,Normal host activity,,0,normal
+HOST-c8a8e18a16,2026-03-03 10:28:58,192.168.83.150,user,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-db2fe8ec46,2026-03-03 10:30:26,192.168.83.150,admin,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-161497e7db,2026-03-03 10:31:25,192.168.83.151,admin,process_create,mysql,systemd,mysql -u root -p -h 127.0.0.1,4,Discovery,HIGH risk host event related to database_discovery,KNOWN-HIGH-00006,1,SSH_BRUTE_FORCE
+HOST-87e6c1a15a,2026-03-03 10:31:36,192.168.83.151,www-data,auth_event,sshd,systemd,Accepted password for root,5,Initial Access,HIGH risk host event related to login_success,KNOWN-HIGH-00006,1,SSH_BRUTE_FORCE
+HOST-d0e19a5e44,2026-03-03 10:32:56,192.168.83.149,admin,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-776ec1754b,2026-03-03 10:33:11,192.168.83.149,system,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-17a01f0eb5,2026-03-03 10:33:12,192.168.83.149,root,process_create,cmd.exe,services.exe,cmd.exe /c whoami,5,Execution,HIGH risk host event related to remote_command,KNOWN-HIGH-00004,1,SMB_MULTI_STEP
+HOST-9b0c1a671b,2026-03-03 10:33:47,192.168.83.150,admin,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-6eb9a4d5b2,2026-03-03 10:33:55,192.168.83.149,root,process_create,cmd.exe,services.exe,cmd.exe /c net view,3,Discovery,HIGH risk host event related to system_discovery,KNOWN-HIGH-00004,1,SMB_MULTI_STEP
+HOST-8c4bb482a5,2026-03-03 10:40:21,192.168.83.151,www-data,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-4a62e916ba,2026-03-03 10:41:25,192.168.83.151,root,process_create,mysql,systemd,mysql -u root -p -h 127.0.0.1,4,Discovery,HIGH risk host event related to database_discovery,KNOWN-HIGH-00005,1,SSH_BRUTE_FORCE
+HOST-abf867686b,2026-03-03 10:41:44,192.168.83.151,admin,auth_event,sshd,systemd,Accepted password for root,5,Initial Access,HIGH risk host event related to login_success,KNOWN-HIGH-00005,1,SSH_BRUTE_FORCE
+HOST-9a039e6d2a,2026-03-03 10:42:58,192.168.83.1,user,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-b34182a336,2026-03-03 10:45:04,192.168.83.1,user,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-32aa781e11,2026-03-03 10:45:15,192.168.83.1,system,normal_process,mysqld,systemd,database service,1,Normal,Normal host activity,,0,normal
+HOST-3102ce676d,2026-03-03 10:46:38,192.168.83.151,root,auth_event,sshd,systemd,Accepted password for root,5,Initial Access,HIGH risk host event related to login_success,KNOWN-HIGH-00009,1,SSH_BRUTE_FORCE
+HOST-ac19b31747,2026-03-03 10:46:55,192.168.83.151,root,process_create,mysql,systemd,mysql -u root -p -h 127.0.0.1,4,Discovery,HIGH risk host event related to database_discovery,KNOWN-HIGH-00009,1,SSH_BRUTE_FORCE
+HOST-2bbc7b2238,2026-03-03 10:49:38,192.168.83.150,admin,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-eacc7d6a91,2026-03-03 10:51:18,192.168.83.151,root,auth_event,sshd,systemd,Accepted password for root,5,Initial Access,HIGH risk host event related to login_success,KNOWN-HIGH-00010,1,SSH_BRUTE_FORCE
+HOST-8547be8c64,2026-03-03 10:52:34,192.168.83.151,root,process_create,mysql,systemd,mysql -u root -p -h 127.0.0.1,4,Discovery,HIGH risk host event related to database_discovery,KNOWN-HIGH-00010,1,SSH_BRUTE_FORCE
+HOST-d3476c6984,2026-03-03 10:56:46,192.168.83.151,user,normal_process,mysqld,systemd,database service,1,Normal,Normal host activity,,0,normal
+HOST-f3421e7edd,2026-03-03 10:56:59,192.168.83.151,system,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-76539b4320,2026-03-03 11:00:17,192.168.83.1,admin,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-732bfb2d6f,2026-03-03 11:03:49,192.168.83.150,admin,normal_process,mysqld,systemd,database service,1,Normal,Normal host activity,,0,normal
+HOST-8a4d24fd72,2026-03-03 11:09:32,192.168.83.1,user,normal_process,mysqld,systemd,database service,1,Normal,Normal host activity,,0,normal
+HOST-ddd4c7d5f5,2026-03-03 11:09:50,192.168.83.160,user,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-5ec0fdcb13,2026-03-03 11:10:02,192.168.83.1,admin,normal_process,python.exe,cmd.exe,script execution,1,Normal,Normal host activity,,0,normal
+HOST-0715487e37,2026-03-03 11:10:24,192.168.83.1,system,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-b6a2c31507,2026-03-03 11:10:29,192.168.83.1,user,normal_process,python.exe,cmd.exe,script execution,1,Normal,Normal host activity,,0,normal
+HOST-97a98c0d49,2026-03-03 11:10:41,192.168.83.149,system,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-e0813dca53,2026-03-03 11:12:22,192.168.83.160,system,normal_process,mysqld,systemd,database service,1,Normal,Normal host activity,,0,normal
+HOST-87a326e512,2026-03-03 11:12:36,192.168.83.151,www-data,normal_process,mysqld,systemd,database service,1,Normal,Normal host activity,,0,normal
+HOST-702650dafc,2026-03-03 11:13:04,192.168.83.149,windows,process_create,cmd.exe,services.exe,cmd.exe /c whoami,5,Execution,HIGH risk host event related to remote_command,KNOWN-HIGH-00012,1,SMB_MULTI_STEP
+HOST-7eaaf40063,2026-03-03 11:13:06,192.168.83.1,admin,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-0e4f836665,2026-03-03 11:13:52,192.168.83.149,www-data,process_create,cmd.exe,services.exe,cmd.exe /c net view,3,Discovery,HIGH risk host event related to system_discovery,KNOWN-HIGH-00012,1,SMB_MULTI_STEP
+HOST-92051d86e1,2026-03-03 11:15:00,192.168.83.160,user,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-9a9fe732ea,2026-03-03 11:15:53,192.168.83.150,user,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-69bee61b91,2026-03-03 11:17:24,192.168.83.150,user,normal_process,python.exe,cmd.exe,script execution,1,Normal,Normal host activity,,0,normal
+HOST-2efd3883fa,2026-03-03 11:18:05,192.168.83.160,www-data,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-7cd35f7855,2026-03-03 11:19:12,192.168.83.150,www-data,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-2a48d93161,2026-03-03 11:23:01,192.168.83.149,admin,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-727eb5b4dd,2026-03-03 11:25:29,192.168.83.160,system,normal_process,python.exe,cmd.exe,script execution,1,Normal,Normal host activity,,0,normal
+HOST-ae264d2fa4,2026-03-03 11:25:42,192.168.83.149,root,process_create,cmd.exe,services.exe,cmd.exe /c whoami,5,Execution,HIGH risk host event related to remote_command,KNOWN-HIGH-00014,1,SMB_MULTI_STEP
+HOST-7b3e4348a5,2026-03-03 11:26:01,192.168.83.149,windows,process_create,cmd.exe,services.exe,cmd.exe /c net view,3,Discovery,HIGH risk host event related to system_discovery,KNOWN-HIGH-00014,1,SMB_MULTI_STEP
+HOST-fb2ada700e,2026-03-03 11:27:13,192.168.83.150,system,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-ca0fca596f,2026-03-03 11:27:36,192.168.83.150,user,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-ae38da843b,2026-03-03 11:29:22,192.168.83.1,admin,normal_process,mysqld,systemd,database service,1,Normal,Normal host activity,,0,normal
+HOST-2e1a3fa8b0,2026-03-03 11:30:01,192.168.83.150,www-data,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-b941587a52,2026-03-03 11:31:07,192.168.83.151,www-data,normal_process,mysqld,systemd,database service,1,Normal,Normal host activity,,0,normal
+HOST-568ebe7dcc,2026-03-03 11:32:38,192.168.83.1,www-data,normal_process,mysqld,systemd,database service,1,Normal,Normal host activity,,0,normal
+HOST-8b3b8d9377,2026-03-03 11:33:22,192.168.83.149,system,normal_process,mysqld,systemd,database service,1,Normal,Normal host activity,,0,normal
+HOST-f001cfec22,2026-03-03 11:34:07,192.168.83.1,system,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-62365e762e,2026-03-03 11:34:58,192.168.83.1,www-data,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-a9c708cd19,2026-03-03 11:35:08,192.168.83.150,user,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-b61bf1c30e,2026-03-03 11:38:24,192.168.83.160,www-data,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-0136e31538,2026-03-03 11:40:20,192.168.83.149,system,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-601eb38b68,2026-03-03 11:43:16,192.168.83.151,user,normal_process,mysqld,systemd,database service,1,Normal,Normal host activity,,0,normal
+HOST-e6609498e7,2026-03-03 11:44:37,192.168.83.149,admin,normal_process,python.exe,cmd.exe,script execution,1,Normal,Normal host activity,,0,normal
+HOST-c74bb12e34,2026-03-03 11:45:06,192.168.83.151,admin,normal_process,mysqld,systemd,database service,1,Normal,Normal host activity,,0,normal
+HOST-b1a7cfde75,2026-03-03 11:47:46,192.168.83.1,admin,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-a38ea37205,2026-03-03 11:48:20,192.168.83.149,admin,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-c8f5c9ff1f,2026-03-03 11:55:09,192.168.83.1,www-data,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-3c6faf8392,2026-03-03 11:56:48,192.168.83.150,admin,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-0a01e694b7,2026-03-03 12:00:19,192.168.83.149,admin,normal_process,mysqld,systemd,database service,1,Normal,Normal host activity,,0,normal
+HOST-8a9325da74,2026-03-03 12:00:50,192.168.83.149,windows,process_create,cmd.exe,services.exe,cmd.exe /c whoami,5,Execution,HIGH risk host event related to remote_command,KNOWN-HIGH-00017,1,SMB_MULTI_STEP
+HOST-127cb9e76c,2026-03-03 12:01:12,192.168.83.1,system,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-b26e15e29f,2026-03-03 12:01:35,192.168.83.1,user,normal_process,mysqld,systemd,database service,1,Normal,Normal host activity,,0,normal
+HOST-27482e3d79,2026-03-03 12:01:40,192.168.83.151,windows,auth_event,sshd,systemd,Accepted password for root,5,Initial Access,HIGH risk host event related to login_success,KNOWN-HIGH-00015,1,SSH_BRUTE_FORCE
+HOST-6b30ecd248,2026-03-03 12:01:43,192.168.83.149,www-data,process_create,cmd.exe,services.exe,cmd.exe /c net view,3,Discovery,HIGH risk host event related to system_discovery,KNOWN-HIGH-00017,1,SMB_MULTI_STEP
+HOST-566863594d,2026-03-03 12:01:48,192.168.83.151,www-data,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-21eb85331e,2026-03-03 12:02:13,192.168.83.151,www-data,process_create,mysql,systemd,mysql -u root -p -h 127.0.0.1,4,Discovery,HIGH risk host event related to database_discovery,KNOWN-HIGH-00015,1,SSH_BRUTE_FORCE
+HOST-93a2d04a03,2026-03-03 12:03:18,192.168.83.149,system,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-c945bb4ee4,2026-03-03 12:06:22,192.168.83.160,user,normal_process,python.exe,cmd.exe,script execution,1,Normal,Normal host activity,,0,normal
+HOST-c3f460a648,2026-03-03 12:06:52,192.168.83.151,user,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-d809c89df3,2026-03-03 12:07:24,192.168.83.149,www-data,process_create,cmd.exe,services.exe,cmd.exe /c whoami,5,Execution,HIGH risk host event related to remote_command,KNOWN-HIGH-00021,1,SMB_MULTI_STEP
+HOST-4ebe26b4c6,2026-03-03 12:08:37,192.168.83.149,www-data,process_create,cmd.exe,services.exe,cmd.exe /c net view,3,Discovery,HIGH risk host event related to system_discovery,KNOWN-HIGH-00021,1,SMB_MULTI_STEP
+HOST-74b60c4c05,2026-03-03 12:09:40,192.168.83.151,user,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-4956d14492,2026-03-03 12:10:01,192.168.83.150,system,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-26d90750be,2026-03-03 12:11:22,192.168.83.1,system,normal_process,python.exe,cmd.exe,script execution,1,Normal,Normal host activity,,0,normal
+HOST-57afd3be4c,2026-03-03 12:11:40,192.168.83.149,www-data,process_create,cmd.exe,services.exe,cmd.exe /c whoami,5,Execution,HIGH risk host event related to remote_command,KNOWN-HIGH-00026,1,SMB_MULTI_STEP
+HOST-bfeaa89053,2026-03-03 12:11:49,192.168.83.149,root,process_create,cmd.exe,services.exe,cmd.exe /c net view,3,Discovery,HIGH risk host event related to system_discovery,KNOWN-HIGH-00026,1,SMB_MULTI_STEP
+HOST-fba8d2ef2b,2026-03-03 12:14:37,192.168.83.1,www-data,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-332445d7dc,2026-03-03 12:16:12,192.168.83.151,user,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-eeef250f0b,2026-03-03 12:19:14,192.168.83.151,admin,auth_event,sshd,systemd,Accepted password for root,5,Initial Access,HIGH risk host event related to login_success,KNOWN-HIGH-00023,1,SSH_BRUTE_FORCE
+HOST-85f57a7573,2026-03-03 12:19:16,192.168.83.150,system,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-02982fdcf5,2026-03-03 12:19:34,192.168.83.151,windows,process_create,mysql,systemd,mysql -u root -p -h 127.0.0.1,4,Discovery,HIGH risk host event related to database_discovery,KNOWN-HIGH-00023,1,SSH_BRUTE_FORCE
+HOST-1995189acb,2026-03-03 12:19:56,192.168.83.150,user,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-cf15f53d38,2026-03-03 12:20:27,192.168.83.150,www-data,normal_process,mysqld,systemd,database service,1,Normal,Normal host activity,,0,normal
+HOST-d968d509cb,2026-03-03 12:20:58,192.168.83.150,system,normal_process,python.exe,cmd.exe,script execution,1,Normal,Normal host activity,,0,normal
+HOST-3cb88f0cb9,2026-03-03 12:21:58,192.168.83.151,www-data,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-b3b8095922,2026-03-03 12:22:53,192.168.83.151,user,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-af6a457202,2026-03-03 12:23:00,192.168.83.151,admin,normal_process,mysqld,systemd,database service,1,Normal,Normal host activity,,0,normal
+HOST-da921ea47b,2026-03-03 12:24:10,192.168.83.160,admin,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-de20f1e61f,2026-03-03 12:25:42,192.168.83.160,admin,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-73015b98ba,2026-03-03 12:26:10,192.168.83.150,user,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-f2727fd853,2026-03-03 12:26:36,192.168.83.149,admin,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-424dbc367d,2026-03-03 12:26:39,192.168.83.1,admin,normal_process,python.exe,cmd.exe,script execution,1,Normal,Normal host activity,,0,normal
+HOST-e8462e18e7,2026-03-03 12:29:02,192.168.83.149,admin,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-015d0f35c4,2026-03-03 12:30:50,192.168.83.150,admin,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-bab2570ebe,2026-03-03 12:31:34,192.168.83.151,admin,auth_event,sshd,systemd,Accepted password for root,5,Initial Access,HIGH risk host event related to login_success,KNOWN-HIGH-00030,1,SSH_BRUTE_FORCE
+HOST-5767a0253b,2026-03-03 12:32:31,192.168.83.151,admin,process_create,mysql,systemd,mysql -u root -p -h 127.0.0.1,4,Discovery,HIGH risk host event related to database_discovery,KNOWN-HIGH-00030,1,SSH_BRUTE_FORCE
+HOST-c9f2f9fd88,2026-03-03 12:33:09,192.168.83.150,system,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-04d9848a4a,2026-03-03 12:34:51,192.168.83.150,www-data,normal_process,python.exe,cmd.exe,script execution,1,Normal,Normal host activity,,0,normal
+HOST-5086d2959c,2026-03-03 12:36:41,192.168.83.1,system,normal_process,python.exe,cmd.exe,script execution,1,Normal,Normal host activity,,0,normal
+HOST-4f84087b99,2026-03-03 12:36:49,192.168.83.151,user,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-ed2c800efa,2026-03-03 12:41:01,192.168.83.1,user,normal_process,mysqld,systemd,database service,1,Normal,Normal host activity,,0,normal
+HOST-88d9df86d1,2026-03-03 12:41:42,192.168.83.149,admin,process_create,cmd.exe,services.exe,cmd.exe /c whoami,5,Execution,HIGH risk host event related to remote_command,KNOWN-HIGH-00020,1,SMB_MULTI_STEP
+HOST-969a01e4be,2026-03-03 12:42:49,192.168.83.149,www-data,process_create,cmd.exe,services.exe,cmd.exe /c net view,3,Discovery,HIGH risk host event related to system_discovery,KNOWN-HIGH-00020,1,SMB_MULTI_STEP
+HOST-e8bd0c482a,2026-03-03 12:43:46,192.168.83.149,windows,process_create,cmd.exe,services.exe,cmd.exe /c whoami,5,Execution,HIGH risk host event related to remote_command,KNOWN-HIGH-00027,1,SMB_MULTI_STEP
+HOST-eb7b24743f,2026-03-03 12:44:36,192.168.83.151,admin,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-783b954b77,2026-03-03 12:44:43,192.168.83.149,www-data,process_create,cmd.exe,services.exe,cmd.exe /c net view,3,Discovery,HIGH risk host event related to system_discovery,KNOWN-HIGH-00027,1,SMB_MULTI_STEP
+HOST-de1325cd31,2026-03-03 12:47:31,192.168.83.160,system,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-f0664f609a,2026-03-03 12:50:56,192.168.83.149,www-data,process_create,cmd.exe,services.exe,cmd.exe /c whoami,5,Execution,HIGH risk host event related to remote_command,KNOWN-HIGH-00034,1,SMB_MULTI_STEP
+HOST-0431fb6682,2026-03-03 12:51:08,192.168.83.149,www-data,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-3a2523f075,2026-03-03 12:51:29,192.168.83.150,user,normal_process,python.exe,cmd.exe,script execution,1,Normal,Normal host activity,,0,normal
+HOST-2f09020bb6,2026-03-03 12:51:34,192.168.83.149,windows,process_create,cmd.exe,services.exe,cmd.exe /c net view,3,Discovery,HIGH risk host event related to system_discovery,KNOWN-HIGH-00034,1,SMB_MULTI_STEP
+HOST-08108d5956,2026-03-03 12:53:10,192.168.83.150,user,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-4f70cae015,2026-03-03 12:54:07,192.168.83.149,user,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-71f1d9af74,2026-03-03 12:55:27,192.168.83.151,www-data,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-4d4f60713e,2026-03-03 12:56:59,192.168.83.151,www-data,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-0489fdeec4,2026-03-03 12:58:45,192.168.83.150,admin,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-70f3ee3a39,2026-03-03 12:59:38,192.168.83.1,admin,normal_process,mysqld,systemd,database service,1,Normal,Normal host activity,,0,normal
+HOST-a5afcf3568,2026-03-03 13:01:40,192.168.83.149,www-data,process_create,cmd.exe,services.exe,cmd.exe /c whoami,5,Execution,HIGH risk host event related to remote_command,KNOWN-HIGH-00036,1,SMB_MULTI_STEP
+HOST-3bebe16a2a,2026-03-03 13:02:34,192.168.83.149,windows,process_create,cmd.exe,services.exe,cmd.exe /c net view,3,Discovery,HIGH risk host event related to system_discovery,KNOWN-HIGH-00036,1,SMB_MULTI_STEP
+HOST-42a9c8675a,2026-03-03 13:03:09,192.168.83.150,system,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-02174ce225,2026-03-03 13:04:21,192.168.83.149,system,normal_process,python.exe,cmd.exe,script execution,1,Normal,Normal host activity,,0,normal
+HOST-a3c5cbb96c,2026-03-03 13:04:51,192.168.83.1,admin,normal_process,mysqld,systemd,database service,1,Normal,Normal host activity,,0,normal
+HOST-ee2100554e,2026-03-03 13:09:13,192.168.83.150,www-data,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-a66df8b5b1,2026-03-03 13:11:08,192.168.83.149,www-data,process_create,cmd.exe,services.exe,cmd.exe /c whoami,5,Execution,HIGH risk host event related to remote_command,KNOWN-HIGH-00038,1,SMB_MULTI_STEP
+HOST-32b84f079e,2026-03-03 13:11:14,192.168.83.151,admin,normal_process,mysqld,systemd,database service,1,Normal,Normal host activity,,0,normal
+HOST-283ad6523d,2026-03-03 13:12:01,192.168.83.150,system,normal_process,python.exe,cmd.exe,script execution,1,Normal,Normal host activity,,0,normal
+HOST-0cb2b1b030,2026-03-03 13:12:31,192.168.83.149,windows,process_create,cmd.exe,services.exe,cmd.exe /c net view,3,Discovery,HIGH risk host event related to system_discovery,KNOWN-HIGH-00038,1,SMB_MULTI_STEP
+HOST-b5ecce8ab7,2026-03-03 13:13:09,192.168.83.160,system,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-5a48d4a82a,2026-03-03 13:13:22,192.168.83.151,root,auth_event,sshd,systemd,Accepted password for root,5,Initial Access,HIGH risk host event related to login_success,KNOWN-HIGH-00032,1,SSH_BRUTE_FORCE
+HOST-5023a89708,2026-03-03 13:14:04,192.168.83.151,www-data,process_create,mysql,systemd,mysql -u root -p -h 127.0.0.1,4,Discovery,HIGH risk host event related to database_discovery,KNOWN-HIGH-00032,1,SSH_BRUTE_FORCE
+HOST-87bc8ff8a5,2026-03-03 13:14:06,192.168.83.149,system,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-4d81ec28b6,2026-03-03 13:15:04,192.168.83.160,user,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-88988a7ab3,2026-03-03 13:15:05,192.168.83.151,admin,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-0d1773b03d,2026-03-03 13:16:08,192.168.83.149,admin,process_create,cmd.exe,services.exe,cmd.exe /c whoami,5,Execution,HIGH risk host event related to remote_command,KNOWN-HIGH-00039,1,SMB_MULTI_STEP
+HOST-f71e8f37bb,2026-03-03 13:16:19,192.168.83.151,admin,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-dad987b45c,2026-03-03 13:17:37,192.168.83.149,windows,process_create,cmd.exe,services.exe,cmd.exe /c net view,3,Discovery,HIGH risk host event related to system_discovery,KNOWN-HIGH-00039,1,SMB_MULTI_STEP
+HOST-d1d12f3395,2026-03-03 13:21:34,192.168.83.149,admin,process_create,cmd.exe,services.exe,cmd.exe /c whoami,5,Execution,HIGH risk host event related to remote_command,KNOWN-HIGH-00025,1,SMB_MULTI_STEP
+HOST-0559b8db45,2026-03-03 13:21:34,192.168.83.149,windows,process_create,cmd.exe,services.exe,cmd.exe /c net view,3,Discovery,HIGH risk host event related to system_discovery,KNOWN-HIGH-00025,1,SMB_MULTI_STEP
+HOST-3dce521a0d,2026-03-03 13:22:42,192.168.83.160,admin,normal_process,python.exe,cmd.exe,script execution,1,Normal,Normal host activity,,0,normal
+HOST-d8bcd8d99c,2026-03-03 13:23:14,192.168.83.149,system,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-f493b726ed,2026-03-03 13:23:21,192.168.83.150,admin,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-449fa2bc74,2026-03-03 13:25:06,192.168.83.160,user,normal_process,python.exe,cmd.exe,script execution,1,Normal,Normal host activity,,0,normal
+HOST-a89bb56949,2026-03-03 13:27:45,192.168.83.1,admin,normal_process,python.exe,cmd.exe,script execution,1,Normal,Normal host activity,,0,normal
+HOST-1d391c85db,2026-03-03 13:28:44,192.168.83.149,admin,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-ca294aa45d,2026-03-03 13:30:28,192.168.83.150,admin,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-5d3885beca,2026-03-03 13:33:11,192.168.83.160,admin,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-97ff594e34,2026-03-03 13:34:55,192.168.83.151,admin,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-2873e4dcce,2026-03-03 13:35:20,192.168.83.1,www-data,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-94df9a4aed,2026-03-03 13:36:37,192.168.83.151,system,normal_process,mysqld,systemd,database service,1,Normal,Normal host activity,,0,normal
+HOST-f6e6c2561b,2026-03-03 13:36:55,192.168.83.150,system,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-df3db511da,2026-03-03 13:37:54,192.168.83.151,admin,auth_event,sshd,systemd,Accepted password for root,5,Initial Access,HIGH risk host event related to login_success,KNOWN-HIGH-00031,1,SSH_BRUTE_FORCE
+HOST-3d1dc7ed90,2026-03-03 13:39:08,192.168.83.150,user,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-4d57a6a39e,2026-03-03 13:39:49,192.168.83.151,windows,process_create,mysql,systemd,mysql -u root -p -h 127.0.0.1,4,Discovery,HIGH risk host event related to database_discovery,KNOWN-HIGH-00031,1,SSH_BRUTE_FORCE
+HOST-c5a6bb2218,2026-03-03 13:41:30,192.168.83.150,www-data,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-130a502b58,2026-03-03 13:43:17,192.168.83.149,user,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-b5760dd290,2026-03-03 13:45:40,192.168.83.151,www-data,process_create,mysql,systemd,mysql -u root -p -h 127.0.0.1,4,Discovery,HIGH risk host event related to database_discovery,KNOWN-HIGH-00028,1,SSH_BRUTE_FORCE
+HOST-c504fa21ce,2026-03-03 13:45:52,192.168.83.151,windows,auth_event,sshd,systemd,Accepted password for root,5,Initial Access,HIGH risk host event related to login_success,KNOWN-HIGH-00028,1,SSH_BRUTE_FORCE
+HOST-0d5d6fb399,2026-03-03 13:47:32,192.168.83.151,admin,normal_process,python.exe,cmd.exe,script execution,1,Normal,Normal host activity,,0,normal
+HOST-45df5eb24d,2026-03-03 13:47:55,192.168.83.1,user,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-a144e18510,2026-03-03 13:48:22,192.168.83.160,system,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-6fc01a6fc3,2026-03-03 13:49:01,192.168.83.149,system,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-1dd7a85538,2026-03-03 13:50:44,192.168.83.151,www-data,normal_process,python.exe,cmd.exe,script execution,1,Normal,Normal host activity,,0,normal
+HOST-87fbc10ce8,2026-03-03 13:52:02,192.168.83.151,root,auth_event,sshd,systemd,Accepted password for root,5,Initial Access,HIGH risk host event related to login_success,KNOWN-HIGH-00033,1,SSH_BRUTE_FORCE
+HOST-9bd3a82727,2026-03-03 13:52:43,192.168.83.151,admin,process_create,mysql,systemd,mysql -u root -p -h 127.0.0.1,4,Discovery,HIGH risk host event related to database_discovery,KNOWN-HIGH-00033,1,SSH_BRUTE_FORCE
+HOST-a59518769e,2026-03-03 13:53:16,192.168.83.151,www-data,auth_event,sshd,systemd,Accepted password for root,5,Initial Access,HIGH risk host event related to login_success,KNOWN-HIGH-00029,1,SSH_BRUTE_FORCE
+HOST-1ef45bdc06,2026-03-03 13:53:58,192.168.83.151,windows,process_create,mysql,systemd,mysql -u root -p -h 127.0.0.1,4,Discovery,HIGH risk host event related to database_discovery,KNOWN-HIGH-00029,1,SSH_BRUTE_FORCE
+HOST-4a108d3d32,2026-03-03 13:54:57,192.168.83.150,system,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-962d3e2f01,2026-03-03 14:00:18,192.168.83.1,user,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-11882fe823,2026-03-03 14:01:21,192.168.83.150,www-data,normal_process,python.exe,cmd.exe,script execution,1,Normal,Normal host activity,,0,normal
+HOST-0bf31b6244,2026-03-03 14:04:27,192.168.83.151,www-data,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-33f176abc6,2026-03-03 14:06:54,192.168.83.149,admin,process_create,cmd.exe,services.exe,cmd.exe /c whoami,5,Execution,HIGH risk host event related to remote_command,KNOWN-HIGH-00035,1,SMB_MULTI_STEP
+HOST-c93f6050c5,2026-03-03 14:07:37,192.168.83.149,www-data,process_create,cmd.exe,services.exe,cmd.exe /c net view,3,Discovery,HIGH risk host event related to system_discovery,KNOWN-HIGH-00035,1,SMB_MULTI_STEP
+HOST-a6aa4eac76,2026-03-03 14:10:03,192.168.83.150,admin,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-03b72c103e,2026-03-03 14:14:32,192.168.83.149,system,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-f46a5389fb,2026-03-03 14:14:53,192.168.83.149,system,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-b852c286d4,2026-03-03 14:15:07,192.168.83.150,www-data,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-9018ad50fb,2026-03-03 14:15:57,192.168.83.1,user,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-5bc9b5ce5c,2026-03-03 14:18:17,192.168.83.151,www-data,normal_process,python.exe,cmd.exe,script execution,1,Normal,Normal host activity,,0,normal
+HOST-ee4d74897e,2026-03-03 14:20:08,192.168.83.149,system,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-285021c8de,2026-03-03 14:24:07,192.168.83.1,admin,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-5886f4199b,2026-03-03 14:25:40,192.168.83.160,user,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-e27218ccf9,2026-03-03 14:25:57,192.168.83.151,admin,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-64fa34e01b,2026-03-03 14:27:16,192.168.83.151,www-data,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-32cc610076,2026-03-03 14:33:59,192.168.83.151,system,normal_process,python.exe,cmd.exe,script execution,1,Normal,Normal host activity,,0,normal
+HOST-9a007b7b60,2026-03-03 14:35:03,192.168.83.151,www-data,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-6044b5ad15,2026-03-03 14:38:57,192.168.83.151,system,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-17151ee949,2026-03-03 14:40:35,192.168.83.149,admin,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-4a31e92aae,2026-03-03 14:40:51,192.168.83.149,system,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-5ffb4f763c,2026-03-03 14:41:33,192.168.83.150,system,normal_process,mysqld,systemd,database service,1,Normal,Normal host activity,,0,normal
+HOST-cf99507f9d,2026-03-03 14:41:50,192.168.83.1,user,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-e194820c17,2026-03-03 14:42:11,192.168.83.149,user,normal_process,python.exe,cmd.exe,script execution,1,Normal,Normal host activity,,0,normal
+HOST-d154c22c69,2026-03-03 14:42:43,192.168.83.1,system,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-4dc9fed51c,2026-03-03 14:43:03,192.168.83.151,user,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-3cb8664852,2026-03-03 14:43:12,192.168.83.150,system,normal_process,python.exe,cmd.exe,script execution,1,Normal,Normal host activity,,0,normal
+HOST-1b8fe7f39d,2026-03-03 14:43:59,192.168.83.160,www-data,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-14ae52980d,2026-03-03 14:50:12,192.168.83.150,user,normal_process,mysqld,systemd,database service,1,Normal,Normal host activity,,0,normal
+HOST-5341179ca0,2026-03-03 14:50:47,192.168.83.1,www-data,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-3ef5a35861,2026-03-03 14:53:01,192.168.83.1,system,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-b0bf7f4a0f,2026-03-03 14:53:06,192.168.83.1,user,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-9684e65388,2026-03-03 14:53:51,192.168.83.1,system,normal_process,mysqld,systemd,database service,1,Normal,Normal host activity,,0,normal
+HOST-e0b6c36c26,2026-03-03 14:54:21,192.168.83.150,user,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-4b327a22fa,2026-03-03 14:54:41,192.168.83.151,admin,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-f7fae72bc6,2026-03-03 14:55:00,192.168.83.160,admin,normal_process,mysqld,systemd,database service,1,Normal,Normal host activity,,0,normal
+HOST-ab648878c5,2026-03-03 14:55:20,192.168.83.149,admin,process_create,cmd.exe,services.exe,cmd.exe /c whoami,5,Execution,HIGH risk host event related to remote_command,KNOWN-HIGH-00042,1,SMB_MULTI_STEP
+HOST-fc50d2555f,2026-03-03 14:55:28,192.168.83.149,www-data,process_create,cmd.exe,services.exe,cmd.exe /c net view,3,Discovery,HIGH risk host event related to system_discovery,KNOWN-HIGH-00042,1,SMB_MULTI_STEP
+HOST-8fe3d66ccb,2026-03-03 14:59:53,192.168.83.160,www-data,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-6d0f0d617a,2026-03-03 15:00:27,192.168.83.1,user,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-5b0cdd75e6,2026-03-03 15:01:16,192.168.83.151,system,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-9fc368a2e2,2026-03-03 15:02:54,192.168.83.149,user,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-31ad0509ee,2026-03-03 15:05:17,192.168.83.160,user,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-1e1573ba34,2026-03-03 15:13:35,192.168.83.149,system,normal_process,python.exe,cmd.exe,script execution,1,Normal,Normal host activity,,0,normal
+HOST-e2e7fb27a1,2026-03-03 15:14:53,192.168.83.149,user,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-b0bd05bda2,2026-03-03 15:19:39,192.168.83.151,user,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-0ddb24a06f,2026-03-03 15:21:20,192.168.83.149,root,process_create,cmd.exe,services.exe,cmd.exe /c whoami,5,Execution,HIGH risk host event related to remote_command,KNOWN-HIGH-00040,1,SMB_MULTI_STEP
+HOST-e355b8f1d0,2026-03-03 15:21:52,192.168.83.149,root,process_create,cmd.exe,services.exe,cmd.exe /c net view,3,Discovery,HIGH risk host event related to system_discovery,KNOWN-HIGH-00040,1,SMB_MULTI_STEP
+HOST-399773bc34,2026-03-03 15:25:22,192.168.83.149,system,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-28d43f5de6,2026-03-03 15:34:53,192.168.83.149,admin,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-51c3e8bc88,2026-03-03 15:35:23,192.168.83.149,www-data,normal_process,mysqld,systemd,database service,1,Normal,Normal host activity,,0,normal
+HOST-ef3e6a8ee0,2026-03-03 15:36:32,192.168.83.160,admin,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-22951885f2,2026-03-03 15:38:57,192.168.83.1,www-data,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-b2a87e55a8,2026-03-03 15:39:41,192.168.83.160,admin,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-5e035f797c,2026-03-03 15:42:02,192.168.83.151,www-data,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-aa7eb8d2b2,2026-03-03 15:45:37,192.168.83.149,admin,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-62306990cf,2026-03-03 15:46:50,192.168.83.150,user,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-45175a3c3b,2026-03-03 15:47:37,192.168.83.160,admin,normal_process,mysqld,systemd,database service,1,Normal,Normal host activity,,0,normal
+HOST-96877b5a99,2026-03-03 15:48:02,192.168.83.149,admin,normal_process,mysqld,systemd,database service,1,Normal,Normal host activity,,0,normal
+HOST-81b9369166,2026-03-03 15:48:19,192.168.83.151,admin,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-32bc96173b,2026-03-03 15:48:30,192.168.83.150,system,normal_process,python.exe,cmd.exe,script execution,1,Normal,Normal host activity,,0,normal
+HOST-c5a82ae444,2026-03-03 15:49:44,192.168.83.1,admin,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-1c377d07ec,2026-03-03 15:52:56,192.168.83.160,system,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-07e89931a0,2026-03-03 15:53:40,192.168.83.160,www-data,normal_process,python.exe,cmd.exe,script execution,1,Normal,Normal host activity,,0,normal
+HOST-b404e5613a,2026-03-03 15:55:41,192.168.83.1,user,normal_process,python.exe,cmd.exe,script execution,1,Normal,Normal host activity,,0,normal
+HOST-154685bd3d,2026-03-03 15:55:55,192.168.83.160,admin,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-3726b1b9a3,2026-03-03 15:56:40,192.168.83.1,user,normal_process,nginx,systemd,web service,1,Normal,Normal host activity,,0,normal
+HOST-9424fbe4ab,2026-03-03 15:59:08,192.168.83.150,admin,normal_process,svchost.exe,services.exe,system service,1,Normal,Normal host activity,,0,normal
+HOST-d48bdb2c5a,2026-03-03 15:59:40,192.168.83.1,user,normal_process,chrome.exe,explorer.exe,browser activity,1,Normal,Normal host activity,,0,normal
+HOST-09652f0473,2026-03-04 08:12:35,192.168.83.160,admin,process_create,powershell.exe,WINWORD.EXE,powershell -nop -w hidden -enc <encoded>,4,Execution,Suspicious encoded PowerShell,UNKNOWN-00001,1,LOW_AND_SLOW_CROSS_HOST
+HOST-fc8db80817,2026-03-04 08:14:30,192.168.83.151,admin,process_create,mysqldump,bash,mysqldump -u root important_db,4,Collection,Suspicious database dump,UNKNOWN-00001,1,LOW_AND_SLOW_CROSS_HOST
+HOST-586692bf01,2026-03-04 08:23:35,192.168.83.160,user,process_create,powershell.exe,WINWORD.EXE,powershell -nop -w hidden -enc <encoded>,4,Execution,Suspicious encoded PowerShell,UNKNOWN-00002,1,LOW_AND_SLOW_CROSS_HOST
+HOST-b0b48b2e5e,2026-03-04 08:25:30,192.168.83.151,admin,process_create,mysqldump,bash,mysqldump -u root important_db,4,Collection,Suspicious database dump,UNKNOWN-00002,1,LOW_AND_SLOW_CROSS_HOST
+HOST-35ea778c3c,2026-03-04 08:34:35,192.168.83.160,user,process_create,powershell.exe,WINWORD.EXE,powershell -nop -w hidden -enc <encoded>,4,Execution,Suspicious encoded PowerShell,UNKNOWN-00003,1,LOW_AND_SLOW_CROSS_HOST
+HOST-045569398d,2026-03-04 08:36:30,192.168.83.151,admin,process_create,mysqldump,bash,mysqldump -u root important_db,4,Collection,Suspicious database dump,UNKNOWN-00003,1,LOW_AND_SLOW_CROSS_HOST
+HOST-4cf8738bcf,2026-03-04 08:45:35,192.168.83.160,admin,process_create,powershell.exe,WINWORD.EXE,powershell -nop -w hidden -enc <encoded>,4,Execution,Suspicious encoded PowerShell,UNKNOWN-00004,1,LOW_AND_SLOW_CROSS_HOST
+HOST-247820a7dc,2026-03-04 08:47:30,192.168.83.151,user,process_create,mysqldump,bash,mysqldump -u root important_db,4,Collection,Suspicious database dump,UNKNOWN-00004,1,LOW_AND_SLOW_CROSS_HOST
+HOST-69915ab14f,2026-03-04 08:56:35,192.168.83.160,root,process_create,powershell.exe,WINWORD.EXE,powershell -nop -w hidden -enc <encoded>,4,Execution,Suspicious encoded PowerShell,UNKNOWN-00005,1,LOW_AND_SLOW_CROSS_HOST
+HOST-39d5fbc594,2026-03-04 08:58:30,192.168.83.151,user,process_create,mysqldump,bash,mysqldump -u root important_db,4,Collection,Suspicious database dump,UNKNOWN-00005,1,LOW_AND_SLOW_CROSS_HOST
+HOST-d372063bc8,2026-03-04 09:07:35,192.168.83.160,user,process_create,powershell.exe,WINWORD.EXE,powershell -nop -w hidden -enc <encoded>,4,Execution,Suspicious encoded PowerShell,UNKNOWN-00006,1,LOW_AND_SLOW_CROSS_HOST
+HOST-8948f2b471,2026-03-04 09:09:30,192.168.83.151,user,process_create,mysqldump,bash,mysqldump -u root important_db,4,Collection,Suspicious database dump,UNKNOWN-00006,1,LOW_AND_SLOW_CROSS_HOST
+HOST-ed59b3b8c1,2026-03-04 09:18:35,192.168.83.160,user,process_create,powershell.exe,WINWORD.EXE,powershell -nop -w hidden -enc <encoded>,4,Execution,Suspicious encoded PowerShell,UNKNOWN-00007,1,LOW_AND_SLOW_CROSS_HOST
+HOST-83c92746c7,2026-03-04 09:20:30,192.168.83.151,user,process_create,mysqldump,bash,mysqldump -u root important_db,4,Collection,Suspicious database dump,UNKNOWN-00007,1,LOW_AND_SLOW_CROSS_HOST
+HOST-6ceae8a4dc,2026-03-04 09:29:35,192.168.83.160,user,process_create,powershell.exe,WINWORD.EXE,powershell -nop -w hidden -enc <encoded>,4,Execution,Suspicious encoded PowerShell,UNKNOWN-00008,1,LOW_AND_SLOW_CROSS_HOST
+HOST-e3db20fd51,2026-03-04 09:31:30,192.168.83.151,user,process_create,mysqldump,bash,mysqldump -u root important_db,4,Collection,Suspicious database dump,UNKNOWN-00008,1,LOW_AND_SLOW_CROSS_HOST
+HOST-19ea6f9b9d,2026-03-04 09:40:35,192.168.83.160,root,process_create,powershell.exe,WINWORD.EXE,powershell -nop -w hidden -enc <encoded>,4,Execution,Suspicious encoded PowerShell,UNKNOWN-00009,1,LOW_AND_SLOW_CROSS_HOST
+HOST-733ea81f8a,2026-03-04 09:42:30,192.168.83.151,user,process_create,mysqldump,bash,mysqldump -u root important_db,4,Collection,Suspicious database dump,UNKNOWN-00009,1,LOW_AND_SLOW_CROSS_HOST
+HOST-f902e7d101,2026-03-04 09:51:35,192.168.83.160,admin,process_create,powershell.exe,WINWORD.EXE,powershell -nop -w hidden -enc <encoded>,4,Execution,Suspicious encoded PowerShell,UNKNOWN-00010,1,LOW_AND_SLOW_CROSS_HOST
+HOST-44420c3798,2026-03-04 09:53:30,192.168.83.151,root,process_create,mysqldump,bash,mysqldump -u root important_db,4,Collection,Suspicious database dump,UNKNOWN-00010,1,LOW_AND_SLOW_CROSS_HOST
+HOST-6b5e55bd24,2026-03-04 10:02:35,192.168.83.160,root,process_create,powershell.exe,WINWORD.EXE,powershell -nop -w hidden -enc <encoded>,4,Execution,Suspicious encoded PowerShell,UNKNOWN-00011,1,LOW_AND_SLOW_CROSS_HOST
+HOST-0c62a4fded,2026-03-04 10:04:30,192.168.83.151,user,process_create,mysqldump,bash,mysqldump -u root important_db,4,Collection,Suspicious database dump,UNKNOWN-00011,1,LOW_AND_SLOW_CROSS_HOST
+HOST-af0373bf3d,2026-03-04 10:13:35,192.168.83.160,admin,process_create,powershell.exe,WINWORD.EXE,powershell -nop -w hidden -enc <encoded>,4,Execution,Suspicious encoded PowerShell,UNKNOWN-00012,1,LOW_AND_SLOW_CROSS_HOST
+HOST-075f1b7341,2026-03-04 10:15:30,192.168.83.151,user,process_create,mysqldump,bash,mysqldump -u root important_db,4,Collection,Suspicious database dump,UNKNOWN-00012,1,LOW_AND_SLOW_CROSS_HOST
+HOST-28639567bd,2026-03-04 10:24:35,192.168.83.160,user,process_create,powershell.exe,WINWORD.EXE,powershell -nop -w hidden -enc <encoded>,4,Execution,Suspicious encoded PowerShell,UNKNOWN-00013,1,LOW_AND_SLOW_CROSS_HOST
+HOST-557c6c18ba,2026-03-04 10:26:30,192.168.83.151,admin,process_create,mysqldump,bash,mysqldump -u root important_db,4,Collection,Suspicious database dump,UNKNOWN-00013,1,LOW_AND_SLOW_CROSS_HOST
+HOST-cf915be7d8,2026-03-04 10:35:35,192.168.83.160,root,process_create,powershell.exe,WINWORD.EXE,powershell -nop -w hidden -enc <encoded>,4,Execution,Suspicious encoded PowerShell,UNKNOWN-00014,1,LOW_AND_SLOW_CROSS_HOST
+HOST-6f3bb3a73c,2026-03-04 10:37:30,192.168.83.151,admin,process_create,mysqldump,bash,mysqldump -u root important_db,4,Collection,Suspicious database dump,UNKNOWN-00014,1,LOW_AND_SLOW_CROSS_HOST
+HOST-67252b0f51,2026-03-04 10:46:35,192.168.83.160,root,process_create,powershell.exe,WINWORD.EXE,powershell -nop -w hidden -enc <encoded>,4,Execution,Suspicious encoded PowerShell,UNKNOWN-00015,1,LOW_AND_SLOW_CROSS_HOST
+HOST-c667b365a4,2026-03-04 10:48:30,192.168.83.151,root,process_create,mysqldump,bash,mysqldump -u root important_db,4,Collection,Suspicious database dump,UNKNOWN-00015,1,LOW_AND_SLOW_CROSS_HOST
+HOST-364ef89ce8,2026-03-04 10:57:35,192.168.83.160,root,process_create,powershell.exe,WINWORD.EXE,powershell -nop -w hidden -enc <encoded>,4,Execution,Suspicious encoded PowerShell,UNKNOWN-00016,1,LOW_AND_SLOW_CROSS_HOST
+HOST-db9282a433,2026-03-04 10:59:30,192.168.83.151,admin,process_create,mysqldump,bash,mysqldump -u root important_db,4,Collection,Suspicious database dump,UNKNOWN-00016,1,LOW_AND_SLOW_CROSS_HOST
+HOST-bd7d078960,2026-03-04 11:08:35,192.168.83.160,root,process_create,powershell.exe,WINWORD.EXE,powershell -nop -w hidden -enc <encoded>,4,Execution,Suspicious encoded PowerShell,UNKNOWN-00017,1,LOW_AND_SLOW_CROSS_HOST
+HOST-ac2729f267,2026-03-04 11:10:30,192.168.83.151,admin,process_create,mysqldump,bash,mysqldump -u root important_db,4,Collection,Suspicious database dump,UNKNOWN-00017,1,LOW_AND_SLOW_CROSS_HOST
+HOST-01dfff70fe,2026-03-04 11:19:35,192.168.83.160,user,process_create,powershell.exe,WINWORD.EXE,powershell -nop -w hidden -enc <encoded>,4,Execution,Suspicious encoded PowerShell,UNKNOWN-00018,1,LOW_AND_SLOW_CROSS_HOST
+HOST-0814a7b554,2026-03-04 11:21:30,192.168.83.151,admin,process_create,mysqldump,bash,mysqldump -u root important_db,4,Collection,Suspicious database dump,UNKNOWN-00018,1,LOW_AND_SLOW_CROSS_HOST
+HOST-b0db84f171,2026-03-04 11:30:35,192.168.83.160,user,process_create,powershell.exe,WINWORD.EXE,powershell -nop -w hidden -enc <encoded>,4,Execution,Suspicious encoded PowerShell,UNKNOWN-00019,1,LOW_AND_SLOW_CROSS_HOST
+HOST-ae0e807b24,2026-03-04 11:32:30,192.168.83.151,root,process_create,mysqldump,bash,mysqldump -u root important_db,4,Collection,Suspicious database dump,UNKNOWN-00019,1,LOW_AND_SLOW_CROSS_HOST
+HOST-405e4dc9e3,2026-03-04 11:41:35,192.168.83.160,root,process_create,powershell.exe,WINWORD.EXE,powershell -nop -w hidden -enc <encoded>,4,Execution,Suspicious encoded PowerShell,UNKNOWN-00020,1,LOW_AND_SLOW_CROSS_HOST
+HOST-654d3c43b1,2026-03-04 11:43:30,192.168.83.151,admin,process_create,mysqldump,bash,mysqldump -u root important_db,4,Collection,Suspicious database dump,UNKNOWN-00020,1,LOW_AND_SLOW_CROSS_HOST
+HOST-fa4bf858aa,2026-03-04 11:52:35,192.168.83.160,root,process_create,powershell.exe,WINWORD.EXE,powershell -nop -w hidden -enc <encoded>,4,Execution,Suspicious encoded PowerShell,UNKNOWN-00021,1,LOW_AND_SLOW_CROSS_HOST
+HOST-79df09a0a1,2026-03-04 11:54:30,192.168.83.151,root,process_create,mysqldump,bash,mysqldump -u root important_db,4,Collection,Suspicious database dump,UNKNOWN-00021,1,LOW_AND_SLOW_CROSS_HOST
+HOST-8507f6dfca,2026-03-04 12:03:35,192.168.83.160,admin,process_create,powershell.exe,WINWORD.EXE,powershell -nop -w hidden -enc <encoded>,4,Execution,Suspicious encoded PowerShell,UNKNOWN-00022,1,LOW_AND_SLOW_CROSS_HOST
+HOST-6092513785,2026-03-04 12:05:30,192.168.83.151,user,process_create,mysqldump,bash,mysqldump -u root important_db,4,Collection,Suspicious database dump,UNKNOWN-00022,1,LOW_AND_SLOW_CROSS_HOST
+HOST-e37e0f840c,2026-03-04 12:14:35,192.168.83.160,user,process_create,powershell.exe,WINWORD.EXE,powershell -nop -w hidden -enc <encoded>,4,Execution,Suspicious encoded PowerShell,UNKNOWN-00023,1,LOW_AND_SLOW_CROSS_HOST
+HOST-5c1ce56592,2026-03-04 12:16:30,192.168.83.151,admin,process_create,mysqldump,bash,mysqldump -u root important_db,4,Collection,Suspicious database dump,UNKNOWN-00023,1,LOW_AND_SLOW_CROSS_HOST
+HOST-77bf70ddbd,2026-03-04 12:25:35,192.168.83.160,root,process_create,powershell.exe,WINWORD.EXE,powershell -nop -w hidden -enc <encoded>,4,Execution,Suspicious encoded PowerShell,UNKNOWN-00024,1,LOW_AND_SLOW_CROSS_HOST
+HOST-4ce4b68a5f,2026-03-04 12:27:30,192.168.83.151,admin,process_create,mysqldump,bash,mysqldump -u root important_db,4,Collection,Suspicious database dump,UNKNOWN-00024,1,LOW_AND_SLOW_CROSS_HOST
+HOST-4b85b13ac7,2026-03-04 12:36:35,192.168.83.160,user,process_create,powershell.exe,WINWORD.EXE,powershell -nop -w hidden -enc <encoded>,4,Execution,Suspicious encoded PowerShell,UNKNOWN-00025,1,LOW_AND_SLOW_CROSS_HOST
+HOST-3b61adb202,2026-03-04 12:38:30,192.168.83.151,user,process_create,mysqldump,bash,mysqldump -u root important_db,4,Collection,Suspicious database dump,UNKNOWN-00025,1,LOW_AND_SLOW_CROSS_HOST
+HOST-8f2fb885ab,2026-03-04 12:47:35,192.168.83.160,root,process_create,powershell.exe,WINWORD.EXE,powershell -nop -w hidden -enc <encoded>,4,Execution,Suspicious encoded PowerShell,UNKNOWN-00026,1,LOW_AND_SLOW_CROSS_HOST
+HOST-78c022fa94,2026-03-04 12:49:30,192.168.83.151,root,process_create,mysqldump,bash,mysqldump -u root important_db,4,Collection,Suspicious database dump,UNKNOWN-00026,1,LOW_AND_SLOW_CROSS_HOST
+HOST-03077be29c,2026-03-04 12:58:35,192.168.83.160,user,process_create,powershell.exe,WINWORD.EXE,powershell -nop -w hidden -enc <encoded>,4,Execution,Suspicious encoded PowerShell,UNKNOWN-00027,1,LOW_AND_SLOW_CROSS_HOST
+HOST-c72e607a2e,2026-03-04 13:00:30,192.168.83.151,admin,process_create,mysqldump,bash,mysqldump -u root important_db,4,Collection,Suspicious database dump,UNKNOWN-00027,1,LOW_AND_SLOW_CROSS_HOST
+HOST-ef1999042d,2026-03-04 13:09:35,192.168.83.160,user,process_create,powershell.exe,WINWORD.EXE,powershell -nop -w hidden -enc <encoded>,4,Execution,Suspicious encoded PowerShell,UNKNOWN-00028,1,LOW_AND_SLOW_CROSS_HOST
+HOST-1fc466a11f,2026-03-04 13:11:30,192.168.83.151,admin,process_create,mysqldump,bash,mysqldump -u root important_db,4,Collection,Suspicious database dump,UNKNOWN-00028,1,LOW_AND_SLOW_CROSS_HOST
+HOST-f63379ae82,2026-03-04 13:20:35,192.168.83.160,root,process_create,powershell.exe,WINWORD.EXE,powershell -nop -w hidden -enc <encoded>,4,Execution,Suspicious encoded PowerShell,UNKNOWN-00029,1,LOW_AND_SLOW_CROSS_HOST
+HOST-23f88aab7b,2026-03-04 13:22:30,192.168.83.151,root,process_create,mysqldump,bash,mysqldump -u root important_db,4,Collection,Suspicious database dump,UNKNOWN-00029,1,LOW_AND_SLOW_CROSS_HOST
+HOST-bad3fb343b,2026-03-04 13:31:35,192.168.83.160,user,process_create,powershell.exe,WINWORD.EXE,powershell -nop -w hidden -enc <encoded>,4,Execution,Suspicious encoded PowerShell,UNKNOWN-00030,1,LOW_AND_SLOW_CROSS_HOST
+HOST-f892725af3,2026-03-04 13:33:30,192.168.83.151,root,process_create,mysqldump,bash,mysqldump -u root important_db,4,Collection,Suspicious database dump,UNKNOWN-00030,1,LOW_AND_SLOW_CROSS_HOST
+HOST-2def24ef9c,2026-03-04 13:42:35,192.168.83.160,root,process_create,powershell.exe,WINWORD.EXE,powershell -nop -w hidden -enc <encoded>,4,Execution,Suspicious encoded PowerShell,UNKNOWN-00031,1,LOW_AND_SLOW_CROSS_HOST
+HOST-db121bed1c,2026-03-04 13:44:30,192.168.83.151,user,process_create,mysqldump,bash,mysqldump -u root important_db,4,Collection,Suspicious database dump,UNKNOWN-00031,1,LOW_AND_SLOW_CROSS_HOST

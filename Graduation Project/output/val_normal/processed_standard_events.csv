@@ -1,0 +1,290 @@
+﻿event_id,timestamp,source,src_ip,dst_ip,src_port,dst_port,protocol,event_type,attack_stage,severity,asset_id,asset_importance,description,raw_log_id,label_chain_id,is_attack,attack_family
+STD-FW-FW-30fbc111d8,2026-03-02 08:00:55,firewall,103.45.67.89,192.168.83.151,48230,80,TCP,connection,Normal,1,数据库服务器,5,Normal or unrelated network connection,FW-30fbc111d8,,0,normal
+STD-IDS-IDS-494993ca40,2026-03-02 08:01:27,ids,45.77.12.21,192.168.83.150,45254,22,TCP,low_risk_alert,Normal,1,Web服务器,4,ET POLICY Possible Self Signed SSL Certificate,IDS-494993ca40,,0,normal
+STD-FW-FW-92697a2f90,2026-03-02 08:05:06,firewall,202.120.36.11,192.168.83.1,49216,53,TCP,connection,Normal,1,安全网关,5,Normal or unrelated network connection,FW-92697a2f90,,0,normal
+STD-FW-FW-fa7ae86436,2026-03-02 08:05:17,firewall,103.45.67.89,192.168.83.160,44138,445,TCP,connection,Normal,1,办公终端,2,Normal or unrelated network connection,FW-fa7ae86436,,0,normal
+STD-HOST-HOST-cd7a33afb6,2026-03-02 08:07:02,host,,192.168.83.160,,,LOCAL,normal_process,Normal,1,办公终端,2,svchost.exe | system service,HOST-cd7a33afb6,,0,normal
+STD-HOST-HOST-457e4dbe34,2026-03-02 08:09:06,host,,192.168.83.151,,,LOCAL,normal_process,Normal,1,数据库服务器,5,nginx | web service,HOST-457e4dbe34,,0,normal
+STD-FW-FW-7c45a4198a,2026-03-02 08:10:31,firewall,192.168.83.42,192.168.83.149,43404,53,TCP,connection,Normal,1,Windows7漏洞主机,5,Normal or unrelated network connection,FW-7c45a4198a,,0,normal
+STD-FW-FW-0b226002f6,2026-03-02 08:10:58,firewall,185.199.108.153,192.168.83.149,37842,443,TCP,connection,Normal,1,Windows7漏洞主机,5,Normal or unrelated network connection,FW-0b226002f6,,0,normal
+STD-IDS-IDS-fb6c11bbec,2026-03-02 08:11:32,ids,192.168.83.118,192.168.83.151,35868,443,TCP,low_risk_alert,Normal,1,数据库服务器,5,ET INFO DNS Query,IDS-fb6c11bbec,,0,normal
+STD-FW-FW-11f7cee4ba,2026-03-02 08:15:40,firewall,192.168.83.90,192.168.83.149,56945,53,TCP,connection,Normal,1,Windows7漏洞主机,5,Normal or unrelated network connection,FW-11f7cee4ba,,0,normal
+STD-FW-FW-2e93d685bb,2026-03-02 08:17:39,firewall,77.88.55.10,192.168.83.160,50871,3306,TCP,connection,Normal,1,办公终端,2,Normal or unrelated network connection,FW-2e93d685bb,,0,normal
+STD-FW-FW-c286148851,2026-03-02 08:18:16,firewall,77.88.55.10,192.168.83.150,53080,3389,TCP,connection,Normal,1,Web服务器,4,Normal or unrelated network connection,FW-c286148851,,0,normal
+STD-FW-FW-cff5b6799a,2026-03-02 08:18:48,firewall,192.168.83.12,192.168.83.151,34067,80,TCP,connection,Normal,1,数据库服务器,5,Normal or unrelated network connection,FW-cff5b6799a,,0,normal
+STD-IDS-IDS-76f1093336,2026-03-02 08:20:36,ids,192.168.83.180,192.168.83.151,33076,80,TCP,low_risk_alert,Normal,1,数据库服务器,5,ET POLICY Possible Self Signed SSL Certificate,IDS-76f1093336,,0,normal
+STD-HOST-HOST-70c2db4ef1,2026-03-02 08:21:28,host,,192.168.83.150,,,LOCAL,normal_process,Normal,1,Web服务器,4,mysqld | database service,HOST-70c2db4ef1,,0,normal
+STD-IDS-IDS-d6f72bfcdb,2026-03-02 08:23:43,ids,192.168.83.97,192.168.83.1,50929,445,TCP,low_risk_alert,Normal,1,安全网关,5,ET INFO External IP Lookup,IDS-d6f72bfcdb,,0,normal
+STD-FW-FW-d3d54b1d0e,2026-03-02 08:24:03,firewall,103.45.67.89,192.168.83.150,35575,22,TCP,connection,Normal,1,Web服务器,4,Normal or unrelated network connection,FW-d3d54b1d0e,,0,normal
+STD-HOST-HOST-1b6d4ce2e5,2026-03-02 08:26:18,host,,192.168.83.151,,,LOCAL,normal_process,Normal,1,数据库服务器,5,chrome.exe | browser activity,HOST-1b6d4ce2e5,,0,normal
+STD-FW-FW-6bc674a4c2,2026-03-02 08:28:53,firewall,192.168.83.249,192.168.83.150,33147,22,TCP,connection,Normal,1,Web服务器,4,Normal or unrelated network connection,FW-6bc674a4c2,,0,normal
+STD-FW-FW-1934ba1642,2026-03-02 08:40:55,firewall,192.168.83.35,192.168.83.160,35114,80,TCP,connection,Normal,1,办公终端,2,Normal or unrelated network connection,FW-1934ba1642,,0,normal
+STD-HOST-HOST-ed18196123,2026-03-02 08:42:18,host,,192.168.83.160,,,LOCAL,normal_process,Normal,1,办公终端,2,python.exe | script execution,HOST-ed18196123,,0,normal
+STD-FW-FW-08b2afb852,2026-03-02 08:42:20,firewall,202.120.36.11,192.168.83.160,52684,22,TCP,connection,Normal,1,办公终端,2,Normal or unrelated network connection,FW-08b2afb852,,0,normal
+STD-FW-FW-67781a5434,2026-03-02 08:43:10,firewall,192.168.83.119,192.168.83.160,30468,22,TCP,connection,Normal,1,办公终端,2,Normal or unrelated network connection,FW-67781a5434,,0,normal
+STD-FW-FW-acfd016db0,2026-03-02 08:43:25,firewall,192.168.83.171,192.168.83.1,47504,22,TCP,connection,Normal,1,安全网关,5,Normal or unrelated network connection,FW-acfd016db0,,0,normal
+STD-IDS-IDS-ed1836a700,2026-03-02 08:45:11,ids,156.245.88.23,192.168.83.151,43012,80,TCP,low_risk_alert,Normal,1,数据库服务器,5,ET POLICY Suspicious User-Agent,IDS-ed1836a700,,0,normal
+STD-IDS-IDS-986ca23391,2026-03-02 08:48:22,ids,185.199.108.153,192.168.83.1,45482,443,TCP,low_risk_alert,Normal,1,安全网关,5,ET INFO DNS Query,IDS-986ca23391,,0,normal
+STD-FW-FW-4d748d3b3a,2026-03-02 08:49:10,firewall,202.120.36.11,192.168.83.160,37721,53,TCP,connection,Normal,1,办公终端,2,Normal or unrelated network connection,FW-4d748d3b3a,,0,normal
+STD-IDS-IDS-b756650643,2026-03-02 08:51:32,ids,202.120.36.11,192.168.83.149,49759,22,TCP,low_risk_alert,Normal,1,Windows7漏洞主机,5,ET POLICY Possible Self Signed SSL Certificate,IDS-b756650643,,0,normal
+STD-FW-FW-6c24c580ab,2026-03-02 08:51:52,firewall,192.168.83.71,192.168.83.151,36357,80,TCP,connection,Normal,1,数据库服务器,5,Normal or unrelated network connection,FW-6c24c580ab,,0,normal
+STD-FW-FW-1adc9ee523,2026-03-02 08:52:12,firewall,192.168.83.151,192.168.83.151,53851,53,TCP,connection,Normal,1,数据库服务器,5,Normal or unrelated network connection,FW-1adc9ee523,,0,normal
+STD-IDS-IDS-2a868cf99d,2026-03-02 08:54:53,ids,156.245.88.23,192.168.83.151,34549,3306,TCP,low_risk_alert,Normal,1,数据库服务器,5,ET INFO DNS Query,IDS-2a868cf99d,,0,normal
+STD-HOST-HOST-b11c6b5af2,2026-03-02 08:57:54,host,,192.168.83.160,,,LOCAL,normal_process,Normal,1,办公终端,2,chrome.exe | browser activity,HOST-b11c6b5af2,,0,normal
+STD-HOST-HOST-e41b7e2286,2026-03-02 09:00:03,host,,192.168.83.149,,,LOCAL,normal_process,Normal,1,Windows7漏洞主机,5,chrome.exe | browser activity,HOST-e41b7e2286,,0,normal
+STD-FW-FW-2b77bc7463,2026-03-02 09:00:11,firewall,103.45.67.89,192.168.83.1,51410,22,TCP,connection,Normal,1,安全网关,5,Normal or unrelated network connection,FW-2b77bc7463,,0,normal
+STD-IDS-IDS-815035b694,2026-03-02 09:00:13,ids,77.88.55.10,192.168.83.151,38539,53,TCP,low_risk_alert,Normal,1,数据库服务器,5,ET POLICY Suspicious User-Agent,IDS-815035b694,,0,normal
+STD-FW-FW-c5db18105f,2026-03-02 09:00:25,firewall,185.199.108.153,192.168.83.149,56759,3306,TCP,connection,Normal,1,Windows7漏洞主机,5,Normal or unrelated network connection,FW-c5db18105f,,0,normal
+STD-FW-FW-1265381d50,2026-03-02 09:06:16,firewall,77.88.55.10,192.168.83.149,44326,3306,TCP,connection,Normal,1,Windows7漏洞主机,5,Normal or unrelated network connection,FW-1265381d50,,0,normal
+STD-FW-FW-1eba2cd96f,2026-03-02 09:06:50,firewall,185.199.108.153,192.168.83.1,47573,3389,TCP,connection,Normal,1,安全网关,5,Normal or unrelated network connection,FW-1eba2cd96f,,0,normal
+STD-FW-FW-6191277944,2026-03-02 09:08:08,firewall,192.168.83.211,192.168.83.1,54240,22,TCP,connection,Normal,1,安全网关,5,Normal or unrelated network connection,FW-6191277944,,0,normal
+STD-HOST-HOST-0b33edb041,2026-03-02 09:09:21,host,,192.168.83.150,,,LOCAL,normal_process,Normal,1,Web服务器,4,nginx | web service,HOST-0b33edb041,,0,normal
+STD-IDS-IDS-0b1d6f7da2,2026-03-02 09:09:26,ids,156.245.88.23,192.168.83.1,57162,53,TCP,low_risk_alert,Normal,1,安全网关,5,ET POLICY Suspicious User-Agent,IDS-0b1d6f7da2,,0,normal
+STD-FW-FW-7ca426578f,2026-03-02 09:11:12,firewall,156.245.88.23,192.168.83.149,41357,3306,TCP,connection,Normal,1,Windows7漏洞主机,5,Normal or unrelated network connection,FW-7ca426578f,,0,normal
+STD-IDS-IDS-2c991f9772,2026-03-02 09:11:23,ids,77.88.55.10,192.168.83.151,45174,80,TCP,low_risk_alert,Normal,1,数据库服务器,5,ET INFO DNS Query,IDS-2c991f9772,,0,normal
+STD-FW-FW-50cb5a902a,2026-03-02 09:12:08,firewall,45.77.12.21,192.168.83.1,43545,3306,TCP,connection,Normal,1,安全网关,5,Normal or unrelated network connection,FW-50cb5a902a,,0,normal
+STD-HOST-HOST-24d6df97a2,2026-03-02 09:12:09,host,,192.168.83.150,,,LOCAL,normal_process,Normal,1,Web服务器,4,svchost.exe | system service,HOST-24d6df97a2,,0,normal
+STD-HOST-HOST-3ae3655c6e,2026-03-02 09:13:12,host,,192.168.83.149,,,LOCAL,normal_process,Normal,1,Windows7漏洞主机,5,nginx | web service,HOST-3ae3655c6e,,0,normal
+STD-FW-FW-b8ceb446c9,2026-03-02 09:13:38,firewall,192.168.83.160,192.168.83.160,51912,22,TCP,connection,Normal,1,办公终端,2,Normal or unrelated network connection,FW-b8ceb446c9,,0,normal
+STD-FW-FW-a26a6065f2,2026-03-02 09:15:06,firewall,8.219.88.10,192.168.83.149,36816,80,TCP,connection,Normal,1,Windows7漏洞主机,5,Normal or unrelated network connection,FW-a26a6065f2,,0,normal
+STD-HOST-HOST-e319f0bf1a,2026-03-02 09:18:57,host,,192.168.83.1,,,LOCAL,normal_process,Normal,1,安全网关,5,python.exe | script execution,HOST-e319f0bf1a,,0,normal
+STD-FW-FW-da569504d2,2026-03-02 09:20:09,firewall,45.77.12.21,192.168.83.160,31855,22,TCP,connection,Normal,1,办公终端,2,Normal or unrelated network connection,FW-da569504d2,,0,normal
+STD-FW-FW-84f392054e,2026-03-02 09:20:28,firewall,156.245.88.23,192.168.83.160,44070,22,TCP,connection,Normal,1,办公终端,2,Normal or unrelated network connection,FW-84f392054e,,0,normal
+STD-HOST-HOST-580c5e93bd,2026-03-02 09:25:45,host,,192.168.83.151,,,LOCAL,normal_process,Normal,1,数据库服务器,5,nginx | web service,HOST-580c5e93bd,,0,normal
+STD-HOST-HOST-2afbe6ae66,2026-03-02 09:26:01,host,,192.168.83.151,,,LOCAL,normal_process,Normal,1,数据库服务器,5,chrome.exe | browser activity,HOST-2afbe6ae66,,0,normal
+STD-HOST-HOST-18e527d17a,2026-03-02 09:26:02,host,,192.168.83.149,,,LOCAL,normal_process,Normal,1,Windows7漏洞主机,5,chrome.exe | browser activity,HOST-18e527d17a,,0,normal
+STD-HOST-HOST-10cb0ec414,2026-03-02 09:26:19,host,,192.168.83.151,,,LOCAL,normal_process,Normal,1,数据库服务器,5,python.exe | script execution,HOST-10cb0ec414,,0,normal
+STD-FW-FW-a3d10f18c6,2026-03-02 09:27:38,firewall,202.120.36.11,192.168.83.160,50860,3389,TCP,connection,Normal,1,办公终端,2,Normal or unrelated network connection,FW-a3d10f18c6,,0,normal
+STD-FW-FW-8c4adbc6ba,2026-03-02 09:28:20,firewall,192.168.83.143,192.168.83.151,51623,3306,TCP,connection,Normal,1,数据库服务器,5,Normal or unrelated network connection,FW-8c4adbc6ba,,0,normal
+STD-HOST-HOST-18a9f9c66a,2026-03-02 09:28:53,host,,192.168.83.151,,,LOCAL,normal_process,Normal,1,数据库服务器,5,nginx | web service,HOST-18a9f9c66a,,0,normal
+STD-FW-FW-64ea27414f,2026-03-02 09:31:33,firewall,192.168.83.186,192.168.83.1,35826,443,TCP,connection,Normal,1,安全网关,5,Normal or unrelated network connection,FW-64ea27414f,,0,normal
+STD-HOST-HOST-f616a45965,2026-03-02 09:31:50,host,,192.168.83.150,,,LOCAL,normal_process,Normal,1,Web服务器,4,python.exe | script execution,HOST-f616a45965,,0,normal
+STD-FW-FW-e056608af6,2026-03-02 09:33:55,firewall,192.168.83.196,192.168.83.151,41791,53,TCP,connection,Normal,1,数据库服务器,5,Normal or unrelated network connection,FW-e056608af6,,0,normal
+STD-HOST-HOST-0428049719,2026-03-02 09:35:30,host,,192.168.83.160,,,LOCAL,normal_process,Normal,1,办公终端,2,chrome.exe | browser activity,HOST-0428049719,,0,normal
+STD-FW-FW-b1a07a4a42,2026-03-02 09:39:05,firewall,192.168.83.105,192.168.83.150,54666,3389,TCP,connection,Normal,1,Web服务器,4,Normal or unrelated network connection,FW-b1a07a4a42,,0,normal
+STD-FW-FW-2edccd8323,2026-03-02 09:39:10,firewall,8.219.88.10,192.168.83.160,36272,22,TCP,connection,Normal,1,办公终端,2,Normal or unrelated network connection,FW-2edccd8323,,0,normal
+STD-HOST-HOST-baa9938990,2026-03-02 09:39:36,host,,192.168.83.160,,,LOCAL,normal_process,Normal,1,办公终端,2,mysqld | database service,HOST-baa9938990,,0,normal
+STD-FW-FW-79d0d8cf0d,2026-03-02 09:40:03,firewall,8.219.88.10,192.168.83.1,54991,445,TCP,connection,Normal,1,安全网关,5,Normal or unrelated network connection,FW-79d0d8cf0d,,0,normal
+STD-FW-FW-00e7b36f3a,2026-03-02 09:43:30,firewall,192.168.83.196,192.168.83.160,38482,3389,TCP,connection,Normal,1,办公终端,2,Normal or unrelated network connection,FW-00e7b36f3a,,0,normal
+STD-FW-FW-7a7e8f8aaf,2026-03-02 09:43:40,firewall,192.168.83.2,192.168.83.149,47307,445,TCP,connection,Normal,1,Windows7漏洞主机,5,Normal or unrelated network connection,FW-7a7e8f8aaf,,0,normal
+STD-IDS-IDS-47b9684dc9,2026-03-02 09:44:20,ids,192.168.83.5,192.168.83.151,51675,445,TCP,low_risk_alert,Normal,1,数据库服务器,5,ET POLICY Possible Self Signed SSL Certificate,IDS-47b9684dc9,,0,normal
+STD-FW-FW-c12db020e2,2026-03-02 09:45:36,firewall,185.199.108.153,192.168.83.149,59563,445,TCP,connection,Normal,1,Windows7漏洞主机,5,Normal or unrelated network connection,FW-c12db020e2,,0,normal
+STD-FW-FW-2476b201df,2026-03-02 09:46:13,firewall,192.168.83.76,192.168.83.150,37399,443,TCP,connection,Normal,1,Web服务器,4,Normal or unrelated network connection,FW-2476b201df,,0,normal
+STD-FW-FW-54bd711de7,2026-03-02 09:46:19,firewall,8.219.88.10,192.168.83.151,43668,3389,TCP,connection,Normal,1,数据库服务器,5,Normal or unrelated network connection,FW-54bd711de7,,0,normal
+STD-FW-FW-b8efeb8da5,2026-03-02 09:49:07,firewall,192.168.83.174,192.168.83.160,43167,3306,TCP,connection,Normal,1,办公终端,2,Normal or unrelated network connection,FW-b8efeb8da5,,0,normal
+STD-FW-FW-98520f1f3e,2026-03-02 09:49:13,firewall,8.219.88.10,192.168.83.150,56057,80,TCP,connection,Normal,1,Web服务器,4,Normal or unrelated network connection,FW-98520f1f3e,,0,normal
+STD-HOST-HOST-8610cf3e5b,2026-03-02 09:50:43,host,,192.168.83.151,,,LOCAL,normal_process,Normal,1,数据库服务器,5,chrome.exe | browser activity,HOST-8610cf3e5b,,0,normal
+STD-IDS-IDS-4f41bfa80e,2026-03-02 09:53:56,ids,192.168.83.59,192.168.83.150,33875,443,TCP,low_risk_alert,Normal,1,Web服务器,4,ET POLICY Possible Self Signed SSL Certificate,IDS-4f41bfa80e,,0,normal
+STD-HOST-HOST-dd9ae428ee,2026-03-02 09:54:42,host,,192.168.83.150,,,LOCAL,normal_process,Normal,1,Web服务器,4,python.exe | script execution,HOST-dd9ae428ee,,0,normal
+STD-FW-FW-ccbb64b032,2026-03-02 09:55:05,firewall,156.245.88.23,192.168.83.151,35147,445,TCP,connection,Normal,1,数据库服务器,5,Normal or unrelated network connection,FW-ccbb64b032,,0,normal
+STD-IDS-IDS-f02214f2af,2026-03-02 09:55:39,ids,192.168.83.63,192.168.83.149,44459,3389,TCP,low_risk_alert,Normal,1,Windows7漏洞主机,5,ET INFO External IP Lookup,IDS-f02214f2af,,0,normal
+STD-FW-FW-59cf6c1c1f,2026-03-02 09:56:00,firewall,156.245.88.23,192.168.83.150,39242,3306,TCP,connection,Normal,1,Web服务器,4,Normal or unrelated network connection,FW-59cf6c1c1f,,0,normal
+STD-FW-FW-2fad387a42,2026-03-02 09:56:00,firewall,77.88.55.10,192.168.83.1,35872,3389,TCP,connection,Normal,1,安全网关,5,Normal or unrelated network connection,FW-2fad387a42,,0,normal
+STD-IDS-IDS-e834401ff9,2026-03-02 09:58:12,ids,192.168.83.220,192.168.83.151,51891,3389,TCP,low_risk_alert,Normal,1,数据库服务器,5,ET POLICY Suspicious User-Agent,IDS-e834401ff9,,0,normal
+STD-FW-FW-d16df16838,2026-03-02 09:59:35,firewall,103.45.67.89,192.168.83.150,56103,445,TCP,connection,Normal,1,Web服务器,4,Normal or unrelated network connection,FW-d16df16838,,0,normal
+STD-IDS-IDS-49b8c8a330,2026-03-02 10:03:43,ids,192.168.83.143,192.168.83.160,37962,3389,TCP,low_risk_alert,Normal,1,办公终端,2,ET INFO External IP Lookup,IDS-49b8c8a330,,0,normal
+STD-HOST-HOST-69d467ae49,2026-03-02 10:04:18,host,,192.168.83.1,,,LOCAL,normal_process,Normal,1,安全网关,5,svchost.exe | system service,HOST-69d467ae49,,0,normal
+STD-IDS-IDS-038b4955b1,2026-03-02 10:09:33,ids,192.168.83.252,192.168.83.151,44603,53,TCP,low_risk_alert,Normal,1,数据库服务器,5,ET INFO DNS Query,IDS-038b4955b1,,0,normal
+STD-FW-FW-9770d4aa51,2026-03-02 10:12:52,firewall,192.168.83.170,192.168.83.150,59978,80,TCP,connection,Normal,1,Web服务器,4,Normal or unrelated network connection,FW-9770d4aa51,,0,normal
+STD-HOST-HOST-458bf50850,2026-03-02 10:16:49,host,,192.168.83.150,,,LOCAL,normal_process,Normal,1,Web服务器,4,python.exe | script execution,HOST-458bf50850,,0,normal
+STD-FW-FW-591719eeb8,2026-03-02 10:18:38,firewall,185.199.108.153,192.168.83.160,58469,80,TCP,connection,Normal,1,办公终端,2,Normal or unrelated network connection,FW-591719eeb8,,0,normal
+STD-HOST-HOST-1bff91c540,2026-03-02 10:19:50,host,,192.168.83.149,,,LOCAL,normal_process,Normal,1,Windows7漏洞主机,5,nginx | web service,HOST-1bff91c540,,0,normal
+STD-FW-FW-874541cef2,2026-03-02 10:20:31,firewall,192.168.83.247,192.168.83.151,58384,53,TCP,connection,Normal,1,数据库服务器,5,Normal or unrelated network connection,FW-874541cef2,,0,normal
+STD-FW-FW-b204cc8e24,2026-03-02 10:23:28,firewall,77.88.55.10,192.168.83.149,36789,22,TCP,connection,Normal,1,Windows7漏洞主机,5,Normal or unrelated network connection,FW-b204cc8e24,,0,normal
+STD-FW-FW-e4257e48bd,2026-03-02 10:24:29,firewall,192.168.83.22,192.168.83.150,58116,3389,TCP,connection,Normal,1,Web服务器,4,Normal or unrelated network connection,FW-e4257e48bd,,0,normal
+STD-IDS-IDS-7cdc977848,2026-03-02 10:31:03,ids,192.168.83.60,192.168.83.160,33947,3306,TCP,low_risk_alert,Normal,1,办公终端,2,ET POLICY Possible Self Signed SSL Certificate,IDS-7cdc977848,,0,normal
+STD-IDS-IDS-028fe63079,2026-03-02 10:31:15,ids,45.77.12.21,192.168.83.150,35082,22,TCP,low_risk_alert,Normal,1,Web服务器,4,ET INFO DNS Query,IDS-028fe63079,,0,normal
+STD-HOST-HOST-bcd6e6b78d,2026-03-02 10:31:37,host,,192.168.83.151,,,LOCAL,normal_process,Normal,1,数据库服务器,5,nginx | web service,HOST-bcd6e6b78d,,0,normal
+STD-HOST-HOST-1a1554f082,2026-03-02 10:31:37,host,,192.168.83.150,,,LOCAL,normal_process,Normal,1,Web服务器,4,nginx | web service,HOST-1a1554f082,,0,normal
+STD-FW-FW-6d6c64514b,2026-03-02 10:35:56,firewall,192.168.83.150,192.168.83.151,42084,445,TCP,connection,Normal,1,数据库服务器,5,Normal or unrelated network connection,FW-6d6c64514b,,0,normal
+STD-IDS-IDS-2a77837e73,2026-03-02 10:36:31,ids,192.168.83.88,192.168.83.150,46635,80,TCP,low_risk_alert,Normal,1,Web服务器,4,ET INFO DNS Query,IDS-2a77837e73,,0,normal
+STD-HOST-HOST-c70d12ee97,2026-03-02 10:37:49,host,,192.168.83.160,,,LOCAL,normal_process,Normal,1,办公终端,2,mysqld | database service,HOST-c70d12ee97,,0,normal
+STD-IDS-IDS-a18f446deb,2026-03-02 10:38:26,ids,103.45.67.89,192.168.83.151,42545,53,TCP,low_risk_alert,Normal,1,数据库服务器,5,ET POLICY Possible Self Signed SSL Certificate,IDS-a18f446deb,,0,normal
+STD-FW-FW-a673eab5b3,2026-03-02 10:38:31,firewall,185.199.108.153,192.168.83.149,48293,3389,TCP,connection,Normal,1,Windows7漏洞主机,5,Normal or unrelated network connection,FW-a673eab5b3,,0,normal
+STD-FW-FW-77451bf39b,2026-03-02 10:38:46,firewall,192.168.83.243,192.168.83.160,41696,445,TCP,connection,Normal,1,办公终端,2,Normal or unrelated network connection,FW-77451bf39b,,0,normal
+STD-HOST-HOST-fedc2c68e1,2026-03-02 10:40:40,host,,192.168.83.150,,,LOCAL,normal_process,Normal,1,Web服务器,4,svchost.exe | system service,HOST-fedc2c68e1,,0,normal
+STD-FW-FW-3dcd968e8d,2026-03-02 10:41:46,firewall,156.245.88.23,192.168.83.150,55736,443,TCP,connection,Normal,1,Web服务器,4,Normal or unrelated network connection,FW-3dcd968e8d,,0,normal
+STD-FW-FW-2c27cb9b36,2026-03-02 10:42:09,firewall,8.219.88.10,192.168.83.150,48263,443,TCP,connection,Normal,1,Web服务器,4,Normal or unrelated network connection,FW-2c27cb9b36,,0,normal
+STD-HOST-HOST-c87a39ad00,2026-03-02 10:42:10,host,,192.168.83.149,,,LOCAL,normal_process,Normal,1,Windows7漏洞主机,5,mysqld | database service,HOST-c87a39ad00,,0,normal
+STD-FW-FW-a6b917d02d,2026-03-02 10:45:49,firewall,77.88.55.10,192.168.83.1,45257,22,TCP,connection,Normal,1,安全网关,5,Normal or unrelated network connection,FW-a6b917d02d,,0,normal
+STD-FW-FW-ac2ce53926,2026-03-02 10:46:50,firewall,192.168.83.224,192.168.83.160,42023,80,TCP,connection,Normal,1,办公终端,2,Normal or unrelated network connection,FW-ac2ce53926,,0,normal
+STD-IDS-IDS-80d8798223,2026-03-02 10:48:34,ids,192.168.83.117,192.168.83.149,41657,445,TCP,low_risk_alert,Normal,1,Windows7漏洞主机,5,ET INFO External IP Lookup,IDS-80d8798223,,0,normal
+STD-FW-FW-978d710530,2026-03-02 10:49:57,firewall,202.120.36.11,192.168.83.150,42858,443,TCP,connection,Normal,1,Web服务器,4,Normal or unrelated network connection,FW-978d710530,,0,normal
+STD-FW-FW-2b19e30069,2026-03-02 10:54:17,firewall,45.77.12.21,192.168.83.1,56621,53,TCP,connection,Normal,1,安全网关,5,Normal or unrelated network connection,FW-2b19e30069,,0,normal
+STD-HOST-HOST-3db2f69075,2026-03-02 10:56:47,host,,192.168.83.160,,,LOCAL,normal_process,Normal,1,办公终端,2,chrome.exe | browser activity,HOST-3db2f69075,,0,normal
+STD-FW-FW-1f672c79a3,2026-03-02 10:57:02,firewall,45.77.12.21,192.168.83.151,36816,3306,TCP,connection,Normal,1,数据库服务器,5,Normal or unrelated network connection,FW-1f672c79a3,,0,normal
+STD-IDS-IDS-7de777ee3c,2026-03-02 11:00:17,ids,192.168.83.6,192.168.83.1,57649,443,TCP,low_risk_alert,Normal,1,安全网关,5,ET INFO External IP Lookup,IDS-7de777ee3c,,0,normal
+STD-FW-FW-5efbf948f3,2026-03-02 11:01:37,firewall,192.168.83.87,192.168.83.150,57043,3389,TCP,connection,Normal,1,Web服务器,4,Normal or unrelated network connection,FW-5efbf948f3,,0,normal
+STD-HOST-HOST-e440b22459,2026-03-02 11:03:01,host,,192.168.83.1,,,LOCAL,normal_process,Normal,1,安全网关,5,svchost.exe | system service,HOST-e440b22459,,0,normal
+STD-IDS-IDS-846b67e4ab,2026-03-02 11:03:15,ids,192.168.83.161,192.168.83.1,53044,3389,TCP,low_risk_alert,Normal,1,安全网关,5,ET INFO External IP Lookup,IDS-846b67e4ab,,0,normal
+STD-HOST-HOST-73cb07a097,2026-03-02 11:10:08,host,,192.168.83.149,,,LOCAL,normal_process,Normal,1,Windows7漏洞主机,5,mysqld | database service,HOST-73cb07a097,,0,normal
+STD-IDS-IDS-760269f162,2026-03-02 11:10:10,ids,8.219.88.10,192.168.83.1,45731,53,TCP,low_risk_alert,Normal,1,安全网关,5,ET POLICY Possible Self Signed SSL Certificate,IDS-760269f162,,0,normal
+STD-HOST-HOST-254000bb06,2026-03-02 11:11:13,host,,192.168.83.149,,,LOCAL,normal_process,Normal,1,Windows7漏洞主机,5,mysqld | database service,HOST-254000bb06,,0,normal
+STD-FW-FW-2c0f376157,2026-03-02 11:11:26,firewall,8.219.88.10,192.168.83.160,31878,3306,TCP,connection,Normal,1,办公终端,2,Normal or unrelated network connection,FW-2c0f376157,,0,normal
+STD-FW-FW-2a31642ce3,2026-03-02 11:13:53,firewall,202.120.36.11,192.168.83.160,50502,80,TCP,connection,Normal,1,办公终端,2,Normal or unrelated network connection,FW-2a31642ce3,,0,normal
+STD-FW-FW-7c9cd3cae0,2026-03-02 11:16:54,firewall,192.168.83.107,192.168.83.1,47084,3389,TCP,connection,Normal,1,安全网关,5,Normal or unrelated network connection,FW-7c9cd3cae0,,0,normal
+STD-HOST-HOST-b3eb78c8ab,2026-03-02 11:17:32,host,,192.168.83.149,,,LOCAL,normal_process,Normal,1,Windows7漏洞主机,5,svchost.exe | system service,HOST-b3eb78c8ab,,0,normal
+STD-HOST-HOST-71104a3815,2026-03-02 11:19:38,host,,192.168.83.149,,,LOCAL,normal_process,Normal,1,Windows7漏洞主机,5,nginx | web service,HOST-71104a3815,,0,normal
+STD-FW-FW-f524081eeb,2026-03-02 11:20:54,firewall,192.168.83.94,192.168.83.149,46447,3389,TCP,connection,Normal,1,Windows7漏洞主机,5,Normal or unrelated network connection,FW-f524081eeb,,0,normal
+STD-FW-FW-dfd456b6b8,2026-03-02 11:23:38,firewall,192.168.83.194,192.168.83.149,49273,3306,TCP,connection,Normal,1,Windows7漏洞主机,5,Normal or unrelated network connection,FW-dfd456b6b8,,0,normal
+STD-HOST-HOST-b5b7b73e1f,2026-03-02 11:25:15,host,,192.168.83.149,,,LOCAL,normal_process,Normal,1,Windows7漏洞主机,5,python.exe | script execution,HOST-b5b7b73e1f,,0,normal
+STD-HOST-HOST-cbe390ee0c,2026-03-02 11:25:55,host,,192.168.83.1,,,LOCAL,normal_process,Normal,1,安全网关,5,python.exe | script execution,HOST-cbe390ee0c,,0,normal
+STD-HOST-HOST-5a362d39ad,2026-03-02 11:26:42,host,,192.168.83.150,,,LOCAL,normal_process,Normal,1,Web服务器,4,svchost.exe | system service,HOST-5a362d39ad,,0,normal
+STD-HOST-HOST-052a6a19d3,2026-03-02 11:27:11,host,,192.168.83.1,,,LOCAL,normal_process,Normal,1,安全网关,5,python.exe | script execution,HOST-052a6a19d3,,0,normal
+STD-HOST-HOST-3486784928,2026-03-02 11:28:13,host,,192.168.83.151,,,LOCAL,normal_process,Normal,1,数据库服务器,5,python.exe | script execution,HOST-3486784928,,0,normal
+STD-HOST-HOST-f030164172,2026-03-02 11:28:30,host,,192.168.83.151,,,LOCAL,normal_process,Normal,1,数据库服务器,5,python.exe | script execution,HOST-f030164172,,0,normal
+STD-FW-FW-3449a87539,2026-03-02 11:28:59,firewall,192.168.83.80,192.168.83.151,59023,22,TCP,connection,Normal,1,数据库服务器,5,Normal or unrelated network connection,FW-3449a87539,,0,normal
+STD-FW-FW-05d9170842,2026-03-02 11:31:00,firewall,192.168.83.239,192.168.83.151,35643,80,TCP,connection,Normal,1,数据库服务器,5,Normal or unrelated network connection,FW-05d9170842,,0,normal
+STD-FW-FW-7c535f9c48,2026-03-02 11:31:02,firewall,192.168.83.203,192.168.83.160,30062,3306,TCP,connection,Normal,1,办公终端,2,Normal or unrelated network connection,FW-7c535f9c48,,0,normal
+STD-IDS-IDS-37bcd18fb4,2026-03-02 11:32:05,ids,185.199.108.153,192.168.83.149,43859,53,TCP,low_risk_alert,Normal,1,Windows7漏洞主机,5,ET POLICY Possible Self Signed SSL Certificate,IDS-37bcd18fb4,,0,normal
+STD-HOST-HOST-47c401e48c,2026-03-02 11:32:29,host,,192.168.83.151,,,LOCAL,normal_process,Normal,1,数据库服务器,5,svchost.exe | system service,HOST-47c401e48c,,0,normal
+STD-FW-FW-8abf5385b0,2026-03-02 11:32:54,firewall,156.245.88.23,192.168.83.149,58865,445,TCP,connection,Normal,1,Windows7漏洞主机,5,Normal or unrelated network connection,FW-8abf5385b0,,0,normal
+STD-HOST-HOST-608978923d,2026-03-02 11:36:20,host,,192.168.83.150,,,LOCAL,normal_process,Normal,1,Web服务器,4,mysqld | database service,HOST-608978923d,,0,normal
+STD-HOST-HOST-674c8d65f0,2026-03-02 11:39:04,host,,192.168.83.150,,,LOCAL,normal_process,Normal,1,Web服务器,4,python.exe | script execution,HOST-674c8d65f0,,0,normal
+STD-IDS-IDS-5bcacb0909,2026-03-02 11:41:58,ids,185.199.108.153,192.168.83.151,30993,53,TCP,low_risk_alert,Normal,1,数据库服务器,5,ET INFO DNS Query,IDS-5bcacb0909,,0,normal
+STD-FW-FW-901c5da4d8,2026-03-02 11:42:33,firewall,202.120.36.11,192.168.83.1,45834,443,TCP,connection,Normal,1,安全网关,5,Normal or unrelated network connection,FW-901c5da4d8,,0,normal
+STD-FW-FW-b4d6b44e1a,2026-03-02 11:44:32,firewall,192.168.83.184,192.168.83.1,30501,445,TCP,connection,Normal,1,安全网关,5,Normal or unrelated network connection,FW-b4d6b44e1a,,0,normal
+STD-FW-FW-cb2ba701aa,2026-03-02 11:45:39,firewall,103.45.67.89,192.168.83.150,37724,80,TCP,connection,Normal,1,Web服务器,4,Normal or unrelated network connection,FW-cb2ba701aa,,0,normal
+STD-HOST-HOST-d6754d8939,2026-03-02 11:45:49,host,,192.168.83.1,,,LOCAL,normal_process,Normal,1,安全网关,5,svchost.exe | system service,HOST-d6754d8939,,0,normal
+STD-HOST-HOST-ecadda887b,2026-03-02 11:47:14,host,,192.168.83.150,,,LOCAL,normal_process,Normal,1,Web服务器,4,svchost.exe | system service,HOST-ecadda887b,,0,normal
+STD-FW-FW-a7c5905737,2026-03-02 11:48:32,firewall,192.168.83.40,192.168.83.149,54781,445,TCP,connection,Normal,1,Windows7漏洞主机,5,Normal or unrelated network connection,FW-a7c5905737,,0,normal
+STD-IDS-IDS-3573af2dbb,2026-03-02 11:49:06,ids,192.168.83.54,192.168.83.1,30561,3389,TCP,low_risk_alert,Normal,1,安全网关,5,ET POLICY Suspicious User-Agent,IDS-3573af2dbb,,0,normal
+STD-IDS-IDS-b559c72ebd,2026-03-02 11:50:46,ids,192.168.83.36,192.168.83.149,59443,445,TCP,low_risk_alert,Normal,1,Windows7漏洞主机,5,ET INFO External IP Lookup,IDS-b559c72ebd,,0,normal
+STD-FW-FW-e601286c77,2026-03-02 11:51:51,firewall,103.45.67.89,192.168.83.149,45949,3389,TCP,connection,Normal,1,Windows7漏洞主机,5,Normal or unrelated network connection,FW-e601286c77,,0,normal
+STD-IDS-IDS-6e6565e7e1,2026-03-02 11:56:53,ids,192.168.83.208,192.168.83.150,30250,53,TCP,low_risk_alert,Normal,1,Web服务器,4,ET INFO DNS Query,IDS-6e6565e7e1,,0,normal
+STD-IDS-IDS-eb0e8f490b,2026-03-02 12:00:59,ids,192.168.83.31,192.168.83.160,42203,80,TCP,low_risk_alert,Normal,1,办公终端,2,ET INFO DNS Query,IDS-eb0e8f490b,,0,normal
+STD-IDS-IDS-45ece6dbf5,2026-03-02 12:03:31,ids,185.199.108.153,192.168.83.149,52170,3306,TCP,low_risk_alert,Normal,1,Windows7漏洞主机,5,ET POLICY Possible Self Signed SSL Certificate,IDS-45ece6dbf5,,0,normal
+STD-FW-FW-d1bb20800e,2026-03-02 12:03:50,firewall,156.245.88.23,192.168.83.160,34980,3389,TCP,connection,Normal,1,办公终端,2,Normal or unrelated network connection,FW-d1bb20800e,,0,normal
+STD-IDS-IDS-10bc64e573,2026-03-02 12:07:35,ids,156.245.88.23,192.168.83.149,59380,443,TCP,low_risk_alert,Normal,1,Windows7漏洞主机,5,ET POLICY Suspicious User-Agent,IDS-10bc64e573,,0,normal
+STD-FW-FW-6be3c494c8,2026-03-02 12:12:52,firewall,192.168.83.143,192.168.83.149,43224,445,TCP,connection,Normal,1,Windows7漏洞主机,5,Normal or unrelated network connection,FW-6be3c494c8,,0,normal
+STD-FW-FW-68256d5997,2026-03-02 12:13:04,firewall,192.168.83.6,192.168.83.160,40052,80,TCP,connection,Normal,1,办公终端,2,Normal or unrelated network connection,FW-68256d5997,,0,normal
+STD-HOST-HOST-355c7125a6,2026-03-02 12:15:28,host,,192.168.83.160,,,LOCAL,normal_process,Normal,1,办公终端,2,chrome.exe | browser activity,HOST-355c7125a6,,0,normal
+STD-IDS-IDS-a8492a3a49,2026-03-02 12:16:19,ids,192.168.83.198,192.168.83.1,40421,445,TCP,low_risk_alert,Normal,1,安全网关,5,ET INFO DNS Query,IDS-a8492a3a49,,0,normal
+STD-HOST-HOST-4786957847,2026-03-02 12:18:21,host,,192.168.83.151,,,LOCAL,normal_process,Normal,1,数据库服务器,5,mysqld | database service,HOST-4786957847,,0,normal
+STD-HOST-HOST-58bc007377,2026-03-02 12:25:49,host,,192.168.83.149,,,LOCAL,normal_process,Normal,1,Windows7漏洞主机,5,python.exe | script execution,HOST-58bc007377,,0,normal
+STD-HOST-HOST-da65792001,2026-03-02 12:26:27,host,,192.168.83.149,,,LOCAL,normal_process,Normal,1,Windows7漏洞主机,5,mysqld | database service,HOST-da65792001,,0,normal
+STD-HOST-HOST-c13dfa917c,2026-03-02 12:27:04,host,,192.168.83.160,,,LOCAL,normal_process,Normal,1,办公终端,2,nginx | web service,HOST-c13dfa917c,,0,normal
+STD-HOST-HOST-ceb6078a2a,2026-03-02 12:27:34,host,,192.168.83.151,,,LOCAL,normal_process,Normal,1,数据库服务器,5,svchost.exe | system service,HOST-ceb6078a2a,,0,normal
+STD-HOST-HOST-ae92fe5c0b,2026-03-02 12:27:45,host,,192.168.83.160,,,LOCAL,normal_process,Normal,1,办公终端,2,nginx | web service,HOST-ae92fe5c0b,,0,normal
+STD-HOST-HOST-738eb26577,2026-03-02 12:32:37,host,,192.168.83.160,,,LOCAL,normal_process,Normal,1,办公终端,2,nginx | web service,HOST-738eb26577,,0,normal
+STD-HOST-HOST-e557156cba,2026-03-02 12:34:07,host,,192.168.83.1,,,LOCAL,normal_process,Normal,1,安全网关,5,chrome.exe | browser activity,HOST-e557156cba,,0,normal
+STD-IDS-IDS-dda86a7649,2026-03-02 12:34:22,ids,192.168.83.241,192.168.83.150,41341,443,TCP,low_risk_alert,Normal,1,Web服务器,4,ET POLICY Suspicious User-Agent,IDS-dda86a7649,,0,normal
+STD-FW-FW-0828036645,2026-03-02 12:37:42,firewall,185.199.108.153,192.168.83.150,41140,80,TCP,connection,Normal,1,Web服务器,4,Normal or unrelated network connection,FW-0828036645,,0,normal
+STD-FW-FW-049af7fa5f,2026-03-02 12:38:12,firewall,192.168.83.41,192.168.83.1,47230,80,TCP,connection,Normal,1,安全网关,5,Normal or unrelated network connection,FW-049af7fa5f,,0,normal
+STD-HOST-HOST-9e82f9a7ef,2026-03-02 12:39:40,host,,192.168.83.160,,,LOCAL,normal_process,Normal,1,办公终端,2,mysqld | database service,HOST-9e82f9a7ef,,0,normal
+STD-HOST-HOST-970ac6ed28,2026-03-02 12:45:31,host,,192.168.83.149,,,LOCAL,normal_process,Normal,1,Windows7漏洞主机,5,python.exe | script execution,HOST-970ac6ed28,,0,normal
+STD-FW-FW-b65eb42146,2026-03-02 12:46:47,firewall,192.168.83.246,192.168.83.1,46581,445,TCP,connection,Normal,1,安全网关,5,Normal or unrelated network connection,FW-b65eb42146,,0,normal
+STD-HOST-HOST-0278095496,2026-03-02 12:48:19,host,,192.168.83.150,,,LOCAL,normal_process,Normal,1,Web服务器,4,svchost.exe | system service,HOST-0278095496,,0,normal
+STD-FW-FW-a0ed0bf08d,2026-03-02 12:48:29,firewall,77.88.55.10,192.168.83.151,41193,445,TCP,connection,Normal,1,数据库服务器,5,Normal or unrelated network connection,FW-a0ed0bf08d,,0,normal
+STD-FW-FW-d69f8a0a57,2026-03-02 12:48:48,firewall,192.168.83.69,192.168.83.149,44223,3306,TCP,connection,Normal,1,Windows7漏洞主机,5,Normal or unrelated network connection,FW-d69f8a0a57,,0,normal
+STD-IDS-IDS-f15f5eac8a,2026-03-02 12:48:54,ids,156.245.88.23,192.168.83.160,55179,445,TCP,low_risk_alert,Normal,1,办公终端,2,ET POLICY Suspicious User-Agent,IDS-f15f5eac8a,,0,normal
+STD-HOST-HOST-94ef613b1b,2026-03-02 12:49:27,host,,192.168.83.151,,,LOCAL,normal_process,Normal,1,数据库服务器,5,nginx | web service,HOST-94ef613b1b,,0,normal
+STD-FW-FW-192889d507,2026-03-02 12:51:39,firewall,192.168.83.197,192.168.83.149,52277,3389,TCP,connection,Normal,1,Windows7漏洞主机,5,Normal or unrelated network connection,FW-192889d507,,0,normal
+STD-FW-FW-0e8c1130c5,2026-03-02 12:55:07,firewall,192.168.83.134,192.168.83.160,47861,443,TCP,connection,Normal,1,办公终端,2,Normal or unrelated network connection,FW-0e8c1130c5,,0,normal
+STD-FW-FW-ced9dead2f,2026-03-02 12:55:11,firewall,192.168.83.116,192.168.83.160,50125,443,TCP,connection,Normal,1,办公终端,2,Normal or unrelated network connection,FW-ced9dead2f,,0,normal
+STD-FW-FW-bd17b891a5,2026-03-02 12:55:34,firewall,45.77.12.21,192.168.83.149,44008,22,TCP,connection,Normal,1,Windows7漏洞主机,5,Normal or unrelated network connection,FW-bd17b891a5,,0,normal
+STD-HOST-HOST-3e56fa928e,2026-03-02 12:57:14,host,,192.168.83.149,,,LOCAL,normal_process,Normal,1,Windows7漏洞主机,5,nginx | web service,HOST-3e56fa928e,,0,normal
+STD-HOST-HOST-ba665ec62a,2026-03-02 13:02:16,host,,192.168.83.160,,,LOCAL,normal_process,Normal,1,办公终端,2,chrome.exe | browser activity,HOST-ba665ec62a,,0,normal
+STD-HOST-HOST-40bb46b721,2026-03-02 13:02:33,host,,192.168.83.150,,,LOCAL,normal_process,Normal,1,Web服务器,4,chrome.exe | browser activity,HOST-40bb46b721,,0,normal
+STD-FW-FW-fb16d168d1,2026-03-02 13:05:53,firewall,192.168.83.236,192.168.83.1,45656,80,TCP,connection,Normal,1,安全网关,5,Normal or unrelated network connection,FW-fb16d168d1,,0,normal
+STD-HOST-HOST-dc963f94ea,2026-03-02 13:13:04,host,,192.168.83.1,,,LOCAL,normal_process,Normal,1,安全网关,5,python.exe | script execution,HOST-dc963f94ea,,0,normal
+STD-FW-FW-f9c6a516b8,2026-03-02 13:13:56,firewall,192.168.83.114,192.168.83.160,55518,3389,TCP,connection,Normal,1,办公终端,2,Normal or unrelated network connection,FW-f9c6a516b8,,0,normal
+STD-FW-FW-66dc7b22cf,2026-03-02 13:15:09,firewall,192.168.83.168,192.168.83.151,35992,80,TCP,connection,Normal,1,数据库服务器,5,Normal or unrelated network connection,FW-66dc7b22cf,,0,normal
+STD-HOST-HOST-65e9d60b93,2026-03-02 13:17:25,host,,192.168.83.150,,,LOCAL,normal_process,Normal,1,Web服务器,4,nginx | web service,HOST-65e9d60b93,,0,normal
+STD-HOST-HOST-20b3f9cd4b,2026-03-02 13:19:31,host,,192.168.83.150,,,LOCAL,normal_process,Normal,1,Web服务器,4,mysqld | database service,HOST-20b3f9cd4b,,0,normal
+STD-FW-FW-e8ee1296cd,2026-03-02 13:21:42,firewall,103.45.67.89,192.168.83.149,53367,80,TCP,connection,Normal,1,Windows7漏洞主机,5,Normal or unrelated network connection,FW-e8ee1296cd,,0,normal
+STD-HOST-HOST-a5ace63705,2026-03-02 13:24:12,host,,192.168.83.150,,,LOCAL,normal_process,Normal,1,Web服务器,4,mysqld | database service,HOST-a5ace63705,,0,normal
+STD-FW-FW-894ac21e5d,2026-03-02 13:24:23,firewall,77.88.55.10,192.168.83.1,53077,3389,TCP,connection,Normal,1,安全网关,5,Normal or unrelated network connection,FW-894ac21e5d,,0,normal
+STD-IDS-IDS-538027229d,2026-03-02 13:27:08,ids,192.168.83.4,192.168.83.160,46458,443,TCP,low_risk_alert,Normal,1,办公终端,2,ET POLICY Possible Self Signed SSL Certificate,IDS-538027229d,,0,normal
+STD-FW-FW-6fbaea4d98,2026-03-02 13:27:15,firewall,192.168.83.148,192.168.83.160,37356,53,TCP,connection,Normal,1,办公终端,2,Normal or unrelated network connection,FW-6fbaea4d98,,0,normal
+STD-HOST-HOST-b7a8b6a780,2026-03-02 13:27:16,host,,192.168.83.151,,,LOCAL,normal_process,Normal,1,数据库服务器,5,chrome.exe | browser activity,HOST-b7a8b6a780,,0,normal
+STD-HOST-HOST-fb7cfb6a3b,2026-03-02 13:30:59,host,,192.168.83.150,,,LOCAL,normal_process,Normal,1,Web服务器,4,python.exe | script execution,HOST-fb7cfb6a3b,,0,normal
+STD-FW-FW-29d0273927,2026-03-02 13:31:46,firewall,192.168.83.98,192.168.83.149,30288,3306,TCP,connection,Normal,1,Windows7漏洞主机,5,Normal or unrelated network connection,FW-29d0273927,,0,normal
+STD-FW-FW-a7b0c1efaf,2026-03-02 13:35:05,firewall,156.245.88.23,192.168.83.149,52761,53,TCP,connection,Normal,1,Windows7漏洞主机,5,Normal or unrelated network connection,FW-a7b0c1efaf,,0,normal
+STD-FW-FW-cf24a0ced5,2026-03-02 13:36:32,firewall,77.88.55.10,192.168.83.151,57683,3389,TCP,connection,Normal,1,数据库服务器,5,Normal or unrelated network connection,FW-cf24a0ced5,,0,normal
+STD-FW-FW-85a0d4bfd2,2026-03-02 13:38:40,firewall,192.168.83.35,192.168.83.150,58889,445,TCP,connection,Normal,1,Web服务器,4,Normal or unrelated network connection,FW-85a0d4bfd2,,0,normal
+STD-IDS-IDS-8f9162c404,2026-03-02 13:40:36,ids,192.168.83.46,192.168.83.150,45709,445,TCP,low_risk_alert,Normal,1,Web服务器,4,ET POLICY Possible Self Signed SSL Certificate,IDS-8f9162c404,,0,normal
+STD-FW-FW-161a438311,2026-03-02 13:40:39,firewall,192.168.83.50,192.168.83.151,41467,3389,TCP,connection,Normal,1,数据库服务器,5,Normal or unrelated network connection,FW-161a438311,,0,normal
+STD-FW-FW-192c783f25,2026-03-02 13:41:11,firewall,156.245.88.23,192.168.83.151,54352,53,TCP,connection,Normal,1,数据库服务器,5,Normal or unrelated network connection,FW-192c783f25,,0,normal
+STD-HOST-HOST-e01223063c,2026-03-02 13:42:34,host,,192.168.83.160,,,LOCAL,normal_process,Normal,1,办公终端,2,svchost.exe | system service,HOST-e01223063c,,0,normal
+STD-HOST-HOST-bc105d0691,2026-03-02 13:46:15,host,,192.168.83.160,,,LOCAL,normal_process,Normal,1,办公终端,2,python.exe | script execution,HOST-bc105d0691,,0,normal
+STD-FW-FW-a8470da0ee,2026-03-02 13:47:31,firewall,192.168.83.113,192.168.83.1,53976,80,TCP,connection,Normal,1,安全网关,5,Normal or unrelated network connection,FW-a8470da0ee,,0,normal
+STD-HOST-HOST-09e140170d,2026-03-02 13:47:41,host,,192.168.83.160,,,LOCAL,normal_process,Normal,1,办公终端,2,svchost.exe | system service,HOST-09e140170d,,0,normal
+STD-FW-FW-bb1db187f0,2026-03-02 13:47:55,firewall,8.219.88.10,192.168.83.150,39864,3306,TCP,connection,Normal,1,Web服务器,4,Normal or unrelated network connection,FW-bb1db187f0,,0,normal
+STD-IDS-IDS-7cf081f5ed,2026-03-02 13:50:15,ids,192.168.83.3,192.168.83.160,35114,3389,TCP,low_risk_alert,Normal,1,办公终端,2,ET POLICY Suspicious User-Agent,IDS-7cf081f5ed,,0,normal
+STD-HOST-HOST-3684c34ad8,2026-03-02 13:54:29,host,,192.168.83.150,,,LOCAL,normal_process,Normal,1,Web服务器,4,python.exe | script execution,HOST-3684c34ad8,,0,normal
+STD-FW-FW-8404a417b1,2026-03-02 13:56:05,firewall,45.77.12.21,192.168.83.150,32306,80,TCP,connection,Normal,1,Web服务器,4,Normal or unrelated network connection,FW-8404a417b1,,0,normal
+STD-HOST-HOST-016306e171,2026-03-02 13:59:01,host,,192.168.83.149,,,LOCAL,normal_process,Normal,1,Windows7漏洞主机,5,mysqld | database service,HOST-016306e171,,0,normal
+STD-FW-FW-572e5bb97b,2026-03-02 14:02:51,firewall,77.88.55.10,192.168.83.150,38346,3389,TCP,connection,Normal,1,Web服务器,4,Normal or unrelated network connection,FW-572e5bb97b,,0,normal
+STD-FW-FW-9eed20dab0,2026-03-02 14:07:16,firewall,202.120.36.11,192.168.83.151,33669,3306,TCP,connection,Normal,1,数据库服务器,5,Normal or unrelated network connection,FW-9eed20dab0,,0,normal
+STD-IDS-IDS-d73257ae1f,2026-03-02 14:08:17,ids,192.168.83.33,192.168.83.1,41755,22,TCP,low_risk_alert,Normal,1,安全网关,5,ET INFO External IP Lookup,IDS-d73257ae1f,,0,normal
+STD-IDS-IDS-d1e46803dc,2026-03-02 14:09:02,ids,103.45.67.89,192.168.83.151,34211,80,TCP,low_risk_alert,Normal,1,数据库服务器,5,ET INFO External IP Lookup,IDS-d1e46803dc,,0,normal
+STD-FW-FW-bc0dd01cb3,2026-03-02 14:09:08,firewall,103.45.67.89,192.168.83.151,49775,3389,TCP,connection,Normal,1,数据库服务器,5,Normal or unrelated network connection,FW-bc0dd01cb3,,0,normal
+STD-HOST-HOST-84b0b4ff3d,2026-03-02 14:09:58,host,,192.168.83.1,,,LOCAL,normal_process,Normal,1,安全网关,5,chrome.exe | browser activity,HOST-84b0b4ff3d,,0,normal
+STD-FW-FW-c7e9f4ceee,2026-03-02 14:11:55,firewall,77.88.55.10,192.168.83.149,36450,443,TCP,connection,Normal,1,Windows7漏洞主机,5,Normal or unrelated network connection,FW-c7e9f4ceee,,0,normal
+STD-IDS-IDS-f83404d65a,2026-03-02 14:13:31,ids,192.168.83.132,192.168.83.149,59849,3389,TCP,low_risk_alert,Normal,1,Windows7漏洞主机,5,ET POLICY Suspicious User-Agent,IDS-f83404d65a,,0,normal
+STD-FW-FW-7fa458bb44,2026-03-02 14:14:11,firewall,192.168.83.39,192.168.83.150,57325,3389,TCP,connection,Normal,1,Web服务器,4,Normal or unrelated network connection,FW-7fa458bb44,,0,normal
+STD-IDS-IDS-55c8176ce6,2026-03-02 14:14:43,ids,192.168.83.96,192.168.83.151,44732,80,TCP,low_risk_alert,Normal,1,数据库服务器,5,ET INFO DNS Query,IDS-55c8176ce6,,0,normal
+STD-FW-FW-8c4ad690a9,2026-03-02 14:17:26,firewall,77.88.55.10,192.168.83.149,59067,3389,TCP,connection,Normal,1,Windows7漏洞主机,5,Normal or unrelated network connection,FW-8c4ad690a9,,0,normal
+STD-HOST-HOST-7f9d0f480f,2026-03-02 14:18:14,host,,192.168.83.160,,,LOCAL,normal_process,Normal,1,办公终端,2,python.exe | script execution,HOST-7f9d0f480f,,0,normal
+STD-HOST-HOST-b8606160c4,2026-03-02 14:18:15,host,,192.168.83.150,,,LOCAL,normal_process,Normal,1,Web服务器,4,svchost.exe | system service,HOST-b8606160c4,,0,normal
+STD-IDS-IDS-71ede6e023,2026-03-02 14:23:13,ids,192.168.83.126,192.168.83.149,39962,445,TCP,low_risk_alert,Normal,1,Windows7漏洞主机,5,ET POLICY Suspicious User-Agent,IDS-71ede6e023,,0,normal
+STD-FW-FW-b143c28db9,2026-03-02 14:23:42,firewall,192.168.83.5,192.168.83.151,38309,3389,TCP,connection,Normal,1,数据库服务器,5,Normal or unrelated network connection,FW-b143c28db9,,0,normal
+STD-HOST-HOST-b80f13a141,2026-03-02 14:25:44,host,,192.168.83.1,,,LOCAL,normal_process,Normal,1,安全网关,5,nginx | web service,HOST-b80f13a141,,0,normal
+STD-FW-FW-9d03fdcb2a,2026-03-02 14:26:23,firewall,103.45.67.89,192.168.83.160,33153,80,TCP,connection,Normal,1,办公终端,2,Normal or unrelated network connection,FW-9d03fdcb2a,,0,normal
+STD-FW-FW-aa08f5b7d2,2026-03-02 14:27:38,firewall,8.219.88.10,192.168.83.149,39794,443,TCP,connection,Normal,1,Windows7漏洞主机,5,Normal or unrelated network connection,FW-aa08f5b7d2,,0,normal
+STD-FW-FW-d750da7836,2026-03-02 14:32:22,firewall,8.219.88.10,192.168.83.149,59682,445,TCP,connection,Normal,1,Windows7漏洞主机,5,Normal or unrelated network connection,FW-d750da7836,,0,normal
+STD-HOST-HOST-522fb50636,2026-03-02 14:32:49,host,,192.168.83.1,,,LOCAL,normal_process,Normal,1,安全网关,5,python.exe | script execution,HOST-522fb50636,,0,normal
+STD-FW-FW-f340125209,2026-03-02 14:33:56,firewall,192.168.83.63,192.168.83.1,59860,53,TCP,connection,Normal,1,安全网关,5,Normal or unrelated network connection,FW-f340125209,,0,normal
+STD-IDS-IDS-dbdad30185,2026-03-02 14:34:09,ids,156.245.88.23,192.168.83.1,50413,80,TCP,low_risk_alert,Normal,1,安全网关,5,ET POLICY Suspicious User-Agent,IDS-dbdad30185,,0,normal
+STD-FW-FW-d817f782aa,2026-03-02 14:34:18,firewall,192.168.83.220,192.168.83.149,56658,22,TCP,connection,Normal,1,Windows7漏洞主机,5,Normal or unrelated network connection,FW-d817f782aa,,0,normal
+STD-IDS-IDS-e22ed3e3ac,2026-03-02 14:35:07,ids,8.219.88.10,192.168.83.1,36647,22,TCP,low_risk_alert,Normal,1,安全网关,5,ET POLICY Suspicious User-Agent,IDS-e22ed3e3ac,,0,normal
+STD-FW-FW-65b29cb68f,2026-03-02 14:36:19,firewall,192.168.83.167,192.168.83.151,44470,3389,TCP,connection,Normal,1,数据库服务器,5,Normal or unrelated network connection,FW-65b29cb68f,,0,normal
+STD-HOST-HOST-9e664a8890,2026-03-02 14:38:41,host,,192.168.83.150,,,LOCAL,normal_process,Normal,1,Web服务器,4,nginx | web service,HOST-9e664a8890,,0,normal
+STD-FW-FW-bcde80e531,2026-03-02 14:38:56,firewall,156.245.88.23,192.168.83.151,45855,3389,TCP,connection,Normal,1,数据库服务器,5,Normal or unrelated network connection,FW-bcde80e531,,0,normal
+STD-FW-FW-722629cf57,2026-03-02 14:40:04,firewall,192.168.83.115,192.168.83.150,54310,22,TCP,connection,Normal,1,Web服务器,4,Normal or unrelated network connection,FW-722629cf57,,0,normal
+STD-FW-FW-53cd546b72,2026-03-02 14:41:21,firewall,192.168.83.195,192.168.83.149,40746,22,TCP,connection,Normal,1,Windows7漏洞主机,5,Normal or unrelated network connection,FW-53cd546b72,,0,normal
+STD-FW-FW-3b094c73d5,2026-03-02 14:41:22,firewall,185.199.108.153,192.168.83.160,51470,3389,TCP,connection,Normal,1,办公终端,2,Normal or unrelated network connection,FW-3b094c73d5,,0,normal
+STD-FW-FW-235ddc3b1e,2026-03-02 14:42:11,firewall,156.245.88.23,192.168.83.1,43311,443,TCP,connection,Normal,1,安全网关,5,Normal or unrelated network connection,FW-235ddc3b1e,,0,normal
+STD-FW-FW-21212ba2d8,2026-03-02 14:43:13,firewall,192.168.83.41,192.168.83.150,36631,445,TCP,connection,Normal,1,Web服务器,4,Normal or unrelated network connection,FW-21212ba2d8,,0,normal
+STD-FW-FW-cd4d5ba115,2026-03-02 14:45:12,firewall,45.77.12.21,192.168.83.151,48831,443,TCP,connection,Normal,1,数据库服务器,5,Normal or unrelated network connection,FW-cd4d5ba115,,0,normal
+STD-HOST-HOST-6477efbe51,2026-03-02 14:48:32,host,,192.168.83.151,,,LOCAL,normal_process,Normal,1,数据库服务器,5,mysqld | database service,HOST-6477efbe51,,0,normal
+STD-FW-FW-b4c1c124b3,2026-03-02 14:51:19,firewall,192.168.83.202,192.168.83.151,30028,443,TCP,connection,Normal,1,数据库服务器,5,Normal or unrelated network connection,FW-b4c1c124b3,,0,normal
+STD-HOST-HOST-71c801f53f,2026-03-02 14:51:53,host,,192.168.83.151,,,LOCAL,normal_process,Normal,1,数据库服务器,5,chrome.exe | browser activity,HOST-71c801f53f,,0,normal
+STD-HOST-HOST-3be83534ad,2026-03-02 14:52:54,host,,192.168.83.150,,,LOCAL,normal_process,Normal,1,Web服务器,4,svchost.exe | system service,HOST-3be83534ad,,0,normal
+STD-FW-FW-5f44b326ed,2026-03-02 14:54:09,firewall,192.168.83.77,192.168.83.149,58254,3306,TCP,connection,Normal,1,Windows7漏洞主机,5,Normal or unrelated network connection,FW-5f44b326ed,,0,normal
+STD-FW-FW-709900732d,2026-03-02 14:55:12,firewall,192.168.83.9,192.168.83.160,32334,80,TCP,connection,Normal,1,办公终端,2,Normal or unrelated network connection,FW-709900732d,,0,normal
+STD-FW-FW-c349f2c1bd,2026-03-02 14:55:29,firewall,192.168.83.105,192.168.83.151,38001,53,TCP,connection,Normal,1,数据库服务器,5,Normal or unrelated network connection,FW-c349f2c1bd,,0,normal
+STD-FW-FW-b3a6263159,2026-03-02 14:55:31,firewall,192.168.83.81,192.168.83.160,44384,22,TCP,connection,Normal,1,办公终端,2,Normal or unrelated network connection,FW-b3a6263159,,0,normal
+STD-FW-FW-8a70840b6a,2026-03-02 14:55:40,firewall,192.168.83.177,192.168.83.1,35633,53,TCP,connection,Normal,1,安全网关,5,Normal or unrelated network connection,FW-8a70840b6a,,0,normal
+STD-FW-FW-92aed067b5,2026-03-02 14:57:25,firewall,185.199.108.153,192.168.83.150,46374,443,TCP,connection,Normal,1,Web服务器,4,Normal or unrelated network connection,FW-92aed067b5,,0,normal
+STD-IDS-IDS-de20700d2c,2026-03-02 14:57:35,ids,192.168.83.118,192.168.83.151,57489,53,TCP,low_risk_alert,Normal,1,数据库服务器,5,ET POLICY Suspicious User-Agent,IDS-de20700d2c,,0,normal
+STD-FW-FW-d9cb18e6dd,2026-03-02 14:59:47,firewall,192.168.83.243,192.168.83.150,38526,53,TCP,connection,Normal,1,Web服务器,4,Normal or unrelated network connection,FW-d9cb18e6dd,,0,normal
+STD-FW-FW-031fedfcf8,2026-03-02 14:59:55,firewall,45.77.12.21,192.168.83.149,58115,53,TCP,connection,Normal,1,Windows7漏洞主机,5,Normal or unrelated network connection,FW-031fedfcf8,,0,normal
+STD-FW-FW-3a88a998a9,2026-03-02 14:59:57,firewall,192.168.83.131,192.168.83.151,49960,3306,TCP,connection,Normal,1,数据库服务器,5,Normal or unrelated network connection,FW-3a88a998a9,,0,normal
+STD-HOST-HOST-151e1cd040,2026-03-02 15:06:05,host,,192.168.83.1,,,LOCAL,normal_process,Normal,1,安全网关,5,chrome.exe | browser activity,HOST-151e1cd040,,0,normal
+STD-FW-FW-d48b3963a4,2026-03-02 15:09:21,firewall,77.88.55.10,192.168.83.151,41858,3306,TCP,connection,Normal,1,数据库服务器,5,Normal or unrelated network connection,FW-d48b3963a4,,0,normal
+STD-FW-FW-bdfd80799b,2026-03-02 15:13:10,firewall,192.168.83.168,192.168.83.160,58730,80,TCP,connection,Normal,1,办公终端,2,Normal or unrelated network connection,FW-bdfd80799b,,0,normal
+STD-HOST-HOST-54dbba9c69,2026-03-02 15:15:11,host,,192.168.83.151,,,LOCAL,normal_process,Normal,1,数据库服务器,5,svchost.exe | system service,HOST-54dbba9c69,,0,normal
+STD-FW-FW-28f010e2f7,2026-03-02 15:16:29,firewall,192.168.83.94,192.168.83.149,49559,53,TCP,connection,Normal,1,Windows7漏洞主机,5,Normal or unrelated network connection,FW-28f010e2f7,,0,normal
+STD-FW-FW-431bc0de96,2026-03-02 15:18:08,firewall,156.245.88.23,192.168.83.1,33840,53,TCP,connection,Normal,1,安全网关,5,Normal or unrelated network connection,FW-431bc0de96,,0,normal
+STD-FW-FW-294ea859d8,2026-03-02 15:18:39,firewall,192.168.83.168,192.168.83.149,46688,22,TCP,connection,Normal,1,Windows7漏洞主机,5,Normal or unrelated network connection,FW-294ea859d8,,0,normal
+STD-FW-FW-db5afb9201,2026-03-02 15:20:11,firewall,45.77.12.21,192.168.83.160,51753,22,TCP,connection,Normal,1,办公终端,2,Normal or unrelated network connection,FW-db5afb9201,,0,normal
+STD-IDS-IDS-c13bf8788b,2026-03-02 15:21:25,ids,192.168.83.215,192.168.83.1,54969,3389,TCP,low_risk_alert,Normal,1,安全网关,5,ET POLICY Possible Self Signed SSL Certificate,IDS-c13bf8788b,,0,normal
+STD-HOST-HOST-0711d64ed3,2026-03-02 15:23:09,host,,192.168.83.149,,,LOCAL,normal_process,Normal,1,Windows7漏洞主机,5,python.exe | script execution,HOST-0711d64ed3,,0,normal
+STD-FW-FW-edd385e95c,2026-03-02 15:24:02,firewall,156.245.88.23,192.168.83.150,31758,53,TCP,connection,Normal,1,Web服务器,4,Normal or unrelated network connection,FW-edd385e95c,,0,normal
+STD-IDS-IDS-4e690f830c,2026-03-02 15:24:08,ids,77.88.55.10,192.168.83.150,32472,3306,TCP,low_risk_alert,Normal,1,Web服务器,4,ET INFO External IP Lookup,IDS-4e690f830c,,0,normal
+STD-HOST-HOST-dba42447ba,2026-03-02 15:24:09,host,,192.168.83.151,,,LOCAL,normal_process,Normal,1,数据库服务器,5,nginx | web service,HOST-dba42447ba,,0,normal
+STD-IDS-IDS-902e9f2c7e,2026-03-02 15:27:55,ids,185.199.108.153,192.168.83.150,59388,443,TCP,low_risk_alert,Normal,1,Web服务器,4,ET POLICY Suspicious User-Agent,IDS-902e9f2c7e,,0,normal
+STD-FW-FW-efbe2f54e5,2026-03-02 15:28:56,firewall,77.88.55.10,192.168.83.1,37540,445,TCP,connection,Normal,1,安全网关,5,Normal or unrelated network connection,FW-efbe2f54e5,,0,normal
+STD-HOST-HOST-8015bdab0f,2026-03-02 15:30:11,host,,192.168.83.149,,,LOCAL,normal_process,Normal,1,Windows7漏洞主机,5,mysqld | database service,HOST-8015bdab0f,,0,normal
+STD-FW-FW-283c1a66f4,2026-03-02 15:31:02,firewall,192.168.83.186,192.168.83.1,46509,3306,TCP,connection,Normal,1,安全网关,5,Normal or unrelated network connection,FW-283c1a66f4,,0,normal
+STD-HOST-HOST-e744370bed,2026-03-02 15:37:02,host,,192.168.83.151,,,LOCAL,normal_process,Normal,1,数据库服务器,5,chrome.exe | browser activity,HOST-e744370bed,,0,normal
+STD-HOST-HOST-c1ef5bf2cf,2026-03-02 15:38:34,host,,192.168.83.1,,,LOCAL,normal_process,Normal,1,安全网关,5,nginx | web service,HOST-c1ef5bf2cf,,0,normal
+STD-HOST-HOST-5af24f9a73,2026-03-02 15:39:32,host,,192.168.83.151,,,LOCAL,normal_process,Normal,1,数据库服务器,5,mysqld | database service,HOST-5af24f9a73,,0,normal
+STD-HOST-HOST-93cb81827a,2026-03-02 15:44:12,host,,192.168.83.151,,,LOCAL,normal_process,Normal,1,数据库服务器,5,mysqld | database service,HOST-93cb81827a,,0,normal
+STD-FW-FW-cad3f34e98,2026-03-02 15:44:24,firewall,156.245.88.23,192.168.83.151,46217,445,TCP,connection,Normal,1,数据库服务器,5,Normal or unrelated network connection,FW-cad3f34e98,,0,normal
+STD-FW-FW-ca1e688705,2026-03-02 15:46:34,firewall,192.168.83.194,192.168.83.160,32298,443,TCP,connection,Normal,1,办公终端,2,Normal or unrelated network connection,FW-ca1e688705,,0,normal
+STD-HOST-HOST-608296dab2,2026-03-02 15:48:06,host,,192.168.83.151,,,LOCAL,normal_process,Normal,1,数据库服务器,5,svchost.exe | system service,HOST-608296dab2,,0,normal
+STD-FW-FW-f0d9db4bef,2026-03-02 15:56:51,firewall,156.245.88.23,192.168.83.160,57561,445,TCP,connection,Normal,1,办公终端,2,Normal or unrelated network connection,FW-f0d9db4bef,,0,normal
+STD-FW-FW-639087fe7d,2026-03-02 15:58:43,firewall,77.88.55.10,192.168.83.151,43884,3306,TCP,connection,Normal,1,数据库服务器,5,Normal or unrelated network connection,FW-639087fe7d,,0,normal

@@ -1,0 +1,2 @@
+﻿dataset,firewall_events,ids_events,host_events,standard_events_after_clean,attack_events_for_evaluation,normal_events_for_evaluation
+test_mixed,807,393,395,1595,749,846

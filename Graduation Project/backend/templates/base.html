@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}网络安全态势关联分析系统{% endblock %}</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- 自定义样式 -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+    {% block head %}{% endblock %}
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+    <div class="container-fluid px-4">
+        <a class="navbar-brand fw-bold" href="{{ url_for('index') }}">
+            网络安全态势关联分析系统
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarMenu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="{{ url_for('index') }}">态势总览</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="{{ url_for('generate_page') }}">生成数据</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="{{ url_for('results_page') }}">关联结果与评估</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="{{ url_for('graph_page') }}">攻击链图谱</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="{{ url_for('suggestions_page') }}">安全处置建议</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<main class="container-fluid page-container">
+    {% block content %}{% endblock %}
+</main>
+
+<footer class="footer text-center text-muted">
+    <small>基于多源数据融合的网络安全态势关联方法设计与实现</small>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+{% block scripts %}{% endblock %}
+</body>
+</html>

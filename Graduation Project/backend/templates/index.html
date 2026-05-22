@@ -1,0 +1,241 @@
+{% extends "base.html" %}
+
+{% block title %}态势总览{% endblock %}
+
+{% block content %}
+<div class="row g-4">
+    <div class="col-12">
+        <section class="hero-card text-center">
+            <h1 class="hero-title">网络安全态势关联分析系统</h1>
+
+            <p class="hero-subtitle">
+                面向多源安全日志，自动完成数据生成、态势关联分析、攻击链还原、风险评估与安全建议生成。
+            </p>
+
+            <div class="hero-actions">
+                <a href="{{ url_for('generate_page') }}" class="main-action-btn action-generate">
+                    <span class="action-title">生成数据</span>
+                    <span class="action-desc">构造多源安全日志</span>
+                </a>
+
+                <button id="btnAnalyzeHome" class="main-action-btn action-analyze">
+                    <span class="action-title">开始分析</span>
+                    <span class="action-desc">执行完整关联流程</span>
+                </button>
+
+                <a href="{{ url_for('results_page') }}" class="main-action-btn action-result">
+                    <span class="action-title">查看结果</span>
+                    <span class="action-desc">查看攻击链与评估</span>
+                </a>
+            </div>
+
+            <div id="homeAnalyzeStatus" class="mt-4"></div>
+
+            <pre id="homeAnalyzeLog" class="log-box mt-3 text-start" style="display:none;"></pre>
+        </section>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card metric-card p-4 text-center">
+            <div class="metric-label">整体风险等级</div>
+            <div class="metric-value risk-level-text">
+                {{ summary.overall_risk_level if summary.exists else "暂无" }}
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card metric-card p-4 text-center">
+            <div class="metric-label">整体风险分数</div>
+            <div class="metric-value">
+                {{ summary.overall_risk_score if summary.exists else "0" }}
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card metric-card p-4 text-center">
+            <div class="metric-label">最终攻击链数量</div>
+            <div class="metric-value">
+                {{ summary.final_chain_count }}
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card metric-card p-4 text-center">
+            <div class="metric-label">高危攻击链数量</div>
+            <div class="metric-value text-danger">
+                {{ summary.high_risk_count }}
+            </div>
+        </div>
+    </div>
+
+    <div class="col-12">
+        <div class="card p-4">
+            <h5 class="card-title mb-3">系统功能说明</h5>
+
+            <div class="row g-3">
+                <div class="col-md-3">
+                    <div class="feature-box">
+                        <div class="feature-number">01</div>
+                        <h6 class="fw-bold">生成数据</h6>
+                        <p class="text-muted mb-0">
+                            生成防火墙、IDS、主机日志和资产信息，构造正常数据、已知攻击链和未知复杂攻击场景。
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="feature-box">
+                        <div class="feature-number">02</div>
+                        <h6 class="fw-bold">开始分析</h6>
+                        <p class="text-muted mb-0">
+                            后台自动完成数据标准化、多源融合、规则关联、GNN 异常检测和最终融合评估。
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="feature-box">
+                        <div class="feature-number">03</div>
+                        <h6 class="fw-bold">查看结果</h6>
+                        <p class="text-muted mb-0">
+                            展示最终攻击链、风险等级、置信度、攻击类型分布和整体态势风险评分。
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="feature-box">
+                        <div class="feature-number">04</div>
+                        <h6 class="fw-bold">安全建议</h6>
+                        <p class="text-muted mb-0">
+                            根据攻击链类型和风险等级，给出处置建议和加固方向。
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-4 text-center">
+                <a href="{{ url_for('graph_page') }}" class="btn btn-outline-primary me-2 px-4">
+                    查看攻击链图谱
+                </a>
+                <a href="{{ url_for('suggestions_page') }}" class="btn btn-outline-danger px-4">
+                    查看安全处置建议
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-12">
+        <div class="card p-4">
+            <div class="d-flex justify-content-between align-items-center flex-wrap gap-2">
+                <div>
+                    <h5 class="card-title mb-1">后台分析文件状态</h5>
+                </div>
+
+                <button class="btn btn-outline-secondary btn-sm"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#pipelineStatusCollapse"
+                        aria-expanded="false"
+                        aria-controls="pipelineStatusCollapse">
+                    展开 / 收起
+                </button>
+            </div>
+
+            <div class="collapse mt-4" id="pipelineStatusCollapse">
+                <div class="table-wrapper">
+                    <table class="table table-hover align-middle">
+                        <thead>
+                        <tr>
+                            <th>结果文件</th>
+                            <th>是否存在</th>
+                            <th>记录数</th>
+                            <th>路径</th>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        {% for item in pipeline_status %}
+                        <tr>
+                            <td>{{ item.name }}</td>
+                            <td>
+                                {% if item.exists %}
+                                <span class="status-ok">已生成</span>
+                                {% else %}
+                                <span class="status-bad">未生成</span>
+                                {% endif %}
+                            </td>
+                            <td>{{ item.rows }}</td>
+                            <td><small>{{ item.path }}</small></td>
+                        </tr>
+                        {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+document.getElementById("btnAnalyzeHome").addEventListener("click", async function () {
+    const btn = this;
+    const status = document.getElementById("homeAnalyzeStatus");
+    const logBox = document.getElementById("homeAnalyzeLog");
+
+    btn.disabled = true;
+    btn.classList.add("action-loading");
+    btn.querySelector(".action-title").textContent = "分析中...";
+    btn.querySelector(".action-desc").textContent = "请稍候";
+
+    status.innerHTML = '<div class="alert alert-info">正在执行态势关联分析，请稍候。GNN 训练可能需要一些时间...</div>';
+    logBox.style.display = "none";
+    logBox.textContent = "";
+
+    try {
+        const response = await fetch("/api/analyze", {
+            method: "POST"
+        });
+
+        const data = await response.json();
+
+        if (data.success) {
+            status.innerHTML = `
+                <div class="alert alert-success">
+                    态势关联分析完成。
+                    <a href="{{ url_for('results_page') }}" class="alert-link">点击查看关联结果与评估</a>
+                </div>
+            `;
+        } else {
+            status.innerHTML = '<div class="alert alert-danger">分析失败，请展开日志查看原因。</div>';
+        }
+
+        let text = "";
+        for (const item of data.logs) {
+            text += "\n========== " + item.step + " ==========\n";
+            text += item.stdout || "";
+            if (item.stderr) {
+                text += "\n[stderr]\n" + item.stderr;
+            }
+            text += "\n";
+        }
+
+        logBox.style.display = "block";
+        logBox.textContent = text;
+
+    } catch (e) {
+        status.innerHTML = '<div class="alert alert-danger">请求失败：' + e + '</div>';
+    }
+
+    btn.disabled = false;
+    btn.classList.remove("action-loading");
+    btn.querySelector(".action-title").textContent = "开始分析";
+    btn.querySelector(".action-desc").textContent = "执行完整关联流程";
+});
+</script>
+{% endblock %}

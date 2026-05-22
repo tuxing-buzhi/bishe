@@ -1,0 +1,2 @@
+﻿dataset,firewall_events,ids_events,host_events,standard_events_after_clean,attack_events_for_evaluation,normal_events_for_evaluation
+train_normal,680,208,382,1269,0,1269

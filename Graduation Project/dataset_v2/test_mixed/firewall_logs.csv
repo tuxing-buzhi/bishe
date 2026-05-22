@@ -1,0 +1,808 @@
+﻿fw_log_id,timestamp,src_ip,dst_ip,src_port,dst_port,protocol,action,bytes,duration,description,label_chain_id,is_attack,attack_family
+FW-159845a5d4,2026-03-03 08:03:52,192.168.83.20,192.168.83.160,44348,3306,TCP,ALLOW,5950,5.76,Normal or unrelated network connection,,0,normal
+FW-889252497f,2026-03-03 08:04:38,192.168.83.67,192.168.83.150,46355,22,TCP,ALLOW,10901,1.01,Normal or unrelated network connection,,0,normal
+FW-f59e22fb46,2026-03-03 08:05:41,202.120.36.11,192.168.83.150,34422,22,TCP,DENY,4413,2.32,Normal or unrelated network connection,,0,normal
+FW-dcd91f418b,2026-03-03 08:06:25,192.168.83.78,192.168.83.151,31008,22,TCP,ALLOW,12092,9.98,Normal or unrelated network connection,,0,normal
+FW-71320440a1,2026-03-03 08:06:33,192.168.83.18,192.168.83.1,45254,445,TCP,ALLOW,4126,14.61,Normal or unrelated network connection,,0,normal
+FW-b84cf31e0c,2026-03-03 08:06:59,192.168.83.149,192.168.83.151,46262,3306,TCP,ALLOW,962,5.32,Normal or unrelated network connection,,0,normal
+FW-a77465a416,2026-03-03 08:07:31,45.77.12.21,192.168.83.160,38626,443,TCP,DENY,12070,14.41,Normal or unrelated network connection,,0,normal
+FW-3c25cfba43,2026-03-03 08:08:32,192.168.83.112,192.168.83.150,50282,53,TCP,ALLOW,15861,6.61,Normal or unrelated network connection,,0,normal
+FW-d939cb7234,2026-03-03 08:08:53,192.168.83.238,192.168.83.1,30005,445,TCP,DENY,18940,2.62,Normal or unrelated network connection,,0,normal
+FW-06636b9f5e,2026-03-03 08:09:02,192.168.83.73,192.168.83.149,41301,3306,TCP,ALLOW,2560,5.03,Normal or unrelated network connection,,0,normal
+FW-d27e498b94,2026-03-03 08:11:29,192.168.83.60,192.168.83.149,44121,80,TCP,ALLOW,13321,2.68,Normal or unrelated network connection,,0,normal
+FW-85eb0b7663,2026-03-03 08:11:57,192.168.83.120,192.168.83.150,46416,445,TCP,DENY,11827,8.24,Normal or unrelated network connection,,0,normal
+FW-0b450a7f58,2026-03-03 08:11:58,156.245.88.23,192.168.83.160,52972,3389,TCP,ALLOW,16978,12.13,Normal or unrelated network connection,,0,normal
+FW-47885144e9,2026-03-03 08:12:49,77.88.55.10,192.168.83.149,46951,53,TCP,ALLOW,11855,9.6,Normal or unrelated network connection,,0,normal
+FW-b26656ac34,2026-03-03 08:13:26,156.245.88.23,192.168.83.150,49901,3306,TCP,ALLOW,19026,14.02,Normal or unrelated network connection,,0,normal
+FW-d1583ec0e0,2026-03-03 08:13:35,202.120.36.11,192.168.83.150,37956,22,TCP,DENY,3066,6.77,Normal or unrelated network connection,,0,normal
+FW-e36432c758,2026-03-03 08:14:56,8.219.88.10,192.168.83.1,39639,53,TCP,ALLOW,15269,9.29,Normal or unrelated network connection,,0,normal
+FW-d2814d0812,2026-03-03 08:17:48,192.168.83.40,192.168.83.1,53537,22,TCP,ALLOW,14307,13.94,Normal or unrelated network connection,,0,normal
+FW-53456b498e,2026-03-03 08:17:53,192.168.83.132,192.168.83.160,43758,3389,TCP,ALLOW,15884,13.58,Normal or unrelated network connection,,0,normal
+FW-eb44494d6f,2026-03-03 08:19:33,192.168.83.226,192.168.83.150,57628,445,TCP,DENY,12304,13.65,Normal or unrelated network connection,,0,normal
+FW-7a5f23d633,2026-03-03 08:21:43,192.168.83.76,192.168.83.1,33711,443,TCP,DENY,7242,11.5,Normal or unrelated network connection,,0,normal
+FW-97a9dc034a,2026-03-03 08:23:24,192.168.83.62,192.168.83.160,56202,3389,TCP,ALLOW,5530,11.81,Normal or unrelated network connection,,0,normal
+FW-71f5b027aa,2026-03-03 08:23:42,103.45.67.89,192.168.83.160,32881,443,TCP,DENY,11746,6.34,Normal or unrelated network connection,,0,normal
+FW-1138ef8cac,2026-03-03 08:25:41,192.168.83.229,192.168.83.149,45966,80,TCP,ALLOW,16572,1.11,Normal or unrelated network connection,,0,normal
+FW-264ed112e0,2026-03-03 08:25:48,185.199.108.153,192.168.83.160,32335,53,TCP,ALLOW,16511,3.12,Normal or unrelated network connection,,0,normal
+FW-a7e1a3ca82,2026-03-03 08:26:16,77.88.55.10,192.168.83.150,48871,3389,TCP,DENY,13413,7.75,Normal or unrelated network connection,,0,normal
+FW-c42fa3461a,2026-03-03 08:26:57,192.168.83.54,192.168.83.151,51195,80,TCP,ALLOW,10900,12.75,Normal or unrelated network connection,,0,normal
+FW-b0a6afdc58,2026-03-03 08:27:02,192.168.83.205,192.168.83.1,38420,22,TCP,DENY,13833,4.04,Normal or unrelated network connection,,0,normal
+FW-3d9638507d,2026-03-03 08:27:35,192.168.83.176,192.168.83.149,41549,445,TCP,DENY,12243,4.01,Normal or unrelated network connection,,0,normal
+FW-afdf731987,2026-03-03 08:28:40,8.219.88.10,192.168.83.150,57109,80,TCP,DENY,9433,13.27,Normal or unrelated network connection,,0,normal
+FW-9acc272d47,2026-03-03 08:30:16,192.168.83.110,192.168.83.150,39415,53,TCP,ALLOW,4899,11.45,Normal or unrelated network connection,,0,normal
+FW-96ed93a5ad,2026-03-03 08:31:13,8.219.88.10,192.168.83.1,58062,3389,TCP,DENY,1496,12.13,Normal or unrelated network connection,,0,normal
+FW-cf87dc314a,2026-03-03 08:32:16,192.168.83.47,192.168.83.151,37963,445,TCP,DENY,14585,10.64,Normal or unrelated network connection,,0,normal
+FW-b1145cb3bb,2026-03-03 08:32:44,103.45.67.89,192.168.83.151,42886,443,TCP,DENY,18167,7.14,Normal or unrelated network connection,,0,normal
+FW-3a4e7298d2,2026-03-03 08:33:18,77.88.55.10,192.168.83.149,43816,443,TCP,DENY,1276,10.08,Normal or unrelated network connection,,0,normal
+FW-72382e7cb3,2026-03-03 08:33:51,192.168.83.116,192.168.83.160,43875,22,TCP,DENY,13209,3.55,Normal or unrelated network connection,,0,normal
+FW-a80e9df6f6,2026-03-03 08:37:14,192.168.83.202,192.168.83.150,33679,53,TCP,DENY,11679,3.95,Normal or unrelated network connection,,0,normal
+FW-c1a17cac07,2026-03-03 08:37:23,192.168.83.224,192.168.83.1,51030,53,TCP,ALLOW,2725,6.3,Normal or unrelated network connection,,0,normal
+FW-7bb181cddd,2026-03-03 08:37:29,192.168.83.41,192.168.83.149,55955,443,TCP,DENY,1286,6.26,Normal or unrelated network connection,,0,normal
+FW-17a0cb3447,2026-03-03 08:39:16,192.168.83.232,192.168.83.150,42281,3389,TCP,ALLOW,7030,3.0,Normal or unrelated network connection,,0,normal
+FW-0e90cce3dc,2026-03-03 08:39:33,192.168.83.106,192.168.83.150,53002,445,TCP,ALLOW,4567,6.84,Normal or unrelated network connection,,0,normal
+FW-8432a823d1,2026-03-03 08:40:30,192.168.83.203,192.168.83.150,57902,3389,TCP,ALLOW,5335,14.38,Normal or unrelated network connection,,0,normal
+FW-976e28fea2,2026-03-03 08:42:50,77.88.55.10,192.168.83.1,59534,445,TCP,ALLOW,15202,1.62,Normal or unrelated network connection,,0,normal
+FW-daedd9e67b,2026-03-03 08:44:08,192.168.83.98,192.168.83.1,33752,3306,TCP,DENY,3874,6.53,Normal or unrelated network connection,,0,normal
+FW-46af1beafd,2026-03-03 08:44:30,8.219.88.10,192.168.83.160,56013,3306,TCP,ALLOW,14136,5.63,Normal or unrelated network connection,,0,normal
+FW-9ea0de8ac4,2026-03-03 08:44:32,8.219.88.10,192.168.83.149,48081,22,TCP,ALLOW,3905,7.1,Normal or unrelated network connection,,0,normal
+FW-a371483d09,2026-03-03 08:44:36,185.199.108.153,192.168.83.149,55907,3389,TCP,DENY,13895,14.36,Normal or unrelated network connection,,0,normal
+FW-0022292dfd,2026-03-03 08:45:09,202.120.36.11,192.168.83.160,43296,3389,TCP,DENY,594,11.34,Normal or unrelated network connection,,0,normal
+FW-d4598141c3,2026-03-03 08:46:50,77.88.55.10,192.168.83.160,41962,445,TCP,DENY,899,0.68,Normal or unrelated network connection,,0,normal
+FW-50c0890d09,2026-03-03 08:47:11,192.168.83.66,192.168.83.150,41352,3306,TCP,ALLOW,15352,2.49,Normal or unrelated network connection,,0,normal
+FW-f4bc1199e2,2026-03-03 08:47:14,8.219.88.10,192.168.83.150,58655,3306,TCP,ALLOW,666,5.49,Normal or unrelated network connection,,0,normal
+FW-e118e42561,2026-03-03 08:48:30,192.168.83.209,192.168.83.151,59963,80,TCP,ALLOW,8184,3.05,Normal or unrelated network connection,,0,normal
+FW-a8860758e7,2026-03-03 08:48:34,77.88.55.10,192.168.83.151,59771,3306,TCP,ALLOW,11242,4.84,Normal or unrelated network connection,,0,normal
+FW-13a744960d,2026-03-03 08:48:34,156.245.88.23,192.168.83.151,42931,22,TCP,ALLOW,18566,11.85,Normal or unrelated network connection,,0,normal
+FW-caac557c06,2026-03-03 08:49:28,45.77.12.21,192.168.83.149,57402,3389,TCP,ALLOW,193,11.5,Normal or unrelated network connection,,0,normal
+FW-16d84dc545,2026-03-03 08:50:33,192.168.83.191,192.168.83.1,33422,22,TCP,ALLOW,10513,10.37,Normal or unrelated network connection,,0,normal
+FW-be1358fcec,2026-03-03 08:54:05,192.168.83.117,192.168.83.160,34274,445,TCP,ALLOW,19789,10.14,Normal or unrelated network connection,,0,normal
+FW-79b232784c,2026-03-03 08:54:29,192.168.83.46,192.168.83.151,32620,80,TCP,DENY,6707,14.26,Normal or unrelated network connection,,0,normal
+FW-f6faca8187,2026-03-03 08:55:57,103.45.67.89,192.168.83.150,45998,445,TCP,ALLOW,16371,7.17,Normal or unrelated network connection,,0,normal
+FW-3fbb2fe122,2026-03-03 08:57:52,103.45.67.89,192.168.83.151,48993,80,TCP,ALLOW,11372,6.27,Normal or unrelated network connection,,0,normal
+FW-c0850faa18,2026-03-03 08:58:21,192.168.83.152,192.168.83.150,58184,3306,TCP,ALLOW,1015,9.05,Normal or unrelated network connection,,0,normal
+FW-1d946055b9,2026-03-03 08:58:27,192.168.83.204,192.168.83.151,44852,3389,TCP,ALLOW,1361,8.4,Normal or unrelated network connection,,0,normal
+FW-e347b04a99,2026-03-03 08:58:53,103.45.67.89,192.168.83.149,49060,53,TCP,DENY,13836,14.39,Normal or unrelated network connection,,0,normal
+FW-0c6386cd48,2026-03-03 08:59:49,192.168.83.112,192.168.83.149,48182,443,TCP,DENY,16232,11.37,Normal or unrelated network connection,,0,normal
+FW-72b4302e25,2026-03-03 09:00:04,45.77.12.21,192.168.83.149,50894,443,TCP,ALLOW,4075,7.41,Normal or unrelated network connection,,0,normal
+FW-4a0c73037e,2026-03-03 09:02:25,185.199.108.153,192.168.83.151,56061,3389,TCP,ALLOW,19849,0.3,Normal or unrelated network connection,,0,normal
+FW-b2a7eb6bdf,2026-03-03 09:06:53,8.219.88.10,192.168.83.149,35500,53,TCP,ALLOW,13242,13.75,Normal or unrelated network connection,,0,normal
+FW-eee3cb5f40,2026-03-03 09:07:14,192.168.83.165,192.168.83.150,30044,443,TCP,ALLOW,8616,5.71,Normal or unrelated network connection,,0,normal
+FW-2bd1007338,2026-03-03 09:08:33,192.168.83.236,192.168.83.151,31391,3389,TCP,ALLOW,10106,14.27,Normal or unrelated network connection,,0,normal
+FW-16ed6c58a6,2026-03-03 09:11:54,192.168.83.241,192.168.83.149,59666,22,TCP,ALLOW,3182,10.81,Normal or unrelated network connection,,0,normal
+FW-9c98584453,2026-03-03 09:12:11,103.45.67.89,192.168.83.160,40853,80,TCP,ALLOW,15887,5.83,Normal or unrelated network connection,,0,normal
+FW-12308bd0d1,2026-03-03 09:13:08,8.219.88.10,192.168.83.1,54340,445,TCP,ALLOW,2609,9.17,Normal or unrelated network connection,,0,normal
+FW-0b58d408f4,2026-03-03 09:13:09,8.219.88.10,192.168.83.1,45190,22,TCP,ALLOW,18360,6.91,Normal or unrelated network connection,,0,normal
+FW-d40e9e969a,2026-03-03 09:15:41,192.168.83.115,192.168.83.150,53869,443,TCP,ALLOW,10509,12.52,Normal or unrelated network connection,,0,normal
+FW-02bf446c9d,2026-03-03 09:16:02,185.199.108.153,192.168.83.149,33408,443,TCP,ALLOW,17426,11.05,Normal or unrelated network connection,,0,normal
+FW-1527ec2dc7,2026-03-03 09:16:10,185.199.108.153,192.168.83.150,32760,445,TCP,ALLOW,1747,14.62,Normal or unrelated network connection,,0,normal
+FW-87d68ffa7c,2026-03-03 09:17:14,192.168.83.2,192.168.83.151,33560,3306,TCP,ALLOW,9478,9.59,Normal or unrelated network connection,,0,normal
+FW-060abaf21a,2026-03-03 09:17:44,192.168.83.230,192.168.83.160,58806,443,TCP,ALLOW,2714,2.14,Normal or unrelated network connection,,0,normal
+FW-68370e73ed,2026-03-03 09:18:15,192.168.83.233,192.168.83.1,52780,443,TCP,ALLOW,16665,14.14,Normal or unrelated network connection,,0,normal
+FW-f1ab913fe2,2026-03-03 09:21:03,192.168.83.52,192.168.83.160,56044,443,TCP,ALLOW,1763,10.84,Normal or unrelated network connection,,0,normal
+FW-a96f5cde4b,2026-03-03 09:21:21,192.168.83.71,192.168.83.1,31895,80,TCP,DENY,5596,4.57,Normal or unrelated network connection,,0,normal
+FW-da50f60658,2026-03-03 09:21:30,192.168.83.228,192.168.83.151,40768,53,TCP,DENY,17597,3.58,Normal or unrelated network connection,,0,normal
+FW-f2bba71156,2026-03-03 09:24:07,192.168.83.121,192.168.83.160,44458,3389,TCP,DENY,14329,4.57,Normal or unrelated network connection,,0,normal
+FW-4b198c1d91,2026-03-03 09:26:47,77.88.55.10,192.168.83.150,38133,443,TCP,ALLOW,18441,0.19,Normal or unrelated network connection,,0,normal
+FW-ac0ea7494c,2026-03-03 09:27:32,8.219.88.10,192.168.83.160,52500,80,TCP,DENY,10492,10.99,Normal or unrelated network connection,,0,normal
+FW-29d96e9392,2026-03-03 09:28:05,192.168.83.24,192.168.83.149,52546,3306,TCP,ALLOW,2647,2.14,Normal or unrelated network connection,,0,normal
+FW-586ca48dcc,2026-03-03 09:29:25,8.219.88.10,192.168.83.160,40376,3306,TCP,DENY,415,0.62,Normal or unrelated network connection,,0,normal
+FW-6e6e517f9e,2026-03-03 09:29:29,192.168.83.124,192.168.83.1,36593,445,TCP,DENY,3807,2.2,Normal or unrelated network connection,,0,normal
+FW-9522cfcca8,2026-03-03 09:31:26,192.168.83.15,192.168.83.1,46325,22,TCP,ALLOW,10781,13.04,Normal or unrelated network connection,,0,normal
+FW-65c7afd3f5,2026-03-03 09:31:42,192.168.83.37,192.168.83.1,42961,445,TCP,ALLOW,2999,1.11,Normal or unrelated network connection,,0,normal
+FW-11af3defcd,2026-03-03 09:36:46,45.77.12.21,192.168.83.151,41532,80,TCP,ALLOW,19872,9.67,Normal or unrelated network connection,,0,normal
+FW-6a910a0931,2026-03-03 09:39:07,45.77.12.21,192.168.83.150,43372,443,TCP,ALLOW,14400,4.57,Normal or unrelated network connection,,0,normal
+FW-5be57dd47d,2026-03-03 09:39:23,45.77.12.21,192.168.83.1,34759,80,TCP,ALLOW,7277,12.02,Normal or unrelated network connection,,0,normal
+FW-e0a72120b3,2026-03-03 09:40:06,185.199.108.153,192.168.83.160,57994,53,TCP,ALLOW,6447,4.66,Normal or unrelated network connection,,0,normal
+FW-200557ec11,2026-03-03 09:40:18,192.168.83.6,192.168.83.1,42266,445,TCP,ALLOW,11888,12.63,Normal or unrelated network connection,,0,normal
+FW-50b055e12c,2026-03-03 09:41:38,192.168.83.15,192.168.83.150,40049,22,TCP,ALLOW,14693,3.3,Normal or unrelated network connection,,0,normal
+FW-8e01bba584,2026-03-03 09:42:46,192.168.83.173,192.168.83.160,47196,53,TCP,DENY,16778,14.72,Normal or unrelated network connection,,0,normal
+FW-0df4a5e277,2026-03-03 09:43:54,103.45.67.89,192.168.83.151,41141,3306,TCP,ALLOW,12139,14.82,Normal or unrelated network connection,,0,normal
+FW-cff0ebb765,2026-03-03 09:44:10,77.88.55.10,192.168.83.160,49885,80,TCP,ALLOW,19469,11.63,Normal or unrelated network connection,,0,normal
+FW-d01e842f2b,2026-03-03 09:46:56,192.168.83.6,192.168.83.150,38360,443,TCP,ALLOW,4691,5.37,Normal or unrelated network connection,,0,normal
+FW-1ce471266f,2026-03-03 09:48:02,8.219.88.10,192.168.83.149,58712,3306,TCP,ALLOW,7222,9.33,Normal or unrelated network connection,,0,normal
+FW-9361f4be6a,2026-03-03 09:48:47,202.120.36.11,192.168.83.149,46009,3306,TCP,DENY,14770,9.86,Normal or unrelated network connection,,0,normal
+FW-68598d003f,2026-03-03 09:49:25,185.199.108.153,192.168.83.149,40600,443,TCP,DENY,13520,10.93,Normal or unrelated network connection,,0,normal
+FW-c47b5bcd73,2026-03-03 09:50:00,192.168.83.71,192.168.83.149,51424,53,TCP,DENY,2640,0.36,Normal or unrelated network connection,,0,normal
+FW-2a213af67e,2026-03-03 09:53:25,45.77.12.21,192.168.83.149,57835,53,TCP,ALLOW,14706,0.49,Normal or unrelated network connection,,0,normal
+FW-53be2dfa0e,2026-03-03 09:54:07,192.168.83.243,192.168.83.150,48338,3389,TCP,ALLOW,8575,6.4,Normal or unrelated network connection,,0,normal
+FW-44c131d5eb,2026-03-03 09:55:02,103.45.67.89,192.168.83.150,40969,53,TCP,DENY,9420,11.08,Normal or unrelated network connection,,0,normal
+FW-4c627accdf,2026-03-03 09:57:20,185.199.108.153,192.168.83.1,55982,22,TCP,ALLOW,7593,1.37,Normal or unrelated network connection,,0,normal
+FW-09db628031,2026-03-03 09:57:33,192.168.83.170,192.168.83.1,56157,443,TCP,ALLOW,1940,1.11,Normal or unrelated network connection,,0,normal
+FW-acaa3d3c82,2026-03-03 09:58:39,185.199.108.153,192.168.83.160,51289,53,TCP,DENY,6218,11.84,Normal or unrelated network connection,,0,normal
+FW-d2602816be,2026-03-03 09:58:39,192.168.83.216,192.168.83.151,57278,443,TCP,ALLOW,3621,8.41,Normal or unrelated network connection,,0,normal
+FW-bfdb54eb3a,2026-03-03 09:59:16,192.168.83.206,192.168.83.160,32313,80,TCP,DENY,6634,10.5,Normal or unrelated network connection,,0,normal
+FW-be2f697e04,2026-03-03 10:01:58,192.168.83.26,192.168.83.150,35759,443,TCP,DENY,6850,10.02,Normal or unrelated network connection,,0,normal
+FW-f06983204f,2026-03-03 10:04:58,77.88.55.10,192.168.83.149,53261,22,TCP,DENY,17734,13.61,Normal or unrelated network connection,,0,normal
+FW-577feee8db,2026-03-03 10:05:56,192.168.83.123,192.168.83.160,30583,443,TCP,ALLOW,5301,1.74,Normal or unrelated network connection,,0,normal
+FW-127fac5de4,2026-03-03 10:06:56,185.199.108.153,192.168.83.149,30253,80,TCP,DENY,4551,12.94,Normal or unrelated network connection,,0,normal
+FW-a89bc0afe0,2026-03-03 10:06:59,192.168.83.147,192.168.83.151,43959,22,TCP,ALLOW,15500,0.59,HIGH risk connection related to ssh_scan,KNOWN-HIGH-00001,1,SSH_BRUTE_FORCE
+FW-c166bbda8b,2026-03-03 10:07:15,192.168.83.92,192.168.83.1,47485,80,TCP,DENY,13481,2.68,Normal or unrelated network connection,,0,normal
+FW-cafdb09353,2026-03-03 10:07:32,185.199.108.153,192.168.83.160,55579,53,TCP,ALLOW,19715,12.18,Normal or unrelated network connection,,0,normal
+FW-32a5732fe7,2026-03-03 10:07:46,192.168.83.233,192.168.83.150,33287,53,TCP,DENY,2812,6.99,Normal or unrelated network connection,,0,normal
+FW-243ca54181,2026-03-03 10:07:47,192.168.83.147,192.168.83.151,44299,22,TCP,ALLOW,14416,2.28,HIGH risk connection related to ssh_bruteforce,KNOWN-HIGH-00001,1,SSH_BRUTE_FORCE
+FW-1feefb516a,2026-03-03 10:08:25,192.168.83.147,192.168.83.151,55511,22,TCP,ALLOW,7602,10.98,HIGH risk connection related to login_success,KNOWN-HIGH-00001,1,SSH_BRUTE_FORCE
+FW-bd8b6f887a,2026-03-03 10:08:32,192.168.83.147,192.168.83.151,57694,3306,TCP,ALLOW,19061,14.59,HIGH risk connection related to database_discovery,KNOWN-HIGH-00001,1,SSH_BRUTE_FORCE
+FW-1c02737a66,2026-03-03 10:09:32,202.120.36.11,192.168.83.1,43358,53,TCP,ALLOW,8784,2.4,Normal or unrelated network connection,,0,normal
+FW-07feb6f5bc,2026-03-03 10:10:32,192.168.83.210,192.168.83.1,37962,3306,TCP,DENY,5004,4.64,Normal or unrelated network connection,,0,normal
+FW-6f70145819,2026-03-03 10:11:14,192.168.83.42,192.168.83.151,34193,80,TCP,ALLOW,5228,2.93,Normal or unrelated network connection,,0,normal
+FW-f84872fc56,2026-03-03 10:13:59,185.199.108.153,192.168.83.149,59767,445,TCP,ALLOW,18081,3.67,HIGH risk connection related to port_scan,KNOWN-HIGH-00002,1,SMB_MULTI_STEP
+FW-ead17a118d,2026-03-03 10:14:24,185.199.108.153,192.168.83.149,36389,445,TCP,ALLOW,4544,10.44,HIGH risk connection related to smb_exploit,KNOWN-HIGH-00002,1,SMB_MULTI_STEP
+FW-5999349aae,2026-03-03 10:14:51,185.199.108.153,192.168.83.149,43750,445,TCP,ALLOW,10429,3.21,HIGH risk connection related to remote_command,KNOWN-HIGH-00002,1,SMB_MULTI_STEP
+FW-ff5406f748,2026-03-03 10:15:06,192.168.83.140,192.168.83.150,32653,445,TCP,ALLOW,3620,14.76,Normal or unrelated network connection,,0,normal
+FW-96a88de6ca,2026-03-03 10:15:53,202.120.36.11,192.168.83.150,44962,443,TCP,ALLOW,8769,9.04,Normal or unrelated network connection,,0,normal
+FW-c2d32922c2,2026-03-03 10:15:56,185.199.108.153,192.168.83.149,35906,445,TCP,ALLOW,15679,10.05,HIGH risk connection related to system_discovery,KNOWN-HIGH-00002,1,SMB_MULTI_STEP
+FW-6f04cbdb57,2026-03-03 10:16:08,156.245.88.23,192.168.83.151,34030,3389,TCP,ALLOW,15204,6.9,Normal or unrelated network connection,,0,normal
+FW-89cf9e7f79,2026-03-03 10:16:15,77.88.55.10,192.168.83.149,45116,22,TCP,DENY,17859,11.48,Normal or unrelated network connection,,0,normal
+FW-51cb49c06d,2026-03-03 10:16:38,192.168.83.151,192.168.83.160,35609,80,TCP,ALLOW,9293,11.3,Normal or unrelated network connection,,0,normal
+FW-40207de83b,2026-03-03 10:16:59,192.168.83.95,192.168.83.151,53785,80,TCP,DENY,9277,9.8,Normal or unrelated network connection,,0,normal
+FW-1422ce5696,2026-03-03 10:17:59,192.168.83.147,192.168.83.151,45012,22,TCP,ALLOW,714,3.58,HIGH risk connection related to ssh_scan,KNOWN-HIGH-00003,1,SSH_BRUTE_FORCE
+FW-7a51367ffa,2026-03-03 10:18:42,192.168.83.147,192.168.83.151,55781,22,TCP,ALLOW,11926,1.4,HIGH risk connection related to ssh_bruteforce,KNOWN-HIGH-00003,1,SSH_BRUTE_FORCE
+FW-679a424772,2026-03-03 10:18:48,192.168.83.178,192.168.83.1,34325,80,TCP,DENY,7311,13.96,Normal or unrelated network connection,,0,normal
+FW-3137d2c2ed,2026-03-03 10:19:17,192.168.83.147,192.168.83.151,49251,3306,TCP,ALLOW,17431,3.72,HIGH risk connection related to database_discovery,KNOWN-HIGH-00003,1,SSH_BRUTE_FORCE
+FW-fc058037fe,2026-03-03 10:19:41,192.168.83.147,192.168.83.151,31292,22,TCP,ALLOW,5711,0.66,HIGH risk connection related to login_success,KNOWN-HIGH-00003,1,SSH_BRUTE_FORCE
+FW-164188e14a,2026-03-03 10:20:55,185.199.108.153,192.168.83.149,42396,443,TCP,ALLOW,14574,9.89,Normal or unrelated network connection,,0,normal
+FW-72af48a4eb,2026-03-03 10:22:19,8.219.88.10,192.168.83.151,58298,443,TCP,ALLOW,592,6.53,Normal or unrelated network connection,,0,normal
+FW-d768690d32,2026-03-03 10:23:04,202.120.36.11,192.168.83.151,56121,3306,TCP,ALLOW,10202,8.75,Normal or unrelated network connection,,0,normal
+FW-31e9ddde76,2026-03-03 10:25:03,192.168.83.19,192.168.83.151,44487,80,TCP,ALLOW,9829,6.69,Normal or unrelated network connection,,0,normal
+FW-3cd9679882,2026-03-03 10:29:59,202.120.36.11,192.168.83.151,39467,22,TCP,ALLOW,11104,10.92,HIGH risk connection related to ssh_scan,KNOWN-HIGH-00006,1,SSH_BRUTE_FORCE
+FW-bfcbee9bdd,2026-03-03 10:30:14,192.168.83.76,192.168.83.149,52937,53,TCP,ALLOW,10060,2.21,Normal or unrelated network connection,,0,normal
+FW-001d81355a,2026-03-03 10:30:38,8.219.88.10,192.168.83.151,55685,3306,TCP,ALLOW,14222,2.58,Normal or unrelated network connection,,0,normal
+FW-ddc862d2a3,2026-03-03 10:30:38,202.120.36.11,192.168.83.151,50927,22,TCP,ALLOW,9375,8.45,HIGH risk connection related to ssh_bruteforce,KNOWN-HIGH-00006,1,SSH_BRUTE_FORCE
+FW-694cad2cf9,2026-03-03 10:31:00,8.219.88.10,192.168.83.1,50304,443,TCP,DENY,16509,2.59,Normal or unrelated network connection,,0,normal
+FW-5a24d568af,2026-03-03 10:31:20,202.120.36.11,192.168.83.151,52144,3306,TCP,ALLOW,18283,9.26,HIGH risk connection related to database_discovery,KNOWN-HIGH-00006,1,SSH_BRUTE_FORCE
+FW-06e3c1d12a,2026-03-03 10:31:31,202.120.36.11,192.168.83.151,40507,22,TCP,ALLOW,12198,3.45,HIGH risk connection related to login_success,KNOWN-HIGH-00006,1,SSH_BRUTE_FORCE
+FW-88e2b4c433,2026-03-03 10:31:59,192.168.83.147,192.168.83.149,35698,445,TCP,ALLOW,12170,0.9,HIGH risk connection related to port_scan,KNOWN-HIGH-00004,1,SMB_MULTI_STEP
+FW-0dced74bc6,2026-03-03 10:32:32,192.168.83.147,192.168.83.149,58839,445,TCP,ALLOW,15177,10.13,HIGH risk connection related to smb_exploit,KNOWN-HIGH-00004,1,SMB_MULTI_STEP
+FW-0ddb6d8926,2026-03-03 10:33:07,192.168.83.147,192.168.83.149,45609,445,TCP,ALLOW,15320,12.99,HIGH risk connection related to remote_command,KNOWN-HIGH-00004,1,SMB_MULTI_STEP
+FW-f9a71d6da9,2026-03-03 10:33:50,192.168.83.147,192.168.83.149,57532,445,TCP,ALLOW,4632,9.61,HIGH risk connection related to system_discovery,KNOWN-HIGH-00004,1,SMB_MULTI_STEP
+FW-00c4d6fcf0,2026-03-03 10:34:18,202.120.36.11,192.168.83.151,57038,22,TCP,ALLOW,6009,9.55,Normal or unrelated network connection,,0,normal
+FW-57d8becc84,2026-03-03 10:34:59,192.168.83.147,192.168.83.150,32631,80,TCP,ALLOW,1652,2.84,HIGH risk connection related to web_scan,KNOWN-HIGH-00007,1,WEB_SQLI_RCE
+FW-1c51697a5f,2026-03-03 10:35:06,77.88.55.10,192.168.83.149,45414,445,TCP,ALLOW,8445,13.37,Normal or unrelated network connection,,0,normal
+FW-e122e2ad75,2026-03-03 10:35:27,192.168.83.147,192.168.83.150,55226,80,TCP,ALLOW,14109,5.6,HIGH risk connection related to sql_injection,KNOWN-HIGH-00007,1,WEB_SQLI_RCE
+FW-6f5e601be5,2026-03-03 10:36:21,192.168.83.147,192.168.83.150,59927,80,TCP,ALLOW,14247,6.29,HIGH risk connection related to webshell_upload,KNOWN-HIGH-00007,1,WEB_SQLI_RCE
+FW-72983f1458,2026-03-03 10:37:02,192.168.83.147,192.168.83.150,35000,4444,TCP,ALLOW,9761,1.96,HIGH risk connection related to reverse_shell,KNOWN-HIGH-00007,1,WEB_SQLI_RCE
+FW-ecfdbb0b91,2026-03-03 10:38:08,192.168.83.74,192.168.83.160,31987,445,TCP,DENY,10655,5.47,Normal or unrelated network connection,,0,normal
+FW-ae424d962d,2026-03-03 10:38:43,77.88.55.10,192.168.83.150,32772,445,TCP,DENY,15207,11.21,Normal or unrelated network connection,,0,normal
+FW-5ccebd1359,2026-03-03 10:39:34,192.168.83.146,192.168.83.1,46694,3389,TCP,ALLOW,12444,12.95,Normal or unrelated network connection,,0,normal
+FW-d3e4bd68ff,2026-03-03 10:39:43,202.120.36.11,192.168.83.149,52079,22,TCP,ALLOW,11758,12.02,Normal or unrelated network connection,,0,normal
+FW-7919358bff,2026-03-03 10:39:59,202.120.36.11,192.168.83.151,31981,22,TCP,ALLOW,5655,12.74,HIGH risk connection related to ssh_scan,KNOWN-HIGH-00005,1,SSH_BRUTE_FORCE
+FW-964d3cbeb3,2026-03-03 10:40:34,185.199.108.153,192.168.83.150,34796,80,TCP,ALLOW,5196,0.79,Normal or unrelated network connection,,0,normal
+FW-6275d388d9,2026-03-03 10:40:36,202.120.36.11,192.168.83.151,31266,22,TCP,ALLOW,10087,10.26,HIGH risk connection related to ssh_bruteforce,KNOWN-HIGH-00005,1,SSH_BRUTE_FORCE
+FW-865f732548,2026-03-03 10:40:48,192.168.83.114,192.168.83.149,50258,3389,TCP,ALLOW,1385,12.25,Normal or unrelated network connection,,0,normal
+FW-3e138f4827,2026-03-03 10:41:20,202.120.36.11,192.168.83.151,38860,3306,TCP,ALLOW,18002,3.45,HIGH risk connection related to database_discovery,KNOWN-HIGH-00005,1,SSH_BRUTE_FORCE
+FW-f84d597fa1,2026-03-03 10:41:39,202.120.36.11,192.168.83.151,59320,22,TCP,ALLOW,2124,8.28,HIGH risk connection related to login_success,KNOWN-HIGH-00005,1,SSH_BRUTE_FORCE
+FW-5cabe13fb4,2026-03-03 10:41:51,45.77.12.21,192.168.83.149,36557,3306,TCP,ALLOW,10778,9.06,Normal or unrelated network connection,,0,normal
+FW-d4f53f974e,2026-03-03 10:44:07,192.168.83.191,192.168.83.160,30012,3306,TCP,ALLOW,9952,11.15,Normal or unrelated network connection,,0,normal
+FW-4a45d1db24,2026-03-03 10:44:35,192.168.83.244,192.168.83.160,59102,443,TCP,DENY,5068,1.63,Normal or unrelated network connection,,0,normal
+FW-c0c4064965,2026-03-03 10:44:59,192.168.83.230,192.168.83.151,58950,22,TCP,ALLOW,5685,9.13,HIGH risk connection related to ssh_scan,KNOWN-HIGH-00009,1,SSH_BRUTE_FORCE
+FW-45264223a3,2026-03-03 10:45:33,192.168.83.230,192.168.83.151,46890,22,TCP,ALLOW,9166,4.9,HIGH risk connection related to ssh_bruteforce,KNOWN-HIGH-00009,1,SSH_BRUTE_FORCE
+FW-4c46edb4d4,2026-03-03 10:46:08,192.168.83.188,192.168.83.150,42418,3306,TCP,DENY,3393,13.26,Normal or unrelated network connection,,0,normal
+FW-90996c9df2,2026-03-03 10:46:29,192.168.83.163,192.168.83.1,40361,445,TCP,DENY,2364,8.05,Normal or unrelated network connection,,0,normal
+FW-a662b45394,2026-03-03 10:46:33,192.168.83.230,192.168.83.151,41464,22,TCP,ALLOW,13289,9.47,HIGH risk connection related to login_success,KNOWN-HIGH-00009,1,SSH_BRUTE_FORCE
+FW-4196ebbff0,2026-03-03 10:46:50,192.168.83.230,192.168.83.151,33574,3306,TCP,ALLOW,8834,6.33,HIGH risk connection related to database_discovery,KNOWN-HIGH-00009,1,SSH_BRUTE_FORCE
+FW-f1c592ed58,2026-03-03 10:47:20,192.168.83.228,192.168.83.160,54134,3389,TCP,DENY,16822,8.04,Normal or unrelated network connection,,0,normal
+FW-840f4f73b4,2026-03-03 10:47:31,103.45.67.89,192.168.83.1,48786,3306,TCP,DENY,13458,12.45,Normal or unrelated network connection,,0,normal
+FW-39bf4b0c2c,2026-03-03 10:47:47,77.88.55.10,192.168.83.150,58990,80,TCP,DENY,6533,1.68,Normal or unrelated network connection,,0,normal
+FW-3487aab231,2026-03-03 10:47:55,192.168.83.58,192.168.83.149,36853,80,TCP,ALLOW,5189,2.47,Normal or unrelated network connection,,0,normal
+FW-3e51ed7c36,2026-03-03 10:47:59,192.168.83.63,192.168.83.150,32986,80,TCP,ALLOW,10297,8.81,HIGH risk connection related to web_scan,KNOWN-HIGH-00008,1,WEB_SQLI_RCE
+FW-bb90603bd3,2026-03-03 10:48:26,192.168.83.63,192.168.83.150,58996,80,TCP,ALLOW,9596,9.67,HIGH risk connection related to sql_injection,KNOWN-HIGH-00008,1,WEB_SQLI_RCE
+FW-69bf7264c6,2026-03-03 10:49:05,45.77.12.21,192.168.83.151,38492,53,TCP,ALLOW,7709,4.38,Normal or unrelated network connection,,0,normal
+FW-e263e83ef8,2026-03-03 10:49:32,192.168.83.63,192.168.83.150,47299,4444,TCP,ALLOW,12710,3.76,HIGH risk connection related to reverse_shell,KNOWN-HIGH-00008,1,WEB_SQLI_RCE
+FW-57aa758db5,2026-03-03 10:49:49,192.168.83.63,192.168.83.150,42982,80,TCP,ALLOW,13515,2.11,HIGH risk connection related to webshell_upload,KNOWN-HIGH-00008,1,WEB_SQLI_RCE
+FW-eecdc35510,2026-03-03 10:49:59,45.77.12.21,192.168.83.151,58274,22,TCP,ALLOW,5748,2.31,HIGH risk connection related to ssh_scan,KNOWN-HIGH-00010,1,SSH_BRUTE_FORCE
+FW-1bcc5e788d,2026-03-03 10:50:13,192.168.83.208,192.168.83.149,55800,443,TCP,DENY,16699,7.13,Normal or unrelated network connection,,0,normal
+FW-d0b76e3aee,2026-03-03 10:50:43,192.168.83.237,192.168.83.1,51907,445,TCP,ALLOW,1982,4.45,Normal or unrelated network connection,,0,normal
+FW-ed99dcbc45,2026-03-03 10:50:48,45.77.12.21,192.168.83.151,34527,22,TCP,ALLOW,9030,1.67,HIGH risk connection related to ssh_bruteforce,KNOWN-HIGH-00010,1,SSH_BRUTE_FORCE
+FW-b311ce81a6,2026-03-03 10:51:13,45.77.12.21,192.168.83.151,39344,22,TCP,ALLOW,2055,1.18,HIGH risk connection related to login_success,KNOWN-HIGH-00010,1,SSH_BRUTE_FORCE
+FW-9e443d29a2,2026-03-03 10:51:34,192.168.83.28,192.168.83.150,53304,3306,TCP,ALLOW,11821,12.48,Normal or unrelated network connection,,0,normal
+FW-3e45fd469f,2026-03-03 10:52:29,45.77.12.21,192.168.83.151,50806,3306,TCP,ALLOW,3703,7.09,HIGH risk connection related to database_discovery,KNOWN-HIGH-00010,1,SSH_BRUTE_FORCE
+FW-80abfb8153,2026-03-03 10:52:31,185.199.108.153,192.168.83.150,55155,80,TCP,ALLOW,10472,12.03,Normal or unrelated network connection,,0,normal
+FW-bd1e785b90,2026-03-03 10:53:51,192.168.83.33,192.168.83.150,43629,22,TCP,ALLOW,10270,14.41,Normal or unrelated network connection,,0,normal
+FW-66121f0656,2026-03-03 10:53:53,192.168.83.165,192.168.83.149,32017,3306,TCP,ALLOW,8034,5.53,Normal or unrelated network connection,,0,normal
+FW-f28e24ce6f,2026-03-03 10:54:10,192.168.83.95,192.168.83.150,35328,445,TCP,ALLOW,10855,11.67,Normal or unrelated network connection,,0,normal
+FW-08ee0e5316,2026-03-03 10:57:04,192.168.83.247,192.168.83.160,55661,53,TCP,ALLOW,609,6.5,Normal or unrelated network connection,,0,normal
+FW-407a6a9d12,2026-03-03 10:57:16,156.245.88.23,192.168.83.149,54619,22,TCP,DENY,19902,13.99,Normal or unrelated network connection,,0,normal
+FW-e8dec37927,2026-03-03 10:58:00,192.168.83.111,192.168.83.1,39296,445,TCP,ALLOW,5983,13.89,Normal or unrelated network connection,,0,normal
+FW-34da2519b7,2026-03-03 10:58:29,192.168.83.187,192.168.83.1,36705,443,TCP,ALLOW,2051,2.07,Normal or unrelated network connection,,0,normal
+FW-e89fa133fb,2026-03-03 11:01:01,156.245.88.23,192.168.83.150,55321,443,TCP,DENY,6520,13.64,Normal or unrelated network connection,,0,normal
+FW-a5cf21f5b6,2026-03-03 11:01:36,202.120.36.11,192.168.83.150,36842,53,TCP,ALLOW,7508,11.24,Normal or unrelated network connection,,0,normal
+FW-f665dee8a3,2026-03-03 11:03:14,77.88.55.10,192.168.83.1,51979,445,TCP,ALLOW,6500,12.38,Normal or unrelated network connection,,0,normal
+FW-633a150c79,2026-03-03 11:04:55,192.168.83.78,192.168.83.160,31495,3306,TCP,ALLOW,4752,7.69,Normal or unrelated network connection,,0,normal
+FW-9e15e40333,2026-03-03 11:05:59,185.199.108.153,192.168.83.150,39729,80,TCP,ALLOW,19871,14.62,HIGH risk connection related to web_scan,KNOWN-HIGH-00011,1,WEB_SQLI_RCE
+FW-52bba649ec,2026-03-03 11:06:44,185.199.108.153,192.168.83.150,52493,80,TCP,ALLOW,9210,5.69,HIGH risk connection related to sql_injection,KNOWN-HIGH-00011,1,WEB_SQLI_RCE
+FW-68cbed4c7f,2026-03-03 11:07:33,185.199.108.153,192.168.83.150,43362,80,TCP,ALLOW,1644,2.2,HIGH risk connection related to webshell_upload,KNOWN-HIGH-00011,1,WEB_SQLI_RCE
+FW-50e0c0082d,2026-03-03 11:08:24,8.219.88.10,192.168.83.160,45351,22,TCP,ALLOW,11760,4.45,Normal or unrelated network connection,,0,normal
+FW-a539680e70,2026-03-03 11:08:29,185.199.108.153,192.168.83.150,34418,4444,TCP,ALLOW,10073,2.11,HIGH risk connection related to reverse_shell,KNOWN-HIGH-00011,1,WEB_SQLI_RCE
+FW-f84f2edf0d,2026-03-03 11:09:36,103.45.67.89,192.168.83.151,35032,3389,TCP,ALLOW,8290,5.19,Normal or unrelated network connection,,0,normal
+FW-00d838f21a,2026-03-03 11:10:15,192.168.83.170,192.168.83.150,58287,22,TCP,ALLOW,14788,12.17,Normal or unrelated network connection,,0,normal
+FW-09ce2c0761,2026-03-03 11:11:08,192.168.83.194,192.168.83.160,42320,53,TCP,ALLOW,8413,9.48,Normal or unrelated network connection,,0,normal
+FW-ad3efd1b79,2026-03-03 11:11:59,192.168.83.147,192.168.83.149,46415,445,TCP,ALLOW,1240,5.98,HIGH risk connection related to port_scan,KNOWN-HIGH-00012,1,SMB_MULTI_STEP
+FW-9802f867a2,2026-03-03 11:12:41,192.168.83.147,192.168.83.149,34841,445,TCP,ALLOW,2222,2.58,HIGH risk connection related to smb_exploit,KNOWN-HIGH-00012,1,SMB_MULTI_STEP
+FW-b3b744e001,2026-03-03 11:12:59,192.168.83.147,192.168.83.149,47331,445,TCP,ALLOW,5981,12.36,HIGH risk connection related to remote_command,KNOWN-HIGH-00012,1,SMB_MULTI_STEP
+FW-aef09b499e,2026-03-03 11:13:15,192.168.83.144,192.168.83.151,37473,445,TCP,ALLOW,6490,7.14,Normal or unrelated network connection,,0,normal
+FW-70f27093ed,2026-03-03 11:13:32,192.168.83.110,192.168.83.149,36437,3389,TCP,ALLOW,4262,13.21,Normal or unrelated network connection,,0,normal
+FW-14e0ee51a4,2026-03-03 11:13:47,192.168.83.147,192.168.83.149,42971,445,TCP,ALLOW,16918,7.52,HIGH risk connection related to system_discovery,KNOWN-HIGH-00012,1,SMB_MULTI_STEP
+FW-50d2eed29e,2026-03-03 11:14:42,202.120.36.11,192.168.83.150,58620,443,TCP,ALLOW,6544,3.41,Normal or unrelated network connection,,0,normal
+FW-fb72173a94,2026-03-03 11:16:01,103.45.67.89,192.168.83.151,32544,53,TCP,DENY,19024,13.12,Normal or unrelated network connection,,0,normal
+FW-c222c07d8b,2026-03-03 11:18:23,45.77.12.21,192.168.83.151,53753,53,TCP,ALLOW,4541,6.9,Normal or unrelated network connection,,0,normal
+FW-03e5e7bdb5,2026-03-03 11:19:39,192.168.83.79,192.168.83.160,39768,3306,TCP,ALLOW,2417,4.64,Normal or unrelated network connection,,0,normal
+FW-f920ce12b5,2026-03-03 11:20:23,202.120.36.11,192.168.83.150,48576,53,TCP,ALLOW,16728,14.15,Normal or unrelated network connection,,0,normal
+FW-5623c76e01,2026-03-03 11:21:53,192.168.83.53,192.168.83.150,35801,80,TCP,ALLOW,14006,0.56,Normal or unrelated network connection,,0,normal
+FW-54348b60a8,2026-03-03 11:23:08,192.168.83.211,192.168.83.1,52486,3306,TCP,ALLOW,2779,10.64,Normal or unrelated network connection,,0,normal
+FW-c6073e9285,2026-03-03 11:23:34,192.168.83.86,192.168.83.149,44049,3389,TCP,ALLOW,16037,0.73,Normal or unrelated network connection,,0,normal
+FW-4a1d1827d2,2026-03-03 11:23:59,192.168.83.200,192.168.83.149,33052,445,TCP,ALLOW,17848,6.82,HIGH risk connection related to port_scan,KNOWN-HIGH-00014,1,SMB_MULTI_STEP
+FW-3157a6007f,2026-03-03 11:24:15,202.120.36.11,192.168.83.149,50637,3306,TCP,ALLOW,9361,6.71,Normal or unrelated network connection,,0,normal
+FW-d62522dce3,2026-03-03 11:24:24,156.245.88.23,192.168.83.1,32573,53,TCP,ALLOW,6795,7.62,Normal or unrelated network connection,,0,normal
+FW-433978e123,2026-03-03 11:24:48,192.168.83.23,192.168.83.150,31698,53,TCP,ALLOW,12440,6.37,Normal or unrelated network connection,,0,normal
+FW-de6c99025a,2026-03-03 11:24:52,192.168.83.200,192.168.83.149,38609,445,TCP,ALLOW,3940,6.53,HIGH risk connection related to smb_exploit,KNOWN-HIGH-00014,1,SMB_MULTI_STEP
+FW-18b395cab1,2026-03-03 11:25:06,192.168.83.189,192.168.83.151,46223,22,TCP,DENY,2741,2.9,Normal or unrelated network connection,,0,normal
+FW-76609f9ce5,2026-03-03 11:25:37,192.168.83.200,192.168.83.149,37869,445,TCP,ALLOW,2741,12.94,HIGH risk connection related to remote_command,KNOWN-HIGH-00014,1,SMB_MULTI_STEP
+FW-ef8e3c961f,2026-03-03 11:25:56,192.168.83.200,192.168.83.149,58118,445,TCP,ALLOW,3140,11.5,HIGH risk connection related to system_discovery,KNOWN-HIGH-00014,1,SMB_MULTI_STEP
+FW-088b24eda5,2026-03-03 11:26:57,192.168.83.70,192.168.83.160,43936,445,TCP,ALLOW,9814,3.16,Normal or unrelated network connection,,0,normal
+FW-6b4239d2d6,2026-03-03 11:27:16,156.245.88.23,192.168.83.160,46004,3306,TCP,DENY,7700,0.19,Normal or unrelated network connection,,0,normal
+FW-3787dc0128,2026-03-03 11:27:17,192.168.83.180,192.168.83.149,33035,80,TCP,ALLOW,1751,13.34,Normal or unrelated network connection,,0,normal
+FW-198ed74824,2026-03-03 11:29:29,202.120.36.11,192.168.83.1,44892,53,TCP,DENY,11114,5.07,Normal or unrelated network connection,,0,normal
+FW-af5f659808,2026-03-03 11:29:59,192.168.83.141,192.168.83.150,46344,80,TCP,ALLOW,19863,0.58,HIGH risk connection related to web_scan,KNOWN-HIGH-00018,1,WEB_SQLI_RCE
+FW-a20e596755,2026-03-03 11:30:23,192.168.83.248,192.168.83.1,40981,80,TCP,DENY,16668,13.71,Normal or unrelated network connection,,0,normal
+FW-b01028b433,2026-03-03 11:30:50,192.168.83.141,192.168.83.150,30906,80,TCP,ALLOW,18074,10.29,HIGH risk connection related to sql_injection,KNOWN-HIGH-00018,1,WEB_SQLI_RCE
+FW-21a96869f2,2026-03-03 11:30:56,77.88.55.10,192.168.83.1,45041,80,TCP,DENY,4684,12.49,Normal or unrelated network connection,,0,normal
+FW-7299a30ccd,2026-03-03 11:30:59,192.168.83.147,192.168.83.150,34009,80,TCP,ALLOW,16144,6.05,HIGH risk connection related to web_scan,KNOWN-HIGH-00013,1,WEB_SQLI_RCE
+FW-2651413c89,2026-03-03 11:31:07,202.120.36.11,192.168.83.150,36941,22,TCP,DENY,2825,6.01,Normal or unrelated network connection,,0,normal
+FW-f6f4598d39,2026-03-03 11:31:13,192.168.83.141,192.168.83.150,47139,80,TCP,ALLOW,17363,14.31,HIGH risk connection related to webshell_upload,KNOWN-HIGH-00018,1,WEB_SQLI_RCE
+FW-3fbdfcc00b,2026-03-03 11:31:25,192.168.83.147,192.168.83.150,31116,80,TCP,ALLOW,9545,1.42,HIGH risk connection related to sql_injection,KNOWN-HIGH-00013,1,WEB_SQLI_RCE
+FW-bb45d77572,2026-03-03 11:31:47,192.168.83.141,192.168.83.150,41198,4444,TCP,ALLOW,12710,5.42,HIGH risk connection related to reverse_shell,KNOWN-HIGH-00018,1,WEB_SQLI_RCE
+FW-03c36501f2,2026-03-03 11:32:15,192.168.83.147,192.168.83.150,53217,80,TCP,ALLOW,5967,14.97,HIGH risk connection related to webshell_upload,KNOWN-HIGH-00013,1,WEB_SQLI_RCE
+FW-512be049ae,2026-03-03 11:33:01,8.219.88.10,192.168.83.150,30168,445,TCP,DENY,2951,3.06,Normal or unrelated network connection,,0,normal
+FW-f6b421c564,2026-03-03 11:33:10,192.168.83.254,192.168.83.1,55957,3389,TCP,DENY,16420,0.69,Normal or unrelated network connection,,0,normal
+FW-6b9b102b13,2026-03-03 11:33:17,192.168.83.147,192.168.83.150,49640,4444,TCP,ALLOW,13568,13.89,HIGH risk connection related to reverse_shell,KNOWN-HIGH-00013,1,WEB_SQLI_RCE
+FW-45e1b3cb61,2026-03-03 11:34:52,192.168.83.11,192.168.83.1,38536,445,TCP,DENY,15642,14.68,Normal or unrelated network connection,,0,normal
+FW-d967e98d44,2026-03-03 11:35:59,192.168.83.219,192.168.83.1,47683,3389,TCP,ALLOW,15357,11.4,Normal or unrelated network connection,,0,normal
+FW-ac25326c2e,2026-03-03 11:36:07,192.168.83.138,192.168.83.1,58892,445,TCP,ALLOW,2567,2.43,Normal or unrelated network connection,,0,normal
+FW-e7280ce9bb,2026-03-03 11:36:46,192.168.83.90,192.168.83.160,32148,22,TCP,DENY,9789,11.3,Normal or unrelated network connection,,0,normal
+FW-200d1ad308,2026-03-03 11:38:10,103.45.67.89,192.168.83.149,46741,443,TCP,ALLOW,16271,7.08,Normal or unrelated network connection,,0,normal
+FW-66377d2ded,2026-03-03 11:40:42,192.168.83.160,192.168.83.150,53348,3306,TCP,ALLOW,16208,13.51,Normal or unrelated network connection,,0,normal
+FW-df62f87bf7,2026-03-03 11:41:00,156.245.88.23,192.168.83.150,40783,80,TCP,ALLOW,3850,8.74,Normal or unrelated network connection,,0,normal
+FW-e5cfe2c8bb,2026-03-03 11:41:35,8.219.88.10,192.168.83.151,30500,3306,TCP,DENY,16779,13.98,Normal or unrelated network connection,,0,normal
+FW-96899897c7,2026-03-03 11:44:56,192.168.83.67,192.168.83.149,40601,445,TCP,ALLOW,16833,13.45,Normal or unrelated network connection,,0,normal
+FW-3f2fee8929,2026-03-03 11:45:50,202.120.36.11,192.168.83.151,50237,445,TCP,ALLOW,19518,4.61,Normal or unrelated network connection,,0,normal
+FW-43aee6616e,2026-03-03 11:46:03,156.245.88.23,192.168.83.160,36341,3389,TCP,ALLOW,8637,10.28,Normal or unrelated network connection,,0,normal
+FW-7c8706f32b,2026-03-03 11:48:35,103.45.67.89,192.168.83.160,42843,53,TCP,ALLOW,13931,3.47,Normal or unrelated network connection,,0,normal
+FW-421deaed50,2026-03-03 11:49:25,45.77.12.21,192.168.83.1,32442,53,TCP,DENY,19201,4.92,Normal or unrelated network connection,,0,normal
+FW-94cbb9f911,2026-03-03 11:49:42,192.168.83.168,192.168.83.160,42873,22,TCP,ALLOW,6809,12.0,Normal or unrelated network connection,,0,normal
+FW-84e2c67ffc,2026-03-03 11:49:59,192.168.83.123,192.168.83.150,47513,80,TCP,ALLOW,14377,3.92,HIGH risk connection related to web_scan,KNOWN-HIGH-00022,1,WEB_SQLI_RCE
+FW-4b79f07fc5,2026-03-03 11:50:26,192.168.83.123,192.168.83.150,50754,80,TCP,ALLOW,19796,0.31,HIGH risk connection related to sql_injection,KNOWN-HIGH-00022,1,WEB_SQLI_RCE
+FW-a2688e2ec6,2026-03-03 11:51:39,192.168.83.123,192.168.83.150,46936,80,TCP,ALLOW,14879,10.2,HIGH risk connection related to webshell_upload,KNOWN-HIGH-00022,1,WEB_SQLI_RCE
+FW-c5d07cf89a,2026-03-03 11:52:44,192.168.83.123,192.168.83.150,35268,4444,TCP,ALLOW,8089,11.27,HIGH risk connection related to reverse_shell,KNOWN-HIGH-00022,1,WEB_SQLI_RCE
+FW-e7f396c84c,2026-03-03 11:53:06,103.45.67.89,192.168.83.1,40342,80,TCP,DENY,16090,9.88,Normal or unrelated network connection,,0,normal
+FW-b5063c6df2,2026-03-03 11:53:14,77.88.55.10,192.168.83.150,44451,3389,TCP,DENY,16920,4.93,Normal or unrelated network connection,,0,normal
+FW-c1088f8f1c,2026-03-03 11:54:39,8.219.88.10,192.168.83.150,45299,22,TCP,ALLOW,13576,4.23,Normal or unrelated network connection,,0,normal
+FW-11043cac37,2026-03-03 11:55:22,192.168.83.241,192.168.83.149,39596,53,TCP,ALLOW,14894,1.69,Normal or unrelated network connection,,0,normal
+FW-55ea1571b8,2026-03-03 11:56:04,103.45.67.89,192.168.83.1,45713,443,TCP,ALLOW,4071,6.3,Normal or unrelated network connection,,0,normal
+FW-5c04d1469b,2026-03-03 11:56:11,192.168.83.10,192.168.83.150,31575,80,TCP,ALLOW,3335,8.34,Normal or unrelated network connection,,0,normal
+FW-545ec2524e,2026-03-03 11:56:22,185.199.108.153,192.168.83.1,31829,445,TCP,ALLOW,440,11.96,Normal or unrelated network connection,,0,normal
+FW-698afcc040,2026-03-03 11:56:52,192.168.83.83,192.168.83.160,46894,443,TCP,ALLOW,16639,1.47,Normal or unrelated network connection,,0,normal
+FW-7f35a09373,2026-03-03 11:58:59,192.168.83.63,192.168.83.149,49053,445,TCP,ALLOW,249,13.61,HIGH risk connection related to port_scan,KNOWN-HIGH-00017,1,SMB_MULTI_STEP
+FW-4d9bf0ec8c,2026-03-03 11:59:07,192.168.83.190,192.168.83.160,53407,3389,TCP,ALLOW,19702,12.04,Normal or unrelated network connection,,0,normal
+FW-56178e83cc,2026-03-03 11:59:53,192.168.83.63,192.168.83.149,42217,445,TCP,ALLOW,18484,1.46,HIGH risk connection related to smb_exploit,KNOWN-HIGH-00017,1,SMB_MULTI_STEP
+FW-4193b8273d,2026-03-03 11:59:59,192.168.83.147,192.168.83.151,47140,22,TCP,ALLOW,6077,0.67,HIGH risk connection related to ssh_scan,KNOWN-HIGH-00015,1,SSH_BRUTE_FORCE
+FW-12a510c66d,2026-03-03 12:00:43,192.168.83.147,192.168.83.151,53208,22,TCP,ALLOW,2841,1.55,HIGH risk connection related to ssh_bruteforce,KNOWN-HIGH-00015,1,SSH_BRUTE_FORCE
+FW-05e5f8d62d,2026-03-03 12:00:45,192.168.83.63,192.168.83.149,52477,445,TCP,ALLOW,11649,3.92,HIGH risk connection related to remote_command,KNOWN-HIGH-00017,1,SMB_MULTI_STEP
+FW-1fa5bf0ef7,2026-03-03 12:01:35,192.168.83.215,192.168.83.160,46365,80,TCP,ALLOW,8883,1.95,Normal or unrelated network connection,,0,normal
+FW-3653629c3e,2026-03-03 12:01:35,192.168.83.147,192.168.83.151,55279,22,TCP,ALLOW,19680,14.36,HIGH risk connection related to login_success,KNOWN-HIGH-00015,1,SSH_BRUTE_FORCE
+FW-64a7c44a37,2026-03-03 12:01:38,192.168.83.63,192.168.83.149,57521,445,TCP,ALLOW,16552,13.3,HIGH risk connection related to system_discovery,KNOWN-HIGH-00017,1,SMB_MULTI_STEP
+FW-c7e8fd8a2f,2026-03-03 12:01:43,156.245.88.23,192.168.83.151,48233,53,TCP,ALLOW,1077,10.99,Normal or unrelated network connection,,0,normal
+FW-cd9ba4980e,2026-03-03 12:02:08,192.168.83.147,192.168.83.151,43309,3306,TCP,ALLOW,14399,1.65,HIGH risk connection related to database_discovery,KNOWN-HIGH-00015,1,SSH_BRUTE_FORCE
+FW-ee137bb526,2026-03-03 12:02:57,192.168.83.144,192.168.83.160,59322,3306,TCP,ALLOW,3684,12.75,Normal or unrelated network connection,,0,normal
+FW-95cb1ed6c0,2026-03-03 12:03:41,192.168.83.181,192.168.83.151,40894,3306,TCP,DENY,14188,2.75,Normal or unrelated network connection,,0,normal
+FW-9df938f45e,2026-03-03 12:05:59,192.168.83.205,192.168.83.149,46445,445,TCP,ALLOW,16757,9.3,HIGH risk connection related to port_scan,KNOWN-HIGH-00021,1,SMB_MULTI_STEP
+FW-908db7e1db,2026-03-03 12:06:51,192.168.83.205,192.168.83.149,52429,445,TCP,ALLOW,19567,5.26,HIGH risk connection related to smb_exploit,KNOWN-HIGH-00021,1,SMB_MULTI_STEP
+FW-0017306dc5,2026-03-03 12:07:03,45.77.12.21,192.168.83.149,47536,445,TCP,ALLOW,9376,5.79,Normal or unrelated network connection,,0,normal
+FW-6eb12ff112,2026-03-03 12:07:18,192.168.83.47,192.168.83.160,58497,53,TCP,ALLOW,7265,2.34,Normal or unrelated network connection,,0,normal
+FW-a377f5938e,2026-03-03 12:07:19,192.168.83.205,192.168.83.149,32501,445,TCP,ALLOW,11855,9.23,HIGH risk connection related to remote_command,KNOWN-HIGH-00021,1,SMB_MULTI_STEP
+FW-2153a81d26,2026-03-03 12:07:34,202.120.36.11,192.168.83.149,33059,443,TCP,DENY,870,3.37,Normal or unrelated network connection,,0,normal
+FW-d5d2891ce0,2026-03-03 12:07:59,192.168.83.56,192.168.83.150,53888,80,TCP,ALLOW,8540,4.38,HIGH risk connection related to web_scan,KNOWN-HIGH-00016,1,WEB_SQLI_RCE
+FW-fd023e2f23,2026-03-03 12:08:31,192.168.83.56,192.168.83.150,38335,80,TCP,ALLOW,19591,7.55,HIGH risk connection related to sql_injection,KNOWN-HIGH-00016,1,WEB_SQLI_RCE
+FW-1845d741e1,2026-03-03 12:08:32,192.168.83.205,192.168.83.149,40759,445,TCP,ALLOW,13033,12.45,HIGH risk connection related to system_discovery,KNOWN-HIGH-00021,1,SMB_MULTI_STEP
+FW-2f3657b5ee,2026-03-03 12:09:03,192.168.83.56,192.168.83.150,46887,80,TCP,ALLOW,6525,1.23,HIGH risk connection related to webshell_upload,KNOWN-HIGH-00016,1,WEB_SQLI_RCE
+FW-9675acdf8d,2026-03-03 12:09:30,202.120.36.11,192.168.83.1,54171,80,TCP,DENY,12058,3.76,Normal or unrelated network connection,,0,normal
+FW-aa7fc26700,2026-03-03 12:09:59,192.168.83.147,192.168.83.149,35116,445,TCP,ALLOW,10605,1.66,HIGH risk connection related to port_scan,KNOWN-HIGH-00026,1,SMB_MULTI_STEP
+FW-c1ba29772f,2026-03-03 12:10:26,192.168.83.56,192.168.83.150,40630,4444,TCP,ALLOW,15694,1.3,HIGH risk connection related to reverse_shell,KNOWN-HIGH-00016,1,WEB_SQLI_RCE
+FW-7defa400f0,2026-03-03 12:10:49,192.168.83.147,192.168.83.149,37316,445,TCP,ALLOW,8417,12.06,HIGH risk connection related to smb_exploit,KNOWN-HIGH-00026,1,SMB_MULTI_STEP
+FW-7ba828eaf0,2026-03-03 12:11:30,8.219.88.10,192.168.83.150,45621,443,TCP,ALLOW,1662,8.01,Normal or unrelated network connection,,0,normal
+FW-6fa69b0802,2026-03-03 12:11:35,192.168.83.147,192.168.83.149,55088,445,TCP,ALLOW,18450,2.76,HIGH risk connection related to remote_command,KNOWN-HIGH-00026,1,SMB_MULTI_STEP
+FW-8a39081879,2026-03-03 12:11:44,192.168.83.147,192.168.83.149,39862,445,TCP,ALLOW,3591,2.48,HIGH risk connection related to system_discovery,KNOWN-HIGH-00026,1,SMB_MULTI_STEP
+FW-de3ba92cac,2026-03-03 12:11:54,185.199.108.153,192.168.83.151,36350,3389,TCP,ALLOW,3336,3.47,Normal or unrelated network connection,,0,normal
+FW-130ec232ff,2026-03-03 12:12:19,77.88.55.10,192.168.83.149,50510,22,TCP,ALLOW,405,3.7,Normal or unrelated network connection,,0,normal
+FW-62d1502953,2026-03-03 12:12:40,192.168.83.65,192.168.83.149,52167,443,TCP,DENY,2953,11.93,Normal or unrelated network connection,,0,normal
+FW-6acfe7404d,2026-03-03 12:12:42,192.168.83.25,192.168.83.150,46875,80,TCP,DENY,18537,10.78,Normal or unrelated network connection,,0,normal
+FW-5cdcbb5383,2026-03-03 12:12:50,192.168.83.13,192.168.83.150,38527,53,TCP,ALLOW,19406,11.2,Normal or unrelated network connection,,0,normal
+FW-6b47745ebf,2026-03-03 12:12:59,103.45.67.89,192.168.83.150,33864,80,TCP,ALLOW,2359,7.52,HIGH risk connection related to web_scan,KNOWN-HIGH-00019,1,WEB_SQLI_RCE
+FW-f3ea0a5901,2026-03-03 12:13:02,45.77.12.21,192.168.83.149,57312,3306,TCP,ALLOW,8180,10.88,Normal or unrelated network connection,,0,normal
+FW-8f7df6ee75,2026-03-03 12:13:50,103.45.67.89,192.168.83.150,31737,80,TCP,ALLOW,7553,2.86,HIGH risk connection related to sql_injection,KNOWN-HIGH-00019,1,WEB_SQLI_RCE
+FW-f1c5dc7d10,2026-03-03 12:14:19,103.45.67.89,192.168.83.150,34128,80,TCP,ALLOW,17628,1.9,HIGH risk connection related to webshell_upload,KNOWN-HIGH-00019,1,WEB_SQLI_RCE
+FW-e828e1483d,2026-03-03 12:14:35,103.45.67.89,192.168.83.150,43644,4444,TCP,ALLOW,18201,8.3,HIGH risk connection related to reverse_shell,KNOWN-HIGH-00019,1,WEB_SQLI_RCE
+FW-345f7c0ce8,2026-03-03 12:14:45,192.168.83.68,192.168.83.151,38106,445,TCP,ALLOW,2236,2.53,Normal or unrelated network connection,,0,normal
+FW-f01b0badd9,2026-03-03 12:16:17,192.168.83.206,192.168.83.160,43249,3389,TCP,ALLOW,14958,7.71,Normal or unrelated network connection,,0,normal
+FW-2c5d73be5e,2026-03-03 12:16:18,192.168.83.107,192.168.83.160,49387,53,TCP,ALLOW,18205,13.17,Normal or unrelated network connection,,0,normal
+FW-3771fadacf,2026-03-03 12:17:25,192.168.83.228,192.168.83.149,52888,80,TCP,ALLOW,15226,5.35,Normal or unrelated network connection,,0,normal
+FW-8bd4e08bd2,2026-03-03 12:17:37,192.168.83.165,192.168.83.151,38776,80,TCP,ALLOW,13394,2.65,Normal or unrelated network connection,,0,normal
+FW-98005dcf01,2026-03-03 12:17:59,192.168.83.147,192.168.83.151,49057,22,TCP,ALLOW,10448,7.19,HIGH risk connection related to ssh_scan,KNOWN-HIGH-00023,1,SSH_BRUTE_FORCE
+FW-e58ac907ae,2026-03-03 12:18:35,45.77.12.21,192.168.83.1,35001,53,TCP,ALLOW,19540,14.77,Normal or unrelated network connection,,0,normal
+FW-02e89ffc85,2026-03-03 12:18:42,192.168.83.147,192.168.83.151,50801,22,TCP,ALLOW,2405,7.44,HIGH risk connection related to ssh_bruteforce,KNOWN-HIGH-00023,1,SSH_BRUTE_FORCE
+FW-af3efe18c2,2026-03-03 12:19:09,192.168.83.147,192.168.83.151,35348,22,TCP,ALLOW,10922,2.95,HIGH risk connection related to login_success,KNOWN-HIGH-00023,1,SSH_BRUTE_FORCE
+FW-f853b6f50a,2026-03-03 12:19:11,192.168.83.111,192.168.83.160,52803,445,TCP,DENY,5608,1.76,Normal or unrelated network connection,,0,normal
+FW-f311604bf8,2026-03-03 12:19:29,192.168.83.147,192.168.83.151,37746,3306,TCP,ALLOW,10233,0.83,HIGH risk connection related to database_discovery,KNOWN-HIGH-00023,1,SSH_BRUTE_FORCE
+FW-0f53d0906e,2026-03-03 12:20:15,192.168.83.200,192.168.83.160,41679,445,TCP,DENY,5472,14.36,Normal or unrelated network connection,,0,normal
+FW-924e2744db,2026-03-03 12:21:24,77.88.55.10,192.168.83.149,53845,53,TCP,ALLOW,2132,14.01,Normal or unrelated network connection,,0,normal
+FW-668d5c1f72,2026-03-03 12:22:12,192.168.83.51,192.168.83.1,53099,22,TCP,ALLOW,11807,13.4,Normal or unrelated network connection,,0,normal
+FW-32456647e4,2026-03-03 12:24:06,192.168.83.213,192.168.83.149,43926,3389,TCP,ALLOW,13994,4.14,Normal or unrelated network connection,,0,normal
+FW-40216bc442,2026-03-03 12:25:25,185.199.108.153,192.168.83.150,42393,80,TCP,ALLOW,14120,2.22,Normal or unrelated network connection,,0,normal
+FW-364a6bfc72,2026-03-03 12:27:08,192.168.83.227,192.168.83.151,32367,80,TCP,ALLOW,11144,14.8,Normal or unrelated network connection,,0,normal
+FW-0215e24985,2026-03-03 12:29:56,185.199.108.153,192.168.83.160,53307,443,TCP,DENY,4550,5.86,Normal or unrelated network connection,,0,normal
+FW-62da6fd60a,2026-03-03 12:29:59,192.168.83.211,192.168.83.151,35772,22,TCP,ALLOW,17243,8.76,HIGH risk connection related to ssh_scan,KNOWN-HIGH-00030,1,SSH_BRUTE_FORCE
+FW-a7f3ec9c27,2026-03-03 12:30:52,192.168.83.211,192.168.83.151,46952,22,TCP,ALLOW,18326,10.36,HIGH risk connection related to ssh_bruteforce,KNOWN-HIGH-00030,1,SSH_BRUTE_FORCE
+FW-d237062ada,2026-03-03 12:31:29,192.168.83.211,192.168.83.151,45105,22,TCP,ALLOW,1603,4.03,HIGH risk connection related to login_success,KNOWN-HIGH-00030,1,SSH_BRUTE_FORCE
+FW-25950a7508,2026-03-03 12:32:05,192.168.83.74,192.168.83.1,30616,3306,TCP,ALLOW,7152,14.21,Normal or unrelated network connection,,0,normal
+FW-befd703b1d,2026-03-03 12:32:18,8.219.88.10,192.168.83.1,58691,445,TCP,DENY,524,3.98,Normal or unrelated network connection,,0,normal
+FW-ee5ce2ffa8,2026-03-03 12:32:26,192.168.83.211,192.168.83.151,37463,3306,TCP,ALLOW,16962,13.15,HIGH risk connection related to database_discovery,KNOWN-HIGH-00030,1,SSH_BRUTE_FORCE
+FW-21c481f470,2026-03-03 12:32:36,77.88.55.10,192.168.83.1,48623,445,TCP,DENY,12781,13.03,Normal or unrelated network connection,,0,normal
+FW-390f10d9cd,2026-03-03 12:32:50,192.168.83.88,192.168.83.150,44658,53,TCP,ALLOW,14409,12.67,Normal or unrelated network connection,,0,normal
+FW-ac11508c63,2026-03-03 12:35:32,192.168.83.192,192.168.83.150,52777,53,TCP,ALLOW,6409,10.99,Normal or unrelated network connection,,0,normal
+FW-d3e6f57602,2026-03-03 12:35:39,192.168.83.65,192.168.83.149,50810,3306,TCP,ALLOW,6855,10.58,Normal or unrelated network connection,,0,normal
+FW-b0771e796f,2026-03-03 12:35:46,77.88.55.10,192.168.83.150,30009,445,TCP,DENY,19083,2.36,Normal or unrelated network connection,,0,normal
+FW-2da867e7b1,2026-03-03 12:36:08,192.168.83.68,192.168.83.151,56396,3306,TCP,DENY,19695,4.84,Normal or unrelated network connection,,0,normal
+FW-3c3f249eed,2026-03-03 12:36:47,192.168.83.238,192.168.83.151,38724,3389,TCP,ALLOW,5436,9.94,Normal or unrelated network connection,,0,normal
+FW-a9df65fe53,2026-03-03 12:38:20,192.168.83.118,192.168.83.150,41036,22,TCP,ALLOW,8626,12.66,Normal or unrelated network connection,,0,normal
+FW-70e7f7b62c,2026-03-03 12:38:20,202.120.36.11,192.168.83.150,47839,443,TCP,DENY,8163,3.64,Normal or unrelated network connection,,0,normal
+FW-c8b8444fa2,2026-03-03 12:38:35,192.168.83.15,192.168.83.151,34919,445,TCP,ALLOW,6807,12.46,Normal or unrelated network connection,,0,normal
+FW-54fbd3e590,2026-03-03 12:39:48,192.168.83.2,192.168.83.160,40108,80,TCP,ALLOW,19247,4.62,Normal or unrelated network connection,,0,normal
+FW-1fab772e5d,2026-03-03 12:39:59,192.168.83.147,192.168.83.149,49016,445,TCP,ALLOW,2924,9.08,HIGH risk connection related to port_scan,KNOWN-HIGH-00020,1,SMB_MULTI_STEP
+FW-5367eeb7dc,2026-03-03 12:40:26,192.168.83.178,192.168.83.151,40667,80,TCP,ALLOW,12314,9.39,Normal or unrelated network connection,,0,normal
+FW-16049e3291,2026-03-03 12:40:29,192.168.83.147,192.168.83.149,35065,445,TCP,ALLOW,10544,3.48,HIGH risk connection related to smb_exploit,KNOWN-HIGH-00020,1,SMB_MULTI_STEP
+FW-9c78df3cc0,2026-03-03 12:41:37,45.77.12.21,192.168.83.1,34145,443,TCP,ALLOW,6085,9.01,Normal or unrelated network connection,,0,normal
+FW-7ef8048be4,2026-03-03 12:41:37,192.168.83.147,192.168.83.149,40975,445,TCP,ALLOW,7364,1.12,HIGH risk connection related to remote_command,KNOWN-HIGH-00020,1,SMB_MULTI_STEP
+FW-354e771400,2026-03-03 12:41:59,185.199.108.153,192.168.83.149,46123,445,TCP,ALLOW,9027,7.04,HIGH risk connection related to port_scan,KNOWN-HIGH-00027,1,SMB_MULTI_STEP
+FW-8a505c636c,2026-03-03 12:42:44,192.168.83.147,192.168.83.149,35083,445,TCP,ALLOW,1593,1.19,HIGH risk connection related to system_discovery,KNOWN-HIGH-00020,1,SMB_MULTI_STEP
+FW-5dd3c3da83,2026-03-03 12:42:52,185.199.108.153,192.168.83.149,45535,445,TCP,ALLOW,11769,11.86,HIGH risk connection related to smb_exploit,KNOWN-HIGH-00027,1,SMB_MULTI_STEP
+FW-aa08cecd11,2026-03-03 12:43:41,185.199.108.153,192.168.83.149,55569,445,TCP,ALLOW,8040,14.55,HIGH risk connection related to remote_command,KNOWN-HIGH-00027,1,SMB_MULTI_STEP
+FW-fb2636e7cd,2026-03-03 12:44:16,192.168.83.89,192.168.83.150,39214,53,TCP,ALLOW,420,2.72,Normal or unrelated network connection,,0,normal
+FW-b000e66520,2026-03-03 12:44:38,185.199.108.153,192.168.83.149,59863,445,TCP,ALLOW,3664,8.23,HIGH risk connection related to system_discovery,KNOWN-HIGH-00027,1,SMB_MULTI_STEP
+FW-9f6d3be49b,2026-03-03 12:45:11,156.245.88.23,192.168.83.151,57128,3389,TCP,ALLOW,12751,4.8,Normal or unrelated network connection,,0,normal
+FW-cce94bd31f,2026-03-03 12:45:47,192.168.83.192,192.168.83.150,43128,3306,TCP,DENY,19727,13.52,Normal or unrelated network connection,,0,normal
+FW-3799ad1f2b,2026-03-03 12:45:51,192.168.83.249,192.168.83.149,55043,22,TCP,ALLOW,8163,1.07,Normal or unrelated network connection,,0,normal
+FW-792f51f103,2026-03-03 12:46:14,77.88.55.10,192.168.83.1,52748,3389,TCP,ALLOW,4235,4.18,Normal or unrelated network connection,,0,normal
+FW-15a864a5b1,2026-03-03 12:49:53,192.168.83.254,192.168.83.149,41552,3389,TCP,ALLOW,5280,3.7,Normal or unrelated network connection,,0,normal
+FW-1653003be0,2026-03-03 12:49:59,8.219.88.10,192.168.83.149,38673,445,TCP,ALLOW,9141,3.25,HIGH risk connection related to port_scan,KNOWN-HIGH-00034,1,SMB_MULTI_STEP
+FW-dfbba2f985,2026-03-03 12:50:35,8.219.88.10,192.168.83.149,58398,445,TCP,ALLOW,9386,10.06,HIGH risk connection related to smb_exploit,KNOWN-HIGH-00034,1,SMB_MULTI_STEP
+FW-ba83c917fd,2026-03-03 12:50:51,8.219.88.10,192.168.83.149,59369,445,TCP,ALLOW,8473,1.18,HIGH risk connection related to remote_command,KNOWN-HIGH-00034,1,SMB_MULTI_STEP
+FW-07169fa88d,2026-03-03 12:51:29,8.219.88.10,192.168.83.149,34370,445,TCP,ALLOW,11426,6.78,HIGH risk connection related to system_discovery,KNOWN-HIGH-00034,1,SMB_MULTI_STEP
+FW-2a878fdaf9,2026-03-03 12:51:43,156.245.88.23,192.168.83.149,57784,53,TCP,ALLOW,9255,13.7,Normal or unrelated network connection,,0,normal
+FW-5e1046196e,2026-03-03 12:51:46,202.120.36.11,192.168.83.149,48547,80,TCP,ALLOW,1688,14.24,Normal or unrelated network connection,,0,normal
+FW-5b9574f43d,2026-03-03 12:52:08,192.168.83.109,192.168.83.149,42379,53,TCP,ALLOW,11046,1.15,Normal or unrelated network connection,,0,normal
+FW-30d60346a9,2026-03-03 12:52:37,192.168.83.2,192.168.83.149,40112,53,TCP,ALLOW,344,11.26,Normal or unrelated network connection,,0,normal
+FW-29ad71130b,2026-03-03 12:52:46,202.120.36.11,192.168.83.149,48272,80,TCP,ALLOW,303,9.27,Normal or unrelated network connection,,0,normal
+FW-87846c1b1b,2026-03-03 12:52:55,8.219.88.10,192.168.83.160,48106,3306,TCP,ALLOW,19233,13.62,Normal or unrelated network connection,,0,normal
+FW-c62c773eb6,2026-03-03 12:53:06,192.168.83.146,192.168.83.150,30535,80,TCP,DENY,2922,4.11,Normal or unrelated network connection,,0,normal
+FW-c9ec5f3541,2026-03-03 12:54:08,45.77.12.21,192.168.83.150,32911,3389,TCP,ALLOW,7673,8.2,Normal or unrelated network connection,,0,normal
+FW-c59e3d8abc,2026-03-03 12:54:13,185.199.108.153,192.168.83.149,34264,80,TCP,DENY,12758,0.24,Normal or unrelated network connection,,0,normal
+FW-d25c50a637,2026-03-03 12:54:27,192.168.83.207,192.168.83.150,47837,3306,TCP,ALLOW,2428,8.5,Normal or unrelated network connection,,0,normal
+FW-0332b9bd51,2026-03-03 12:55:45,192.168.83.214,192.168.83.1,54430,443,TCP,ALLOW,5710,12.77,Normal or unrelated network connection,,0,normal
+FW-f55212fa3b,2026-03-03 12:57:12,8.219.88.10,192.168.83.150,51567,445,TCP,ALLOW,5329,5.6,Normal or unrelated network connection,,0,normal
+FW-d39c07b8d3,2026-03-03 12:59:21,77.88.55.10,192.168.83.149,40398,80,TCP,ALLOW,16840,9.21,Normal or unrelated network connection,,0,normal
+FW-5a0eef6fb0,2026-03-03 12:59:59,45.77.12.21,192.168.83.149,43814,445,TCP,ALLOW,6792,7.67,HIGH risk connection related to port_scan,KNOWN-HIGH-00036,1,SMB_MULTI_STEP
+FW-1d4d2228d1,2026-03-03 13:00:18,202.120.36.11,192.168.83.1,57125,443,TCP,ALLOW,16502,3.53,Normal or unrelated network connection,,0,normal
+FW-25cfddd026,2026-03-03 13:00:31,45.77.12.21,192.168.83.149,50070,445,TCP,ALLOW,19237,11.99,HIGH risk connection related to smb_exploit,KNOWN-HIGH-00036,1,SMB_MULTI_STEP
+FW-21fd38bbe2,2026-03-03 13:00:34,192.168.83.58,192.168.83.151,59109,80,TCP,DENY,3142,8.94,Normal or unrelated network connection,,0,normal
+FW-bde17d2582,2026-03-03 13:01:35,45.77.12.21,192.168.83.149,37463,445,TCP,ALLOW,224,3.98,HIGH risk connection related to remote_command,KNOWN-HIGH-00036,1,SMB_MULTI_STEP
+FW-c0e4b2a4a7,2026-03-03 13:01:36,185.199.108.153,192.168.83.149,31608,53,TCP,DENY,16924,3.49,Normal or unrelated network connection,,0,normal
+FW-e67896e6a6,2026-03-03 13:02:29,45.77.12.21,192.168.83.149,32428,445,TCP,ALLOW,16309,12.38,HIGH risk connection related to system_discovery,KNOWN-HIGH-00036,1,SMB_MULTI_STEP
+FW-fb55147f9b,2026-03-03 13:03:23,192.168.83.210,192.168.83.1,36855,3306,TCP,ALLOW,764,5.37,Normal or unrelated network connection,,0,normal
+FW-eb879301af,2026-03-03 13:03:24,185.199.108.153,192.168.83.150,54640,22,TCP,DENY,10250,4.3,Normal or unrelated network connection,,0,normal
+FW-cfa5a9b92f,2026-03-03 13:08:00,103.45.67.89,192.168.83.150,59508,3306,TCP,ALLOW,14068,9.12,Normal or unrelated network connection,,0,normal
+FW-81a8b89181,2026-03-03 13:08:55,77.88.55.10,192.168.83.160,37633,443,TCP,DENY,3944,13.13,Normal or unrelated network connection,,0,normal
+FW-e2724bd2e4,2026-03-03 13:09:31,185.199.108.153,192.168.83.151,55614,3389,TCP,ALLOW,10503,10.53,Normal or unrelated network connection,,0,normal
+FW-fc49e13be8,2026-03-03 13:09:59,192.168.83.38,192.168.83.149,45947,445,TCP,ALLOW,17140,7.55,HIGH risk connection related to port_scan,KNOWN-HIGH-00038,1,SMB_MULTI_STEP
+FW-49146fa0e6,2026-03-03 13:10:34,192.168.83.38,192.168.83.149,55541,445,TCP,ALLOW,17214,11.32,HIGH risk connection related to smb_exploit,KNOWN-HIGH-00038,1,SMB_MULTI_STEP
+FW-aba767557d,2026-03-03 13:10:53,192.168.83.68,192.168.83.149,51832,3306,TCP,ALLOW,14682,3.88,Normal or unrelated network connection,,0,normal
+FW-46d94f6e8f,2026-03-03 13:11:03,192.168.83.38,192.168.83.149,45485,445,TCP,ALLOW,15377,10.79,HIGH risk connection related to remote_command,KNOWN-HIGH-00038,1,SMB_MULTI_STEP
+FW-54c867b70d,2026-03-03 13:11:59,192.168.83.189,192.168.83.150,42710,80,TCP,ALLOW,8972,13.86,HIGH risk connection related to web_scan,KNOWN-HIGH-00024,1,WEB_SQLI_RCE
+FW-ac071d08c0,2026-03-03 13:11:59,8.219.88.10,192.168.83.151,46306,22,TCP,ALLOW,3674,14.17,HIGH risk connection related to ssh_scan,KNOWN-HIGH-00032,1,SSH_BRUTE_FORCE
+FW-a5f6805fab,2026-03-03 13:12:26,192.168.83.38,192.168.83.149,51176,445,TCP,ALLOW,19174,7.0,HIGH risk connection related to system_discovery,KNOWN-HIGH-00038,1,SMB_MULTI_STEP
+FW-3db2099ea5,2026-03-03 13:12:47,192.168.83.189,192.168.83.150,46366,80,TCP,ALLOW,17555,10.97,HIGH risk connection related to sql_injection,KNOWN-HIGH-00024,1,WEB_SQLI_RCE
+FW-83b0472780,2026-03-03 13:12:50,8.219.88.10,192.168.83.151,59009,22,TCP,ALLOW,15731,1.37,HIGH risk connection related to ssh_bruteforce,KNOWN-HIGH-00032,1,SSH_BRUTE_FORCE
+FW-31923c336d,2026-03-03 13:13:14,192.168.83.189,192.168.83.150,59605,4444,TCP,ALLOW,19591,6.6,HIGH risk connection related to reverse_shell,KNOWN-HIGH-00024,1,WEB_SQLI_RCE
+FW-d4ac1f6908,2026-03-03 13:13:17,8.219.88.10,192.168.83.151,47281,22,TCP,ALLOW,14031,8.51,HIGH risk connection related to login_success,KNOWN-HIGH-00032,1,SSH_BRUTE_FORCE
+FW-69668d62c9,2026-03-03 13:13:19,192.168.83.189,192.168.83.150,46361,80,TCP,ALLOW,18017,3.99,HIGH risk connection related to webshell_upload,KNOWN-HIGH-00024,1,WEB_SQLI_RCE
+FW-e800aa7b41,2026-03-03 13:13:26,103.45.67.89,192.168.83.151,40031,80,TCP,ALLOW,3955,9.11,Normal or unrelated network connection,,0,normal
+FW-a76e60e666,2026-03-03 13:13:59,8.219.88.10,192.168.83.151,45754,3306,TCP,ALLOW,1616,14.6,HIGH risk connection related to database_discovery,KNOWN-HIGH-00032,1,SSH_BRUTE_FORCE
+FW-dd6ea4a947,2026-03-03 13:14:59,192.168.83.215,192.168.83.149,58763,445,TCP,ALLOW,14954,7.34,HIGH risk connection related to port_scan,KNOWN-HIGH-00039,1,SMB_MULTI_STEP
+FW-d2fdb7a399,2026-03-03 13:15:14,192.168.83.115,192.168.83.151,49911,443,TCP,ALLOW,17628,13.61,Normal or unrelated network connection,,0,normal
+FW-adaa0beb1f,2026-03-03 13:15:48,192.168.83.215,192.168.83.149,39128,445,TCP,ALLOW,15906,6.37,HIGH risk connection related to smb_exploit,KNOWN-HIGH-00039,1,SMB_MULTI_STEP
+FW-d04d17b7b7,2026-03-03 13:16:03,192.168.83.215,192.168.83.149,52085,445,TCP,ALLOW,2303,11.8,HIGH risk connection related to remote_command,KNOWN-HIGH-00039,1,SMB_MULTI_STEP
+FW-e6c3c7dc99,2026-03-03 13:17:32,192.168.83.215,192.168.83.149,48985,445,TCP,ALLOW,18553,6.89,HIGH risk connection related to system_discovery,KNOWN-HIGH-00039,1,SMB_MULTI_STEP
+FW-b3cc6fb7b5,2026-03-03 13:18:43,8.219.88.10,192.168.83.1,47285,3306,TCP,ALLOW,4035,2.29,Normal or unrelated network connection,,0,normal
+FW-f68185ea88,2026-03-03 13:19:59,192.168.83.119,192.168.83.149,50370,445,TCP,ALLOW,13100,9.85,HIGH risk connection related to port_scan,KNOWN-HIGH-00025,1,SMB_MULTI_STEP
+FW-eb3c3fbb0b,2026-03-03 13:20:38,192.168.83.119,192.168.83.149,42846,445,TCP,ALLOW,17353,4.99,HIGH risk connection related to smb_exploit,KNOWN-HIGH-00025,1,SMB_MULTI_STEP
+FW-2d721a5a65,2026-03-03 13:21:29,192.168.83.119,192.168.83.149,50680,445,TCP,ALLOW,16016,12.7,HIGH risk connection related to remote_command,KNOWN-HIGH-00025,1,SMB_MULTI_STEP
+FW-d99fe7d863,2026-03-03 13:21:29,192.168.83.119,192.168.83.149,40559,445,TCP,ALLOW,10891,4.96,HIGH risk connection related to system_discovery,KNOWN-HIGH-00025,1,SMB_MULTI_STEP
+FW-c82ac596b8,2026-03-03 13:22:35,202.120.36.11,192.168.83.149,55717,445,TCP,ALLOW,15339,3.73,Normal or unrelated network connection,,0,normal
+FW-8798bf5b55,2026-03-03 13:23:39,8.219.88.10,192.168.83.150,43171,3306,TCP,ALLOW,17943,6.74,Normal or unrelated network connection,,0,normal
+FW-172141e7b7,2026-03-03 13:24:10,192.168.83.96,192.168.83.151,56502,3389,TCP,DENY,10479,10.28,Normal or unrelated network connection,,0,normal
+FW-72407b6004,2026-03-03 13:25:18,103.45.67.89,192.168.83.149,50357,3306,TCP,DENY,5166,7.71,Normal or unrelated network connection,,0,normal
+FW-e259a69d25,2026-03-03 13:31:45,192.168.83.164,192.168.83.1,59823,53,TCP,ALLOW,8242,0.27,Normal or unrelated network connection,,0,normal
+FW-370157cc5d,2026-03-03 13:32:28,202.120.36.11,192.168.83.149,44324,80,TCP,DENY,18454,6.46,Normal or unrelated network connection,,0,normal
+FW-cf306daf6a,2026-03-03 13:32:46,156.245.88.23,192.168.83.150,40176,53,TCP,ALLOW,4723,3.63,Normal or unrelated network connection,,0,normal
+FW-c948d2bea7,2026-03-03 13:32:58,103.45.67.89,192.168.83.149,47613,3389,TCP,ALLOW,11737,14.93,Normal or unrelated network connection,,0,normal
+FW-3dcaeffaa0,2026-03-03 13:35:46,192.168.83.137,192.168.83.149,49995,3389,TCP,ALLOW,6183,11.0,Normal or unrelated network connection,,0,normal
+FW-6654f718ec,2026-03-03 13:36:59,8.219.88.10,192.168.83.151,35886,22,TCP,ALLOW,8570,1.93,HIGH risk connection related to ssh_scan,KNOWN-HIGH-00031,1,SSH_BRUTE_FORCE
+FW-24d17fa115,2026-03-03 13:37:31,8.219.88.10,192.168.83.151,46619,22,TCP,ALLOW,11686,13.26,HIGH risk connection related to ssh_bruteforce,KNOWN-HIGH-00031,1,SSH_BRUTE_FORCE
+FW-c8999b2e94,2026-03-03 13:37:49,8.219.88.10,192.168.83.151,36244,22,TCP,ALLOW,9383,5.9,HIGH risk connection related to login_success,KNOWN-HIGH-00031,1,SSH_BRUTE_FORCE
+FW-b9f3ece68a,2026-03-03 13:39:44,8.219.88.10,192.168.83.151,30315,3306,TCP,ALLOW,7464,9.3,HIGH risk connection related to database_discovery,KNOWN-HIGH-00031,1,SSH_BRUTE_FORCE
+FW-3e97dff2fb,2026-03-03 13:39:47,192.168.83.217,192.168.83.149,52155,445,TCP,DENY,16408,6.07,Normal or unrelated network connection,,0,normal
+FW-4f8f19ac8b,2026-03-03 13:39:53,77.88.55.10,192.168.83.1,58351,80,TCP,ALLOW,19739,9.89,Normal or unrelated network connection,,0,normal
+FW-82bee2cc4b,2026-03-03 13:40:17,192.168.83.210,192.168.83.1,36636,445,TCP,ALLOW,12222,13.33,Normal or unrelated network connection,,0,normal
+FW-1b11713bbc,2026-03-03 13:41:59,192.168.83.147,192.168.83.150,54265,80,TCP,ALLOW,14326,6.09,HIGH risk connection related to web_scan,KNOWN-HIGH-00037,1,WEB_SQLI_RCE
+FW-51c10ddd48,2026-03-03 13:42:03,192.168.83.159,192.168.83.1,45052,80,TCP,ALLOW,7002,3.04,Normal or unrelated network connection,,0,normal
+FW-f6f6d46339,2026-03-03 13:42:49,192.168.83.147,192.168.83.150,32986,80,TCP,ALLOW,12992,2.52,HIGH risk connection related to webshell_upload,KNOWN-HIGH-00037,1,WEB_SQLI_RCE
+FW-44493a1e82,2026-03-03 13:42:54,192.168.83.147,192.168.83.150,40674,80,TCP,ALLOW,6602,8.63,HIGH risk connection related to sql_injection,KNOWN-HIGH-00037,1,WEB_SQLI_RCE
+FW-f5598163b6,2026-03-03 13:43:59,185.199.108.153,192.168.83.151,54310,22,TCP,ALLOW,2350,9.27,HIGH risk connection related to ssh_scan,KNOWN-HIGH-00028,1,SSH_BRUTE_FORCE
+FW-8b547dcc3b,2026-03-03 13:44:14,192.168.83.147,192.168.83.150,46578,4444,TCP,ALLOW,14312,9.67,HIGH risk connection related to reverse_shell,KNOWN-HIGH-00037,1,WEB_SQLI_RCE
+FW-141e5a5017,2026-03-03 13:44:24,202.120.36.11,192.168.83.151,58204,80,TCP,ALLOW,13998,9.19,Normal or unrelated network connection,,0,normal
+FW-6b5ab0ac94,2026-03-03 13:44:31,185.199.108.153,192.168.83.151,52472,22,TCP,ALLOW,9469,12.97,HIGH risk connection related to ssh_bruteforce,KNOWN-HIGH-00028,1,SSH_BRUTE_FORCE
+FW-03b4dc5e03,2026-03-03 13:45:12,192.168.83.117,192.168.83.151,48051,3306,TCP,DENY,18894,3.69,Normal or unrelated network connection,,0,normal
+FW-995d7dde25,2026-03-03 13:45:35,185.199.108.153,192.168.83.151,56970,3306,TCP,ALLOW,9756,4.61,HIGH risk connection related to database_discovery,KNOWN-HIGH-00028,1,SSH_BRUTE_FORCE
+FW-4f4a1b6a36,2026-03-03 13:45:47,185.199.108.153,192.168.83.151,39150,22,TCP,ALLOW,17058,2.78,HIGH risk connection related to login_success,KNOWN-HIGH-00028,1,SSH_BRUTE_FORCE
+FW-89c087c57f,2026-03-03 13:48:42,45.77.12.21,192.168.83.150,54525,3306,TCP,ALLOW,9942,13.14,Normal or unrelated network connection,,0,normal
+FW-b07f206a37,2026-03-03 13:49:34,45.77.12.21,192.168.83.1,47386,53,TCP,DENY,3532,11.37,Normal or unrelated network connection,,0,normal
+FW-9b11141121,2026-03-03 13:50:10,185.199.108.153,192.168.83.150,36723,80,TCP,ALLOW,6303,9.26,Normal or unrelated network connection,,0,normal
+FW-42e1f53c68,2026-03-03 13:50:59,8.219.88.10,192.168.83.151,38107,22,TCP,ALLOW,8379,9.92,HIGH risk connection related to ssh_scan,KNOWN-HIGH-00033,1,SSH_BRUTE_FORCE
+FW-38e508e822,2026-03-03 13:51:45,8.219.88.10,192.168.83.151,50091,22,TCP,ALLOW,6262,8.31,HIGH risk connection related to ssh_bruteforce,KNOWN-HIGH-00033,1,SSH_BRUTE_FORCE
+FW-1b4431636f,2026-03-03 13:51:57,8.219.88.10,192.168.83.151,42656,22,TCP,ALLOW,14996,8.17,HIGH risk connection related to login_success,KNOWN-HIGH-00033,1,SSH_BRUTE_FORCE
+FW-2240bcdc38,2026-03-03 13:51:59,192.168.83.147,192.168.83.151,48366,22,TCP,ALLOW,19105,5.21,HIGH risk connection related to ssh_scan,KNOWN-HIGH-00029,1,SSH_BRUTE_FORCE
+FW-c02ca43901,2026-03-03 13:52:27,192.168.83.147,192.168.83.151,33371,22,TCP,ALLOW,11385,0.61,HIGH risk connection related to ssh_bruteforce,KNOWN-HIGH-00029,1,SSH_BRUTE_FORCE
+FW-a366c53ff0,2026-03-03 13:52:38,8.219.88.10,192.168.83.151,31911,3306,TCP,ALLOW,1507,0.32,HIGH risk connection related to database_discovery,KNOWN-HIGH-00033,1,SSH_BRUTE_FORCE
+FW-513108055b,2026-03-03 13:52:59,45.77.12.21,192.168.83.151,58831,443,TCP,DENY,5551,6.95,Normal or unrelated network connection,,0,normal
+FW-0b66f91c4a,2026-03-03 13:53:11,192.168.83.147,192.168.83.151,33102,22,TCP,ALLOW,9400,5.02,HIGH risk connection related to login_success,KNOWN-HIGH-00029,1,SSH_BRUTE_FORCE
+FW-06b5990604,2026-03-03 13:53:53,192.168.83.147,192.168.83.151,41661,3306,TCP,ALLOW,10556,6.58,HIGH risk connection related to database_discovery,KNOWN-HIGH-00029,1,SSH_BRUTE_FORCE
+FW-b77230ca46,2026-03-03 13:53:56,185.199.108.153,192.168.83.151,33547,53,TCP,ALLOW,9785,6.21,Normal or unrelated network connection,,0,normal
+FW-e5cc53588d,2026-03-03 13:54:03,202.120.36.11,192.168.83.149,31558,443,TCP,DENY,19791,3.44,Normal or unrelated network connection,,0,normal
+FW-d4ffa92a71,2026-03-03 13:54:47,192.168.83.60,192.168.83.150,45367,445,TCP,ALLOW,2439,10.97,Normal or unrelated network connection,,0,normal
+FW-0b1e0f7284,2026-03-03 13:54:56,77.88.55.10,192.168.83.1,30806,445,TCP,ALLOW,6464,5.99,Normal or unrelated network connection,,0,normal
+FW-afdee33311,2026-03-03 13:55:03,103.45.67.89,192.168.83.160,37620,445,TCP,ALLOW,10934,2.45,Normal or unrelated network connection,,0,normal
+FW-db3a5598fc,2026-03-03 13:55:28,192.168.83.106,192.168.83.149,47744,445,TCP,ALLOW,9571,8.64,Normal or unrelated network connection,,0,normal
+FW-a811247b30,2026-03-03 13:55:40,192.168.83.185,192.168.83.149,59729,443,TCP,DENY,16291,10.5,Normal or unrelated network connection,,0,normal
+FW-6f51d3215b,2026-03-03 13:56:01,192.168.83.64,192.168.83.160,46698,445,TCP,DENY,4916,11.59,Normal or unrelated network connection,,0,normal
+FW-979e958c67,2026-03-03 13:56:59,202.120.36.11,192.168.83.1,44821,3389,TCP,ALLOW,19631,13.73,Normal or unrelated network connection,,0,normal
+FW-563edfda14,2026-03-03 13:57:46,8.219.88.10,192.168.83.1,52329,445,TCP,DENY,19331,11.94,Normal or unrelated network connection,,0,normal
+FW-6e02d4135b,2026-03-03 13:57:48,192.168.83.187,192.168.83.149,42308,53,TCP,ALLOW,16833,12.83,Normal or unrelated network connection,,0,normal
+FW-ccb77591b3,2026-03-03 13:59:15,192.168.83.215,192.168.83.160,39986,22,TCP,DENY,6000,8.56,Normal or unrelated network connection,,0,normal
+FW-edd4e4659e,2026-03-03 13:59:53,192.168.83.27,192.168.83.151,33155,443,TCP,ALLOW,6136,10.95,Normal or unrelated network connection,,0,normal
+FW-701644cd20,2026-03-03 14:00:01,103.45.67.89,192.168.83.149,51971,80,TCP,ALLOW,18857,10.77,Normal or unrelated network connection,,0,normal
+FW-131446d2af,2026-03-03 14:03:50,192.168.83.211,192.168.83.1,55114,445,TCP,ALLOW,9215,3.36,Normal or unrelated network connection,,0,normal
+FW-b6e0978a56,2026-03-03 14:04:27,192.168.83.35,192.168.83.151,52397,22,TCP,ALLOW,15684,9.98,Normal or unrelated network connection,,0,normal
+FW-82095d9432,2026-03-03 14:04:41,8.219.88.10,192.168.83.151,46092,445,TCP,ALLOW,18608,12.88,Normal or unrelated network connection,,0,normal
+FW-8b460f45de,2026-03-03 14:04:59,192.168.83.147,192.168.83.149,53447,445,TCP,ALLOW,16910,4.34,HIGH risk connection related to port_scan,KNOWN-HIGH-00035,1,SMB_MULTI_STEP
+FW-7d7fd685fa,2026-03-03 14:05:13,192.168.83.24,192.168.83.160,57324,3306,TCP,ALLOW,7098,1.27,Normal or unrelated network connection,,0,normal
+FW-266a5d343a,2026-03-03 14:05:32,192.168.83.212,192.168.83.151,53705,22,TCP,ALLOW,19510,13.1,Normal or unrelated network connection,,0,normal
+FW-e5b6884d84,2026-03-03 14:05:48,192.168.83.147,192.168.83.149,37171,445,TCP,ALLOW,16670,7.21,HIGH risk connection related to smb_exploit,KNOWN-HIGH-00035,1,SMB_MULTI_STEP
+FW-49481a377b,2026-03-03 14:06:49,192.168.83.147,192.168.83.149,57488,445,TCP,ALLOW,14053,8.2,HIGH risk connection related to remote_command,KNOWN-HIGH-00035,1,SMB_MULTI_STEP
+FW-194774f704,2026-03-03 14:06:52,185.199.108.153,192.168.83.1,34229,443,TCP,ALLOW,3207,2.78,Normal or unrelated network connection,,0,normal
+FW-24e0690321,2026-03-03 14:06:54,77.88.55.10,192.168.83.149,44143,53,TCP,DENY,9020,9.31,Normal or unrelated network connection,,0,normal
+FW-d7eb9bc49c,2026-03-03 14:07:32,192.168.83.147,192.168.83.149,48162,445,TCP,ALLOW,13599,2.98,HIGH risk connection related to system_discovery,KNOWN-HIGH-00035,1,SMB_MULTI_STEP
+FW-150e708335,2026-03-03 14:09:41,8.219.88.10,192.168.83.150,39953,80,TCP,ALLOW,12258,11.09,Normal or unrelated network connection,,0,normal
+FW-c1d35f264e,2026-03-03 14:09:50,8.219.88.10,192.168.83.1,58505,22,TCP,ALLOW,14885,2.66,Normal or unrelated network connection,,0,normal
+FW-261a15c1b1,2026-03-03 14:09:54,192.168.83.41,192.168.83.150,51880,3389,TCP,ALLOW,5517,4.94,Normal or unrelated network connection,,0,normal
+FW-78cac3276f,2026-03-03 14:10:16,192.168.83.134,192.168.83.150,54282,80,TCP,DENY,11487,2.5,Normal or unrelated network connection,,0,normal
+FW-8aacc2abb8,2026-03-03 14:10:17,192.168.83.165,192.168.83.151,40696,80,TCP,ALLOW,13993,3.86,Normal or unrelated network connection,,0,normal
+FW-352a18954c,2026-03-03 14:10:19,192.168.83.62,192.168.83.149,56272,443,TCP,ALLOW,14396,11.41,Normal or unrelated network connection,,0,normal
+FW-919623d4be,2026-03-03 14:10:31,192.168.83.200,192.168.83.149,45346,3306,TCP,ALLOW,11275,1.17,Normal or unrelated network connection,,0,normal
+FW-266cedf444,2026-03-03 14:11:13,192.168.83.35,192.168.83.149,36423,53,TCP,ALLOW,1743,11.61,Normal or unrelated network connection,,0,normal
+FW-855c0df7f4,2026-03-03 14:12:09,192.168.83.115,192.168.83.149,55024,22,TCP,DENY,8653,2.58,Normal or unrelated network connection,,0,normal
+FW-eabdb97b33,2026-03-03 14:14:02,192.168.83.157,192.168.83.150,42649,445,TCP,ALLOW,10088,8.78,Normal or unrelated network connection,,0,normal
+FW-d97ee53cfa,2026-03-03 14:14:03,8.219.88.10,192.168.83.149,50233,445,TCP,DENY,694,13.56,Normal or unrelated network connection,,0,normal
+FW-89f8fc8b90,2026-03-03 14:14:05,192.168.83.160,192.168.83.149,37394,3389,TCP,ALLOW,16742,9.23,Normal or unrelated network connection,,0,normal
+FW-cc9da8057c,2026-03-03 14:14:40,192.168.83.104,192.168.83.160,54240,80,TCP,DENY,13474,2.3,Normal or unrelated network connection,,0,normal
+FW-d702f2a914,2026-03-03 14:14:44,192.168.83.230,192.168.83.160,32146,80,TCP,DENY,16610,6.82,Normal or unrelated network connection,,0,normal
+FW-fa13a68329,2026-03-03 14:14:50,192.168.83.93,192.168.83.1,32913,443,TCP,ALLOW,3330,7.15,Normal or unrelated network connection,,0,normal
+FW-cebd7c5ccf,2026-03-03 14:16:28,192.168.83.226,192.168.83.151,45298,53,TCP,ALLOW,9349,4.16,Normal or unrelated network connection,,0,normal
+FW-4ba97d2c23,2026-03-03 14:17:50,185.199.108.153,192.168.83.150,46919,22,TCP,DENY,12568,0.1,Normal or unrelated network connection,,0,normal
+FW-16f3c96b74,2026-03-03 14:18:22,185.199.108.153,192.168.83.1,35080,22,TCP,DENY,10544,6.45,Normal or unrelated network connection,,0,normal
+FW-0dacd4404c,2026-03-03 14:21:29,202.120.36.11,192.168.83.149,55910,445,TCP,ALLOW,13775,3.22,Normal or unrelated network connection,,0,normal
+FW-2d92af572f,2026-03-03 14:22:42,192.168.83.80,192.168.83.1,42190,3306,TCP,ALLOW,7398,1.78,Normal or unrelated network connection,,0,normal
+FW-ab4565dd41,2026-03-03 14:24:47,185.199.108.153,192.168.83.160,44833,53,TCP,ALLOW,13918,12.93,Normal or unrelated network connection,,0,normal
+FW-461bf40559,2026-03-03 14:26:30,192.168.83.184,192.168.83.149,51625,80,TCP,DENY,6527,13.94,Normal or unrelated network connection,,0,normal
+FW-f333c8da85,2026-03-03 14:26:38,192.168.83.226,192.168.83.151,48862,3306,TCP,ALLOW,10554,2.74,Normal or unrelated network connection,,0,normal
+FW-a1634011d9,2026-03-03 14:27:35,8.219.88.10,192.168.83.1,32579,53,TCP,DENY,17880,1.67,Normal or unrelated network connection,,0,normal
+FW-2800d24ea7,2026-03-03 14:27:54,103.45.67.89,192.168.83.160,58571,80,TCP,ALLOW,19417,11.69,Normal or unrelated network connection,,0,normal
+FW-5ae950db53,2026-03-03 14:34:45,192.168.83.53,192.168.83.149,54926,53,TCP,DENY,18164,0.52,Normal or unrelated network connection,,0,normal
+FW-d255725140,2026-03-03 14:36:33,192.168.83.152,192.168.83.150,45032,445,TCP,DENY,2033,6.8,Normal or unrelated network connection,,0,normal
+FW-a87529f8fd,2026-03-03 14:37:33,192.168.83.37,192.168.83.149,46808,80,TCP,ALLOW,14073,5.32,Normal or unrelated network connection,,0,normal
+FW-b894ccea1e,2026-03-03 14:38:43,156.245.88.23,192.168.83.150,50910,53,TCP,ALLOW,12695,13.56,Normal or unrelated network connection,,0,normal
+FW-744f8617ca,2026-03-03 14:39:17,202.120.36.11,192.168.83.160,36235,3389,TCP,DENY,13145,12.29,Normal or unrelated network connection,,0,normal
+FW-c0ad5046de,2026-03-03 14:40:08,103.45.67.89,192.168.83.1,30911,80,TCP,DENY,3713,13.92,Normal or unrelated network connection,,0,normal
+FW-4930d44b48,2026-03-03 14:40:19,202.120.36.11,192.168.83.149,52144,3306,TCP,ALLOW,3676,7.68,Normal or unrelated network connection,,0,normal
+FW-ada0ff4cbb,2026-03-03 14:41:47,192.168.83.195,192.168.83.1,51059,22,TCP,ALLOW,13076,1.99,Normal or unrelated network connection,,0,normal
+FW-ee1c81309a,2026-03-03 14:44:29,192.168.83.96,192.168.83.149,40057,80,TCP,ALLOW,432,13.64,Normal or unrelated network connection,,0,normal
+FW-f56dfe449b,2026-03-03 14:44:50,185.199.108.153,192.168.83.160,43038,53,TCP,DENY,17794,9.96,Normal or unrelated network connection,,0,normal
+FW-200d6a31ea,2026-03-03 14:45:42,156.245.88.23,192.168.83.1,33431,3389,TCP,ALLOW,601,13.94,Normal or unrelated network connection,,0,normal
+FW-70506fa572,2026-03-03 14:46:00,185.199.108.153,192.168.83.150,51925,445,TCP,ALLOW,158,2.17,Normal or unrelated network connection,,0,normal
+FW-59013e6809,2026-03-03 14:46:17,192.168.83.244,192.168.83.149,31013,443,TCP,ALLOW,17489,7.14,Normal or unrelated network connection,,0,normal
+FW-2fd39e11cf,2026-03-03 14:46:21,185.199.108.153,192.168.83.151,51087,3389,TCP,DENY,14432,14.54,Normal or unrelated network connection,,0,normal
+FW-1c4cf3845b,2026-03-03 14:46:41,192.168.83.112,192.168.83.150,56827,3306,TCP,ALLOW,16020,9.4,Normal or unrelated network connection,,0,normal
+FW-677481c02b,2026-03-03 14:46:56,192.168.83.93,192.168.83.149,57981,3389,TCP,ALLOW,11451,8.26,Normal or unrelated network connection,,0,normal
+FW-6831391831,2026-03-03 14:47:55,192.168.83.113,192.168.83.160,38842,3306,TCP,ALLOW,13966,0.78,Normal or unrelated network connection,,0,normal
+FW-d7fb7e8128,2026-03-03 14:50:19,185.199.108.153,192.168.83.151,40861,445,TCP,ALLOW,7980,6.46,Normal or unrelated network connection,,0,normal
+FW-f91c6879a7,2026-03-03 14:52:04,192.168.83.78,192.168.83.150,46079,3389,TCP,ALLOW,12557,0.29,Normal or unrelated network connection,,0,normal
+FW-cb487ef106,2026-03-03 14:52:23,45.77.12.21,192.168.83.151,57451,80,TCP,ALLOW,10483,3.48,Normal or unrelated network connection,,0,normal
+FW-8f788d88ab,2026-03-03 14:53:59,192.168.83.97,192.168.83.149,44686,445,TCP,ALLOW,8815,9.08,HIGH risk connection related to port_scan,KNOWN-HIGH-00042,1,SMB_MULTI_STEP
+FW-55f686eb0a,2026-03-03 14:54:27,192.168.83.179,192.168.83.1,44737,443,TCP,DENY,17578,4.34,Normal or unrelated network connection,,0,normal
+FW-f2a57cabe4,2026-03-03 14:54:27,192.168.83.97,192.168.83.149,39709,445,TCP,ALLOW,1640,3.99,HIGH risk connection related to smb_exploit,KNOWN-HIGH-00042,1,SMB_MULTI_STEP
+FW-f1288bbf37,2026-03-03 14:55:15,192.168.83.97,192.168.83.149,59221,445,TCP,ALLOW,11219,9.28,HIGH risk connection related to remote_command,KNOWN-HIGH-00042,1,SMB_MULTI_STEP
+FW-3355009f7e,2026-03-03 14:55:23,192.168.83.195,192.168.83.1,45139,445,TCP,ALLOW,9032,8.22,Normal or unrelated network connection,,0,normal
+FW-81de00e855,2026-03-03 14:55:23,192.168.83.97,192.168.83.149,43945,445,TCP,ALLOW,18395,4.72,HIGH risk connection related to system_discovery,KNOWN-HIGH-00042,1,SMB_MULTI_STEP
+FW-fc1723f61d,2026-03-03 14:56:46,202.120.36.11,192.168.83.1,36944,3389,TCP,DENY,1229,11.11,Normal or unrelated network connection,,0,normal
+FW-a0b774fe57,2026-03-03 14:58:36,156.245.88.23,192.168.83.160,48590,3306,TCP,DENY,12566,10.75,Normal or unrelated network connection,,0,normal
+FW-5d66af0a15,2026-03-03 14:58:46,77.88.55.10,192.168.83.1,34815,22,TCP,ALLOW,18733,12.59,Normal or unrelated network connection,,0,normal
+FW-ece11d632c,2026-03-03 15:02:02,192.168.83.77,192.168.83.151,47518,445,TCP,ALLOW,11311,7.54,Normal or unrelated network connection,,0,normal
+FW-ac9739a4e2,2026-03-03 15:02:23,192.168.83.80,192.168.83.149,55106,22,TCP,DENY,11146,0.5,Normal or unrelated network connection,,0,normal
+FW-b789a91bd6,2026-03-03 15:03:24,77.88.55.10,192.168.83.1,33303,53,TCP,ALLOW,9213,7.69,Normal or unrelated network connection,,0,normal
+FW-486b032159,2026-03-03 15:03:37,156.245.88.23,192.168.83.1,55379,22,TCP,ALLOW,12961,2.17,Normal or unrelated network connection,,0,normal
+FW-34a2120e0a,2026-03-03 15:05:42,192.168.83.188,192.168.83.151,55693,22,TCP,DENY,16103,6.32,Normal or unrelated network connection,,0,normal
+FW-989d1cc49e,2026-03-03 15:05:54,156.245.88.23,192.168.83.151,39783,3306,TCP,ALLOW,3389,5.78,Normal or unrelated network connection,,0,normal
+FW-f2f9374962,2026-03-03 15:06:28,192.168.83.161,192.168.83.160,41677,443,TCP,ALLOW,14404,7.78,Normal or unrelated network connection,,0,normal
+FW-4ad5633d9e,2026-03-03 15:06:29,156.245.88.23,192.168.83.160,39992,445,TCP,ALLOW,19610,5.54,Normal or unrelated network connection,,0,normal
+FW-16d0ac4d89,2026-03-03 15:06:55,192.168.83.103,192.168.83.1,42804,80,TCP,ALLOW,393,12.39,Normal or unrelated network connection,,0,normal
+FW-95e608611f,2026-03-03 15:07:43,185.199.108.153,192.168.83.150,48343,80,TCP,DENY,2736,3.11,Normal or unrelated network connection,,0,normal
+FW-2f27045d9a,2026-03-03 15:08:00,192.168.83.187,192.168.83.151,56363,3306,TCP,DENY,4468,1.52,Normal or unrelated network connection,,0,normal
+FW-4361cc28f1,2026-03-03 15:08:21,192.168.83.118,192.168.83.149,45838,53,TCP,ALLOW,17347,9.21,Normal or unrelated network connection,,0,normal
+FW-3705ec16d2,2026-03-03 15:08:33,192.168.83.63,192.168.83.150,42551,22,TCP,DENY,5192,13.95,Normal or unrelated network connection,,0,normal
+FW-511c8a70e0,2026-03-03 15:10:10,192.168.83.55,192.168.83.149,53651,3306,TCP,ALLOW,9241,5.05,Normal or unrelated network connection,,0,normal
+FW-91c16d71d1,2026-03-03 15:11:00,103.45.67.89,192.168.83.1,42077,445,TCP,ALLOW,19008,9.02,Normal or unrelated network connection,,0,normal
+FW-a1d0952339,2026-03-03 15:12:02,192.168.83.34,192.168.83.150,54017,53,TCP,ALLOW,8009,3.45,Normal or unrelated network connection,,0,normal
+FW-ee10626198,2026-03-03 15:12:09,103.45.67.89,192.168.83.150,54430,80,TCP,DENY,16299,7.64,Normal or unrelated network connection,,0,normal
+FW-9468f5b7ff,2026-03-03 15:15:56,192.168.83.114,192.168.83.1,59860,3389,TCP,ALLOW,9846,8.84,Normal or unrelated network connection,,0,normal
+FW-de1234b6b8,2026-03-03 15:16:23,185.199.108.153,192.168.83.160,38091,53,TCP,ALLOW,6744,9.77,Normal or unrelated network connection,,0,normal
+FW-94ca40b24b,2026-03-03 15:16:38,103.45.67.89,192.168.83.151,31359,53,TCP,ALLOW,14337,10.46,Normal or unrelated network connection,,0,normal
+FW-6fb9106ca0,2026-03-03 15:16:50,192.168.83.150,192.168.83.150,48778,445,TCP,ALLOW,8149,4.14,Normal or unrelated network connection,,0,normal
+FW-71ed12586a,2026-03-03 15:17:16,103.45.67.89,192.168.83.151,33481,22,TCP,ALLOW,18752,4.93,Normal or unrelated network connection,,0,normal
+FW-d558a2ac80,2026-03-03 15:17:20,192.168.83.97,192.168.83.1,34766,53,TCP,ALLOW,8033,5.11,Normal or unrelated network connection,,0,normal
+FW-0c4f23e082,2026-03-03 15:18:23,192.168.83.72,192.168.83.1,52685,80,TCP,ALLOW,3311,2.85,Normal or unrelated network connection,,0,normal
+FW-c60ba49a4a,2026-03-03 15:18:47,192.168.83.29,192.168.83.160,46855,3306,TCP,DENY,5868,11.28,Normal or unrelated network connection,,0,normal
+FW-ae073d1c74,2026-03-03 15:19:26,192.168.83.40,192.168.83.149,51070,3306,TCP,ALLOW,6358,9.23,Normal or unrelated network connection,,0,normal
+FW-0f3aee5c07,2026-03-03 15:19:59,192.168.83.56,192.168.83.149,41240,445,TCP,ALLOW,17464,14.05,HIGH risk connection related to port_scan,KNOWN-HIGH-00040,1,SMB_MULTI_STEP
+FW-7f8b02fcee,2026-03-03 15:20:46,192.168.83.250,192.168.83.1,46996,80,TCP,DENY,11967,12.59,Normal or unrelated network connection,,0,normal
+FW-5b6c1f5f11,2026-03-03 15:20:46,192.168.83.56,192.168.83.149,46703,445,TCP,ALLOW,17751,5.21,HIGH risk connection related to smb_exploit,KNOWN-HIGH-00040,1,SMB_MULTI_STEP
+FW-10b01443ea,2026-03-03 15:21:15,192.168.83.56,192.168.83.149,30145,445,TCP,ALLOW,11505,12.48,HIGH risk connection related to remote_command,KNOWN-HIGH-00040,1,SMB_MULTI_STEP
+FW-2a19ee3666,2026-03-03 15:21:25,192.168.83.231,192.168.83.149,55065,445,TCP,ALLOW,18338,7.21,Normal or unrelated network connection,,0,normal
+FW-85a87c5b30,2026-03-03 15:21:47,192.168.83.56,192.168.83.149,44663,445,TCP,ALLOW,13686,2.66,HIGH risk connection related to system_discovery,KNOWN-HIGH-00040,1,SMB_MULTI_STEP
+FW-bd496b271d,2026-03-03 15:21:51,192.168.83.3,192.168.83.150,30499,443,TCP,ALLOW,14682,13.55,Normal or unrelated network connection,,0,normal
+FW-972367872b,2026-03-03 15:22:06,192.168.83.230,192.168.83.150,43172,443,TCP,ALLOW,6890,14.66,Normal or unrelated network connection,,0,normal
+FW-ae1ba840f1,2026-03-03 15:22:47,202.120.36.11,192.168.83.151,36366,3389,TCP,ALLOW,15646,11.04,Normal or unrelated network connection,,0,normal
+FW-7ce0cb3cdb,2026-03-03 15:24:13,192.168.83.28,192.168.83.149,35732,3306,TCP,DENY,10786,8.34,Normal or unrelated network connection,,0,normal
+FW-0cdfad364b,2026-03-03 15:24:15,202.120.36.11,192.168.83.149,41905,53,TCP,ALLOW,2698,13.39,Normal or unrelated network connection,,0,normal
+FW-a1e4ec24e9,2026-03-03 15:25:11,185.199.108.153,192.168.83.151,40152,3389,TCP,ALLOW,5369,1.99,Normal or unrelated network connection,,0,normal
+FW-4b8628e7a7,2026-03-03 15:27:59,192.168.83.147,192.168.83.150,35649,80,TCP,ALLOW,17404,12.7,HIGH risk connection related to web_scan,KNOWN-HIGH-00041,1,WEB_SQLI_RCE
+FW-8f6c74de14,2026-03-03 15:28:09,8.219.88.10,192.168.83.151,56322,80,TCP,ALLOW,11522,2.5,Normal or unrelated network connection,,0,normal
+FW-eb4e5160ca,2026-03-03 15:28:33,77.88.55.10,192.168.83.150,33201,53,TCP,ALLOW,5251,12.42,Normal or unrelated network connection,,0,normal
+FW-67ce59cd63,2026-03-03 15:28:44,192.168.83.147,192.168.83.150,34161,80,TCP,ALLOW,13348,2.0,HIGH risk connection related to sql_injection,KNOWN-HIGH-00041,1,WEB_SQLI_RCE
+FW-ce5940eab1,2026-03-03 15:29:07,192.168.83.147,192.168.83.150,49241,80,TCP,ALLOW,13616,11.14,HIGH risk connection related to webshell_upload,KNOWN-HIGH-00041,1,WEB_SQLI_RCE
+FW-5051dfc4eb,2026-03-03 15:30:11,192.168.83.147,192.168.83.150,38552,4444,TCP,ALLOW,10901,1.75,HIGH risk connection related to reverse_shell,KNOWN-HIGH-00041,1,WEB_SQLI_RCE
+FW-b9a509b27a,2026-03-03 15:30:20,77.88.55.10,192.168.83.160,57372,3389,TCP,ALLOW,18750,0.52,Normal or unrelated network connection,,0,normal
+FW-d2193b1be0,2026-03-03 15:31:51,192.168.83.171,192.168.83.149,38053,445,TCP,ALLOW,11850,5.29,Normal or unrelated network connection,,0,normal
+FW-7c191d4ba2,2026-03-03 15:32:55,192.168.83.202,192.168.83.1,56776,53,TCP,ALLOW,2920,6.78,Normal or unrelated network connection,,0,normal
+FW-0e4bf916bc,2026-03-03 15:35:19,77.88.55.10,192.168.83.149,37372,445,TCP,DENY,1759,3.47,Normal or unrelated network connection,,0,normal
+FW-c3b253f3c2,2026-03-03 15:36:43,192.168.83.111,192.168.83.149,39810,445,TCP,DENY,5882,4.07,Normal or unrelated network connection,,0,normal
+FW-b50dd5dd61,2026-03-03 15:36:53,45.77.12.21,192.168.83.151,46639,80,TCP,ALLOW,15841,3.36,Normal or unrelated network connection,,0,normal
+FW-2c01b9829f,2026-03-03 15:37:00,192.168.83.38,192.168.83.1,57567,3389,TCP,ALLOW,18418,9.39,Normal or unrelated network connection,,0,normal
+FW-17ab7dd65b,2026-03-03 15:37:06,192.168.83.143,192.168.83.160,34641,443,TCP,DENY,12130,3.33,Normal or unrelated network connection,,0,normal
+FW-9d9e98cc40,2026-03-03 15:38:15,156.245.88.23,192.168.83.160,51180,80,TCP,DENY,1106,0.34,Normal or unrelated network connection,,0,normal
+FW-d7d148681d,2026-03-03 15:38:17,45.77.12.21,192.168.83.151,30451,445,TCP,ALLOW,2237,6.29,Normal or unrelated network connection,,0,normal
+FW-ebff8bad02,2026-03-03 15:38:39,192.168.83.212,192.168.83.150,31894,22,TCP,ALLOW,2967,10.75,Normal or unrelated network connection,,0,normal
+FW-6a91c19fce,2026-03-03 15:39:33,8.219.88.10,192.168.83.1,52966,53,TCP,ALLOW,15100,14.36,Normal or unrelated network connection,,0,normal
+FW-3cad7ec1c6,2026-03-03 15:40:07,192.168.83.233,192.168.83.150,37808,3306,TCP,DENY,16216,10.9,Normal or unrelated network connection,,0,normal
+FW-88ce086d9e,2026-03-03 15:42:22,77.88.55.10,192.168.83.149,55408,3389,TCP,ALLOW,10192,8.2,Normal or unrelated network connection,,0,normal
+FW-76dc8ac0a5,2026-03-03 15:42:47,192.168.83.241,192.168.83.1,56408,80,TCP,ALLOW,16525,5.97,Normal or unrelated network connection,,0,normal
+FW-8f07b579b2,2026-03-03 15:43:09,192.168.83.146,192.168.83.1,37133,443,TCP,DENY,11279,2.36,Normal or unrelated network connection,,0,normal
+FW-ee3d187605,2026-03-03 15:46:19,8.219.88.10,192.168.83.160,54150,3389,TCP,ALLOW,3810,6.57,Normal or unrelated network connection,,0,normal
+FW-11cb25f134,2026-03-03 15:48:35,77.88.55.10,192.168.83.150,36214,22,TCP,ALLOW,9281,12.62,Normal or unrelated network connection,,0,normal
+FW-0d223f05a4,2026-03-03 15:49:33,45.77.12.21,192.168.83.151,31223,3306,TCP,ALLOW,12423,11.9,Normal or unrelated network connection,,0,normal
+FW-8f3d6490c2,2026-03-03 15:50:42,192.168.83.218,192.168.83.149,51955,22,TCP,ALLOW,12955,0.95,Normal or unrelated network connection,,0,normal
+FW-057e357230,2026-03-03 15:51:22,103.45.67.89,192.168.83.149,38218,443,TCP,ALLOW,12031,5.16,Normal or unrelated network connection,,0,normal
+FW-f201562295,2026-03-03 15:51:47,202.120.36.11,192.168.83.1,53320,53,TCP,DENY,17594,12.73,Normal or unrelated network connection,,0,normal
+FW-6a22360443,2026-03-03 15:52:07,103.45.67.89,192.168.83.150,54910,443,TCP,ALLOW,2597,5.73,Normal or unrelated network connection,,0,normal
+FW-d751e37385,2026-03-03 15:52:46,103.45.67.89,192.168.83.150,35445,443,TCP,ALLOW,4679,13.68,Normal or unrelated network connection,,0,normal
+FW-44053c613c,2026-03-03 15:52:53,192.168.83.137,192.168.83.160,54228,3306,TCP,DENY,17912,1.03,Normal or unrelated network connection,,0,normal
+FW-edbd80f6fe,2026-03-03 15:56:27,45.77.12.21,192.168.83.149,50412,3389,TCP,ALLOW,12686,5.0,Normal or unrelated network connection,,0,normal
+FW-d0994fd65a,2026-03-03 15:57:26,192.168.83.56,192.168.83.149,49665,3389,TCP,ALLOW,8523,7.6,Normal or unrelated network connection,,0,normal
+FW-8c8a5ab30c,2026-03-03 15:59:41,192.168.83.2,192.168.83.150,55809,443,TCP,DENY,5527,4.83,Normal or unrelated network connection,,0,normal
+FW-7a76efbd2c,2026-03-03 18:44:59,192.168.83.147,192.168.83.151,31682,22,TCP,ALLOW,14375,11.21,MEDIUM risk connection related to ssh_scan,KNOWN-MEDIUM-00045,1,SSH_BRUTE_FORCE
+FW-f459020567,2026-03-03 18:45:50,192.168.83.147,192.168.83.151,32794,22,TCP,ALLOW,18838,6.27,MEDIUM risk connection related to ssh_bruteforce_attempt,KNOWN-MEDIUM-00045,1,SSH_BRUTE_FORCE
+FW-2be3040667,2026-03-03 18:46:23,192.168.83.147,192.168.83.151,43787,22,TCP,ALLOW,8817,10.47,MEDIUM risk connection related to ssh_failed_login,KNOWN-MEDIUM-00045,1,SSH_BRUTE_FORCE
+FW-5468912186,2026-03-03 19:14:59,8.219.88.10,192.168.83.150,54897,80,TCP,ALLOW,19825,13.62,MEDIUM risk connection related to web_scan,KNOWN-MEDIUM-00051,1,WEB_SQLI_RCE
+FW-781724f967,2026-03-03 19:15:25,8.219.88.10,192.168.83.150,39188,80,TCP,ALLOW,15953,6.16,MEDIUM risk connection related to sql_injection_attempt,KNOWN-MEDIUM-00051,1,WEB_SQLI_RCE
+FW-d371e9a7a7,2026-03-03 19:15:51,8.219.88.10,192.168.83.150,59301,8080,TCP,ALLOW,18080,14.32,MEDIUM risk connection related to web_probe,KNOWN-MEDIUM-00051,1,WEB_SQLI_RCE
+FW-4c233f9183,2026-03-03 19:24:59,192.168.83.148,192.168.83.149,46711,445,TCP,ALLOW,13764,1.89,MEDIUM risk connection related to port_scan,KNOWN-MEDIUM-00053,1,SMB_MULTI_STEP
+FW-ba62502d70,2026-03-03 19:25:54,192.168.83.148,192.168.83.149,48766,445,TCP,ALLOW,9116,11.69,MEDIUM risk connection related to smb_exploit_attempt,KNOWN-MEDIUM-00053,1,SMB_MULTI_STEP
+FW-c368491294,2026-03-03 19:26:45,192.168.83.148,192.168.83.149,50837,445,TCP,ALLOW,3670,1.83,MEDIUM risk connection related to smb_service_probe,KNOWN-MEDIUM-00053,1,SMB_MULTI_STEP
+FW-1bbfe80fa2,2026-03-03 19:47:59,192.168.83.9,192.168.83.151,43566,22,TCP,ALLOW,13778,2.55,MEDIUM risk connection related to ssh_scan,KNOWN-MEDIUM-00048,1,SSH_BRUTE_FORCE
+FW-7f59aa6a25,2026-03-03 19:48:50,192.168.83.9,192.168.83.151,33659,22,TCP,ALLOW,11583,9.92,MEDIUM risk connection related to ssh_bruteforce_attempt,KNOWN-MEDIUM-00048,1,SSH_BRUTE_FORCE
+FW-9b4db382da,2026-03-03 19:49:27,192.168.83.9,192.168.83.151,49993,22,TCP,ALLOW,2309,14.53,MEDIUM risk connection related to ssh_failed_login,KNOWN-MEDIUM-00048,1,SSH_BRUTE_FORCE
+FW-622373f766,2026-03-03 20:04:59,8.219.88.10,192.168.83.149,37702,445,TCP,ALLOW,11513,1.67,MEDIUM risk connection related to port_scan,KNOWN-MEDIUM-00061,1,SMB_MULTI_STEP
+FW-80e8cc9ff5,2026-03-03 20:05:27,8.219.88.10,192.168.83.149,48914,445,TCP,ALLOW,337,1.87,MEDIUM risk connection related to smb_exploit_attempt,KNOWN-MEDIUM-00061,1,SMB_MULTI_STEP
+FW-b7c1cd1c41,2026-03-03 20:06:15,8.219.88.10,192.168.83.149,34359,445,TCP,ALLOW,10008,10.49,MEDIUM risk connection related to smb_service_probe,KNOWN-MEDIUM-00061,1,SMB_MULTI_STEP
+FW-84ba5d83ca,2026-03-03 20:07:59,192.168.83.147,192.168.83.151,35932,22,TCP,ALLOW,9419,11.95,MEDIUM risk connection related to ssh_scan,KNOWN-MEDIUM-00044,1,SSH_BRUTE_FORCE
+FW-d16641e10a,2026-03-03 20:08:26,192.168.83.147,192.168.83.151,53905,22,TCP,ALLOW,18521,7.49,MEDIUM risk connection related to ssh_bruteforce_attempt,KNOWN-MEDIUM-00044,1,SSH_BRUTE_FORCE
+FW-ec0da35557,2026-03-03 20:09:29,192.168.83.147,192.168.83.151,39022,22,TCP,ALLOW,11339,4.79,MEDIUM risk connection related to ssh_failed_login,KNOWN-MEDIUM-00044,1,SSH_BRUTE_FORCE
+FW-9ff2dada6f,2026-03-03 20:21:59,192.168.83.147,192.168.83.150,30002,80,TCP,ALLOW,8904,9.54,MEDIUM risk connection related to web_scan,KNOWN-MEDIUM-00046,1,WEB_SQLI_RCE
+FW-f0bf5ca06a,2026-03-03 20:22:26,192.168.83.147,192.168.83.150,42694,80,TCP,ALLOW,9635,4.96,MEDIUM risk connection related to sql_injection_attempt,KNOWN-MEDIUM-00046,1,WEB_SQLI_RCE
+FW-350a0157e2,2026-03-03 20:23:39,192.168.83.147,192.168.83.150,58207,8080,TCP,ALLOW,10722,4.35,MEDIUM risk connection related to web_probe,KNOWN-MEDIUM-00046,1,WEB_SQLI_RCE
+FW-7ae5c43572,2026-03-03 20:28:59,156.245.88.23,192.168.83.150,47987,80,TCP,ALLOW,9731,2.44,MEDIUM risk connection related to web_scan,KNOWN-MEDIUM-00047,1,WEB_SQLI_RCE
+FW-72f659eb20,2026-03-03 20:29:48,156.245.88.23,192.168.83.150,44540,80,TCP,ALLOW,12024,13.13,MEDIUM risk connection related to sql_injection_attempt,KNOWN-MEDIUM-00047,1,WEB_SQLI_RCE
+FW-7fcfe92a91,2026-03-03 20:30:25,156.245.88.23,192.168.83.150,39240,8080,TCP,ALLOW,6271,1.39,MEDIUM risk connection related to web_probe,KNOWN-MEDIUM-00047,1,WEB_SQLI_RCE
+FW-788c935734,2026-03-03 20:42:59,45.77.12.21,192.168.83.149,34220,445,TCP,ALLOW,7862,4.97,MEDIUM risk connection related to port_scan,KNOWN-MEDIUM-00049,1,SMB_MULTI_STEP
+FW-5d6cbac007,2026-03-03 20:43:34,45.77.12.21,192.168.83.149,44586,445,TCP,ALLOW,19472,14.69,MEDIUM risk connection related to smb_exploit_attempt,KNOWN-MEDIUM-00049,1,SMB_MULTI_STEP
+FW-33d0203300,2026-03-03 20:43:59,192.168.83.25,192.168.83.151,39286,22,TCP,ALLOW,3073,11.37,MEDIUM risk connection related to ssh_scan,KNOWN-MEDIUM-00043,1,SSH_BRUTE_FORCE
+FW-fa25e95f52,2026-03-03 20:44:25,45.77.12.21,192.168.83.149,34570,445,TCP,ALLOW,17879,1.96,MEDIUM risk connection related to smb_service_probe,KNOWN-MEDIUM-00049,1,SMB_MULTI_STEP
+FW-0d3e2cb059,2026-03-03 20:44:51,192.168.83.25,192.168.83.151,46785,22,TCP,ALLOW,7886,11.6,MEDIUM risk connection related to ssh_bruteforce_attempt,KNOWN-MEDIUM-00043,1,SSH_BRUTE_FORCE
+FW-d8c1d2f151,2026-03-03 20:44:51,192.168.83.25,192.168.83.151,40953,22,TCP,ALLOW,17733,8.1,MEDIUM risk connection related to ssh_failed_login,KNOWN-MEDIUM-00043,1,SSH_BRUTE_FORCE
+FW-81e28aa8a2,2026-03-03 20:47:59,192.168.83.126,192.168.83.150,48498,80,TCP,ALLOW,16393,8.2,MEDIUM risk connection related to web_scan,KNOWN-MEDIUM-00058,1,WEB_SQLI_RCE
+FW-cbe9145ccf,2026-03-03 20:48:26,192.168.83.126,192.168.83.150,31718,80,TCP,ALLOW,187,13.92,MEDIUM risk connection related to sql_injection_attempt,KNOWN-MEDIUM-00058,1,WEB_SQLI_RCE
+FW-c20b8941d0,2026-03-03 20:49:43,192.168.83.126,192.168.83.150,55755,8080,TCP,ALLOW,8083,3.4,MEDIUM risk connection related to web_probe,KNOWN-MEDIUM-00058,1,WEB_SQLI_RCE
+FW-895f3a0825,2026-03-03 20:49:59,192.168.83.149,192.168.83.151,47687,22,TCP,ALLOW,1224,13.61,MEDIUM risk connection related to ssh_scan,KNOWN-MEDIUM-00050,1,SSH_BRUTE_FORCE
+FW-115f9efdf8,2026-03-03 20:50:33,192.168.83.149,192.168.83.151,54223,22,TCP,ALLOW,2117,5.54,MEDIUM risk connection related to ssh_bruteforce_attempt,KNOWN-MEDIUM-00050,1,SSH_BRUTE_FORCE
+FW-24a2751167,2026-03-03 20:51:17,192.168.83.149,192.168.83.151,41123,22,TCP,ALLOW,13672,9.94,MEDIUM risk connection related to ssh_failed_login,KNOWN-MEDIUM-00050,1,SSH_BRUTE_FORCE
+FW-a06384a189,2026-03-03 20:53:59,192.168.83.132,192.168.83.150,36246,80,TCP,ALLOW,14388,13.6,MEDIUM risk connection related to web_scan,KNOWN-MEDIUM-00059,1,WEB_SQLI_RCE
+FW-5e102e9259,2026-03-03 20:54:46,192.168.83.132,192.168.83.150,31502,80,TCP,ALLOW,9490,7.51,MEDIUM risk connection related to sql_injection_attempt,KNOWN-MEDIUM-00059,1,WEB_SQLI_RCE
+FW-e4869412ba,2026-03-03 20:54:51,192.168.83.132,192.168.83.150,57474,8080,TCP,ALLOW,10111,2.61,MEDIUM risk connection related to web_probe,KNOWN-MEDIUM-00059,1,WEB_SQLI_RCE
+FW-cf87b72af9,2026-03-03 20:54:59,192.168.83.147,192.168.83.149,47262,445,TCP,ALLOW,14937,0.69,MEDIUM risk connection related to port_scan,KNOWN-MEDIUM-00071,1,SMB_MULTI_STEP
+FW-46111c1fe1,2026-03-03 20:55:46,192.168.83.147,192.168.83.149,51255,445,TCP,ALLOW,5802,8.24,MEDIUM risk connection related to smb_exploit_attempt,KNOWN-MEDIUM-00071,1,SMB_MULTI_STEP
+FW-55f6f9448f,2026-03-03 20:56:45,192.168.83.147,192.168.83.149,35866,445,TCP,ALLOW,13061,6.97,MEDIUM risk connection related to smb_service_probe,KNOWN-MEDIUM-00071,1,SMB_MULTI_STEP
+FW-b25e2a9359,2026-03-03 21:11:59,192.168.83.169,192.168.83.150,41105,80,TCP,ALLOW,6571,5.91,MEDIUM risk connection related to web_scan,KNOWN-MEDIUM-00062,1,WEB_SQLI_RCE
+FW-76df1c21c5,2026-03-03 21:12:51,192.168.83.169,192.168.83.150,54605,80,TCP,ALLOW,2644,0.63,MEDIUM risk connection related to sql_injection_attempt,KNOWN-MEDIUM-00062,1,WEB_SQLI_RCE
+FW-3e23371391,2026-03-03 21:13:47,192.168.83.169,192.168.83.150,42058,8080,TCP,ALLOW,7471,10.53,MEDIUM risk connection related to web_probe,KNOWN-MEDIUM-00062,1,WEB_SQLI_RCE
+FW-2d45a726a4,2026-03-03 21:17:59,192.168.83.147,192.168.83.150,57701,80,TCP,ALLOW,11380,3.43,MEDIUM risk connection related to web_scan,KNOWN-MEDIUM-00063,1,WEB_SQLI_RCE
+FW-8db97112ae,2026-03-03 21:18:49,192.168.83.147,192.168.83.150,35067,80,TCP,ALLOW,7450,14.38,MEDIUM risk connection related to sql_injection_attempt,KNOWN-MEDIUM-00063,1,WEB_SQLI_RCE
+FW-ea238786a4,2026-03-03 21:19:41,192.168.83.147,192.168.83.150,51625,8080,TCP,ALLOW,19648,7.51,MEDIUM risk connection related to web_probe,KNOWN-MEDIUM-00063,1,WEB_SQLI_RCE
+FW-3c218cfde4,2026-03-03 21:24:59,8.219.88.10,192.168.83.149,57336,445,TCP,ALLOW,18822,5.5,MEDIUM risk connection related to port_scan,KNOWN-MEDIUM-00055,1,SMB_MULTI_STEP
+FW-de1508eb46,2026-03-03 21:25:37,8.219.88.10,192.168.83.149,53467,445,TCP,ALLOW,10386,9.69,MEDIUM risk connection related to smb_exploit_attempt,KNOWN-MEDIUM-00055,1,SMB_MULTI_STEP
+FW-2846882fa2,2026-03-03 21:26:15,8.219.88.10,192.168.83.149,31197,445,TCP,ALLOW,4113,2.54,MEDIUM risk connection related to smb_service_probe,KNOWN-MEDIUM-00055,1,SMB_MULTI_STEP
+FW-4ff900ff86,2026-03-03 21:31:59,192.168.83.147,192.168.83.149,41581,445,TCP,ALLOW,6919,9.04,MEDIUM risk connection related to port_scan,KNOWN-MEDIUM-00056,1,SMB_MULTI_STEP
+FW-64e4494f85,2026-03-03 21:32:44,192.168.83.147,192.168.83.149,51664,445,TCP,ALLOW,12541,6.89,MEDIUM risk connection related to smb_exploit_attempt,KNOWN-MEDIUM-00056,1,SMB_MULTI_STEP
+FW-739e49801e,2026-03-03 21:32:53,192.168.83.147,192.168.83.149,51206,445,TCP,ALLOW,3454,2.51,MEDIUM risk connection related to smb_service_probe,KNOWN-MEDIUM-00056,1,SMB_MULTI_STEP
+FW-59faa093ad,2026-03-03 21:38:59,202.120.36.11,192.168.83.150,52407,80,TCP,ALLOW,4012,10.22,MEDIUM risk connection related to web_scan,KNOWN-MEDIUM-00057,1,WEB_SQLI_RCE
+FW-6544ff19ab,2026-03-03 21:39:32,202.120.36.11,192.168.83.150,41639,80,TCP,ALLOW,13991,0.11,MEDIUM risk connection related to sql_injection_attempt,KNOWN-MEDIUM-00057,1,WEB_SQLI_RCE
+FW-aa90f2a81e,2026-03-03 21:40:31,202.120.36.11,192.168.83.150,43442,8080,TCP,ALLOW,17563,9.5,MEDIUM risk connection related to web_probe,KNOWN-MEDIUM-00057,1,WEB_SQLI_RCE
+FW-4be8c6c879,2026-03-03 21:55:59,8.219.88.10,192.168.83.151,42544,22,TCP,ALLOW,10365,13.4,MEDIUM risk connection related to ssh_scan,KNOWN-MEDIUM-00052,1,SSH_BRUTE_FORCE
+FW-68ac30c048,2026-03-03 21:56:30,8.219.88.10,192.168.83.151,57994,22,TCP,ALLOW,2048,14.33,MEDIUM risk connection related to ssh_bruteforce_attempt,KNOWN-MEDIUM-00052,1,SSH_BRUTE_FORCE
+FW-c42614f73a,2026-03-03 21:56:57,8.219.88.10,192.168.83.151,47375,22,TCP,ALLOW,12957,3.07,MEDIUM risk connection related to ssh_failed_login,KNOWN-MEDIUM-00052,1,SSH_BRUTE_FORCE
+FW-485115b87b,2026-03-03 21:59:59,192.168.83.147,192.168.83.149,47279,445,TCP,ALLOW,4451,13.27,MEDIUM risk connection related to port_scan,KNOWN-MEDIUM-00070,1,SMB_MULTI_STEP
+FW-6a5e932985,2026-03-03 22:00:52,192.168.83.147,192.168.83.149,42290,445,TCP,ALLOW,3513,6.36,MEDIUM risk connection related to smb_exploit_attempt,KNOWN-MEDIUM-00070,1,SMB_MULTI_STEP
+FW-cc35622c89,2026-03-03 22:00:59,192.168.83.147,192.168.83.149,52465,445,TCP,ALLOW,9963,1.55,MEDIUM risk connection related to smb_service_probe,KNOWN-MEDIUM-00070,1,SMB_MULTI_STEP
+FW-b0cb8532ba,2026-03-03 22:11:59,202.120.36.11,192.168.83.149,32078,445,TCP,ALLOW,3222,5.67,MEDIUM risk connection related to port_scan,KNOWN-MEDIUM-00054,1,SMB_MULTI_STEP
+FW-7287627cc1,2026-03-03 22:12:29,202.120.36.11,192.168.83.149,39531,445,TCP,ALLOW,12785,4.35,MEDIUM risk connection related to smb_exploit_attempt,KNOWN-MEDIUM-00054,1,SMB_MULTI_STEP
+FW-5559ae0bdc,2026-03-03 22:13:17,202.120.36.11,192.168.83.149,43135,445,TCP,ALLOW,5819,10.8,MEDIUM risk connection related to smb_service_probe,KNOWN-MEDIUM-00054,1,SMB_MULTI_STEP
+FW-c7e02b2f17,2026-03-03 22:27:59,103.45.67.89,192.168.83.150,58456,80,TCP,ALLOW,13364,7.77,MEDIUM risk connection related to web_scan,KNOWN-MEDIUM-00064,1,WEB_SQLI_RCE
+FW-41faaecd62,2026-03-03 22:28:44,103.45.67.89,192.168.83.150,50613,80,TCP,ALLOW,2559,12.25,MEDIUM risk connection related to sql_injection_attempt,KNOWN-MEDIUM-00064,1,WEB_SQLI_RCE
+FW-4a20bd4b81,2026-03-03 22:29:47,103.45.67.89,192.168.83.150,56520,8080,TCP,ALLOW,3011,3.41,MEDIUM risk connection related to web_probe,KNOWN-MEDIUM-00064,1,WEB_SQLI_RCE
+FW-5f767d6dc1,2026-03-03 22:34:59,45.77.12.21,192.168.83.151,43654,22,TCP,ALLOW,19261,5.8,MEDIUM risk connection related to ssh_scan,KNOWN-MEDIUM-00065,1,SSH_BRUTE_FORCE
+FW-3720f2eaf3,2026-03-03 22:35:30,45.77.12.21,192.168.83.151,46995,22,TCP,ALLOW,4785,8.32,MEDIUM risk connection related to ssh_bruteforce_attempt,KNOWN-MEDIUM-00065,1,SSH_BRUTE_FORCE
+FW-5c2fddf5ea,2026-03-03 22:36:31,45.77.12.21,192.168.83.151,48310,22,TCP,ALLOW,3969,10.01,MEDIUM risk connection related to ssh_failed_login,KNOWN-MEDIUM-00065,1,SSH_BRUTE_FORCE
+FW-b5f9a5ce9b,2026-03-03 22:59:59,45.77.12.21,192.168.83.151,34207,22,TCP,ALLOW,4441,5.18,MEDIUM risk connection related to ssh_scan,KNOWN-MEDIUM-00060,1,SSH_BRUTE_FORCE
+FW-1e2ecebbf2,2026-03-03 23:00:41,45.77.12.21,192.168.83.151,33491,22,TCP,ALLOW,5624,7.36,MEDIUM risk connection related to ssh_bruteforce_attempt,KNOWN-MEDIUM-00060,1,SSH_BRUTE_FORCE
+FW-e5f9d592ce,2026-03-03 23:01:29,45.77.12.21,192.168.83.151,54453,22,TCP,ALLOW,7297,9.36,MEDIUM risk connection related to ssh_failed_login,KNOWN-MEDIUM-00060,1,SSH_BRUTE_FORCE
+FW-66ea98cdeb,2026-03-03 23:37:59,192.168.83.147,192.168.83.149,40028,445,TCP,ALLOW,13830,1.77,MEDIUM risk connection related to port_scan,KNOWN-MEDIUM-00074,1,SMB_MULTI_STEP
+FW-fd86503e4a,2026-03-03 23:38:38,192.168.83.147,192.168.83.149,32118,445,TCP,ALLOW,6351,6.99,MEDIUM risk connection related to smb_exploit_attempt,KNOWN-MEDIUM-00074,1,SMB_MULTI_STEP
+FW-319a506377,2026-03-03 23:39:29,192.168.83.147,192.168.83.149,36739,445,TCP,ALLOW,7838,14.08,MEDIUM risk connection related to smb_service_probe,KNOWN-MEDIUM-00074,1,SMB_MULTI_STEP
+FW-01cbc891e8,2026-03-03 23:47:59,192.168.83.147,192.168.83.149,33737,445,TCP,ALLOW,4401,7.39,MEDIUM risk connection related to port_scan,KNOWN-MEDIUM-00066,1,SMB_MULTI_STEP
+FW-eb1b316793,2026-03-03 23:48:31,192.168.83.147,192.168.83.149,46375,445,TCP,ALLOW,2959,4.46,MEDIUM risk connection related to smb_exploit_attempt,KNOWN-MEDIUM-00066,1,SMB_MULTI_STEP
+FW-e274f6852f,2026-03-03 23:48:49,192.168.83.147,192.168.83.149,35640,445,TCP,ALLOW,1502,12.18,MEDIUM risk connection related to smb_service_probe,KNOWN-MEDIUM-00066,1,SMB_MULTI_STEP
+FW-317a49b5f6,2026-03-03 23:55:59,45.77.12.21,192.168.83.150,50427,80,TCP,ALLOW,6223,11.79,MEDIUM risk connection related to web_scan,KNOWN-MEDIUM-00067,1,WEB_SQLI_RCE
+FW-f555ffc3e5,2026-03-03 23:56:34,45.77.12.21,192.168.83.150,53822,80,TCP,ALLOW,13897,13.34,MEDIUM risk connection related to sql_injection_attempt,KNOWN-MEDIUM-00067,1,WEB_SQLI_RCE
+FW-6dea148a14,2026-03-03 23:57:03,45.77.12.21,192.168.83.150,37543,8080,TCP,ALLOW,12738,6.14,MEDIUM risk connection related to web_probe,KNOWN-MEDIUM-00067,1,WEB_SQLI_RCE
+FW-23c8fff26c,2026-03-04 00:03:59,185.199.108.153,192.168.83.149,36053,445,TCP,ALLOW,15874,1.01,MEDIUM risk connection related to port_scan,KNOWN-MEDIUM-00068,1,SMB_MULTI_STEP
+FW-98f6e0ca12,2026-03-04 00:04:29,185.199.108.153,192.168.83.149,59386,445,TCP,ALLOW,3677,10.06,MEDIUM risk connection related to smb_exploit_attempt,KNOWN-MEDIUM-00068,1,SMB_MULTI_STEP
+FW-936c58c335,2026-03-04 00:04:57,185.199.108.153,192.168.83.149,41755,445,TCP,ALLOW,13636,8.75,MEDIUM risk connection related to smb_service_probe,KNOWN-MEDIUM-00068,1,SMB_MULTI_STEP
+FW-6416bdb33a,2026-03-04 00:11:59,192.168.83.147,192.168.83.151,41469,22,TCP,ALLOW,7645,1.34,MEDIUM risk connection related to ssh_scan,KNOWN-MEDIUM-00069,1,SSH_BRUTE_FORCE
+FW-c9fb0b59f6,2026-03-04 00:12:39,192.168.83.147,192.168.83.151,45059,22,TCP,ALLOW,10173,7.95,MEDIUM risk connection related to ssh_bruteforce_attempt,KNOWN-MEDIUM-00069,1,SSH_BRUTE_FORCE
+FW-aabc3ad7a7,2026-03-04 00:13:29,192.168.83.147,192.168.83.151,38063,22,TCP,ALLOW,12761,9.03,MEDIUM risk connection related to ssh_failed_login,KNOWN-MEDIUM-00069,1,SSH_BRUTE_FORCE
+FW-00c0d693dc,2026-03-04 00:35:59,192.168.83.147,192.168.83.151,55424,22,TCP,ALLOW,16322,14.56,MEDIUM risk connection related to ssh_scan,KNOWN-MEDIUM-00072,1,SSH_BRUTE_FORCE
+FW-fc8f36361b,2026-03-04 00:36:38,192.168.83.147,192.168.83.151,32767,22,TCP,ALLOW,15691,4.86,MEDIUM risk connection related to ssh_bruteforce_attempt,KNOWN-MEDIUM-00072,1,SSH_BRUTE_FORCE
+FW-81589bdfb6,2026-03-04 00:37:41,192.168.83.147,192.168.83.151,56759,22,TCP,ALLOW,16811,10.55,MEDIUM risk connection related to ssh_failed_login,KNOWN-MEDIUM-00072,1,SSH_BRUTE_FORCE
+FW-9143932d9b,2026-03-04 00:43:59,192.168.83.147,192.168.83.151,45745,22,TCP,ALLOW,9243,1.92,MEDIUM risk connection related to ssh_scan,KNOWN-MEDIUM-00073,1,SSH_BRUTE_FORCE
+FW-ec6f7d640d,2026-03-04 00:44:28,192.168.83.147,192.168.83.151,46961,22,TCP,ALLOW,19415,0.82,MEDIUM risk connection related to ssh_bruteforce_attempt,KNOWN-MEDIUM-00073,1,SSH_BRUTE_FORCE
+FW-d06304ba6d,2026-03-04 00:45:25,192.168.83.147,192.168.83.151,44652,22,TCP,ALLOW,15726,13.89,MEDIUM risk connection related to ssh_failed_login,KNOWN-MEDIUM-00073,1,SSH_BRUTE_FORCE
+FW-651ccc3f47,2026-03-04 00:59:59,192.168.83.88,192.168.83.150,59230,80,TCP,ALLOW,3102,10.64,MEDIUM risk connection related to web_scan,KNOWN-MEDIUM-00075,1,WEB_SQLI_RCE
+FW-f5ccc47ece,2026-03-04 01:00:42,192.168.83.88,192.168.83.150,53216,80,TCP,ALLOW,13888,0.16,MEDIUM risk connection related to sql_injection_attempt,KNOWN-MEDIUM-00075,1,WEB_SQLI_RCE
+FW-4cfd099968,2026-03-04 01:01:05,192.168.83.88,192.168.83.150,44023,8080,TCP,ALLOW,7605,13.56,MEDIUM risk connection related to web_probe,KNOWN-MEDIUM-00075,1,WEB_SQLI_RCE
+FW-57254c20e2,2026-03-04 03:04:59,8.219.88.10,192.168.83.149,48418,445,TCP,DENY,11665,10.61,LOW risk connection related to port_scan,KNOWN-LOW-00085,1,SMB_MULTI_STEP
+FW-621d0a7bb4,2026-03-04 03:05:50,8.219.88.10,192.168.83.149,41772,445,TCP,ALLOW,19184,1.77,LOW risk connection related to smb_service_probe,KNOWN-LOW-00085,1,SMB_MULTI_STEP
+FW-00d8072159,2026-03-04 03:09:59,192.168.83.40,192.168.83.150,57810,80,TCP,ALLOW,13733,14.34,LOW risk connection related to web_scan,KNOWN-LOW-00086,1,WEB_SQLI_RCE
+FW-baece49995,2026-03-04 03:10:24,192.168.83.40,192.168.83.150,43867,8080,TCP,ALLOW,17700,2.56,LOW risk connection related to web_probe,KNOWN-LOW-00086,1,WEB_SQLI_RCE
+FW-d518bc8462,2026-03-04 03:35:59,185.199.108.153,192.168.83.149,39384,445,TCP,DENY,6349,14.85,LOW risk connection related to port_scan,KNOWN-LOW-00076,1,SMB_MULTI_STEP
+FW-bbe3b1dc41,2026-03-04 03:36:49,185.199.108.153,192.168.83.149,34748,445,TCP,ALLOW,16139,1.11,LOW risk connection related to smb_service_probe,KNOWN-LOW-00076,1,SMB_MULTI_STEP
+FW-1b788b8850,2026-03-04 03:41:59,8.219.88.10,192.168.83.149,59554,445,TCP,ALLOW,322,6.15,LOW risk connection related to port_scan,KNOWN-LOW-00077,1,SMB_MULTI_STEP
+FW-ce30cf2f00,2026-03-04 03:42:45,8.219.88.10,192.168.83.149,32392,445,TCP,DENY,13899,3.95,LOW risk connection related to smb_service_probe,KNOWN-LOW-00077,1,SMB_MULTI_STEP
+FW-be71602cf7,2026-03-04 03:47:59,192.168.83.147,192.168.83.149,44417,445,TCP,DENY,1961,2.8,LOW risk connection related to port_scan,KNOWN-LOW-00078,1,SMB_MULTI_STEP
+FW-b3121b5de0,2026-03-04 03:48:35,192.168.83.147,192.168.83.149,31140,445,TCP,ALLOW,12447,5.72,LOW risk connection related to smb_service_probe,KNOWN-LOW-00078,1,SMB_MULTI_STEP
+FW-80613bd27e,2026-03-04 04:17:59,192.168.83.187,192.168.83.151,38829,22,TCP,ALLOW,1020,12.24,LOW risk connection related to ssh_scan,KNOWN-LOW-00083,1,SSH_BRUTE_FORCE
+FW-dd3757eb95,2026-03-04 04:18:51,192.168.83.187,192.168.83.151,37987,22,TCP,ALLOW,13521,14.44,LOW risk connection related to ssh_failed_login,KNOWN-LOW-00083,1,SSH_BRUTE_FORCE
+FW-14312b2024,2026-03-04 04:23:59,77.88.55.10,192.168.83.149,50242,445,TCP,DENY,6581,3.98,LOW risk connection related to port_scan,KNOWN-LOW-00084,1,SMB_MULTI_STEP
+FW-5415f0a629,2026-03-04 04:24:44,77.88.55.10,192.168.83.149,32885,445,TCP,ALLOW,15988,5.59,LOW risk connection related to smb_service_probe,KNOWN-LOW-00084,1,SMB_MULTI_STEP
+FW-c62c57ff10,2026-03-04 04:47:59,192.168.83.188,192.168.83.150,57469,80,TCP,DENY,18155,14.09,LOW risk connection related to web_scan,KNOWN-LOW-00088,1,WEB_SQLI_RCE
+FW-950fdd8af4,2026-03-04 04:48:34,192.168.83.188,192.168.83.150,35400,8080,TCP,ALLOW,3680,9.72,LOW risk connection related to web_probe,KNOWN-LOW-00088,1,WEB_SQLI_RCE
+FW-85650f8c88,2026-03-04 04:59:59,8.219.88.10,192.168.83.150,30653,80,TCP,ALLOW,6766,9.23,LOW risk connection related to web_scan,KNOWN-LOW-00090,1,WEB_SQLI_RCE
+FW-5d16b3b1b7,2026-03-04 05:00:54,8.219.88.10,192.168.83.150,34686,8080,TCP,ALLOW,16576,6.73,LOW risk connection related to web_probe,KNOWN-LOW-00090,1,WEB_SQLI_RCE
+FW-ad917cfe46,2026-03-04 05:26:59,192.168.83.147,192.168.83.150,58225,80,TCP,DENY,15433,3.37,LOW risk connection related to web_scan,KNOWN-LOW-00081,1,WEB_SQLI_RCE
+FW-74e9d9928b,2026-03-04 05:27:42,192.168.83.147,192.168.83.150,34955,8080,TCP,ALLOW,9461,9.24,LOW risk connection related to web_probe,KNOWN-LOW-00081,1,WEB_SQLI_RCE
+FW-cb3c1235cc,2026-03-04 05:33:59,103.45.67.89,192.168.83.149,51813,445,TCP,ALLOW,3273,0.95,LOW risk connection related to port_scan,KNOWN-LOW-00082,1,SMB_MULTI_STEP
+FW-c85f2da1b4,2026-03-04 05:34:44,103.45.67.89,192.168.83.149,33186,445,TCP,ALLOW,6761,9.88,LOW risk connection related to smb_service_probe,KNOWN-LOW-00082,1,SMB_MULTI_STEP
+FW-d819f455ad,2026-03-04 06:08:59,192.168.83.147,192.168.83.151,38570,22,TCP,ALLOW,3607,10.97,LOW risk connection related to ssh_scan,KNOWN-LOW-00087,1,SSH_BRUTE_FORCE
+FW-babb0bb45e,2026-03-04 06:09:35,192.168.83.147,192.168.83.151,47943,22,TCP,ALLOW,14862,0.86,LOW risk connection related to ssh_failed_login,KNOWN-LOW-00087,1,SSH_BRUTE_FORCE
+FW-f245337cbf,2026-03-04 06:31:59,192.168.83.38,192.168.83.151,32376,22,TCP,ALLOW,12961,13.89,LOW risk connection related to ssh_scan,KNOWN-LOW-00079,1,SSH_BRUTE_FORCE
+FW-a490587a59,2026-03-04 06:32:49,192.168.83.38,192.168.83.151,42368,22,TCP,ALLOW,5526,1.75,LOW risk connection related to ssh_failed_login,KNOWN-LOW-00079,1,SSH_BRUTE_FORCE
+FW-e974def391,2026-03-04 06:39:59,192.168.83.240,192.168.83.150,52138,80,TCP,ALLOW,11140,12.38,LOW risk connection related to web_scan,KNOWN-LOW-00080,1,WEB_SQLI_RCE
+FW-361116a976,2026-03-04 06:40:37,192.168.83.240,192.168.83.150,52778,8080,TCP,DENY,9050,8.14,LOW risk connection related to web_probe,KNOWN-LOW-00080,1,WEB_SQLI_RCE
+FW-3260701d85,2026-03-04 07:51:59,192.168.83.136,192.168.83.149,44789,445,TCP,DENY,11878,4.18,LOW risk connection related to port_scan,KNOWN-LOW-00089,1,SMB_MULTI_STEP
+FW-2a7bba2fd7,2026-03-04 07:52:49,192.168.83.136,192.168.83.149,53427,445,TCP,ALLOW,13199,9.47,LOW risk connection related to smb_service_probe,KNOWN-LOW-00089,1,SMB_MULTI_STEP
+FW-712de757a7,2026-03-04 08:11:00,202.120.36.11,192.168.83.160,50567,443,TCP,ALLOW,12765,13.82,Repeated HTTPS access with uncommon user behavior,UNKNOWN-00001,1,LOW_AND_SLOW_CROSS_HOST
+FW-60a9b1c2f1,2026-03-04 08:13:30,192.168.83.160,192.168.83.151,51676,3306,TCP,ALLOW,4666,8.48,Cross-host database connection from compromised host,UNKNOWN-00001,1,LOW_AND_SLOW_CROSS_HOST
+FW-c700084f41,2026-03-04 08:22:00,8.219.88.10,192.168.83.160,48343,443,TCP,ALLOW,367,4.86,Repeated HTTPS access with uncommon user behavior,UNKNOWN-00002,1,LOW_AND_SLOW_CROSS_HOST
+FW-40f5503b73,2026-03-04 08:24:30,192.168.83.160,192.168.83.151,44715,3306,TCP,ALLOW,9920,2.5,Cross-host database connection from compromised host,UNKNOWN-00002,1,LOW_AND_SLOW_CROSS_HOST
+FW-f38ee9b6dc,2026-03-04 08:33:00,103.45.67.89,192.168.83.160,59646,443,TCP,ALLOW,7663,1.56,Repeated HTTPS access with uncommon user behavior,UNKNOWN-00003,1,LOW_AND_SLOW_CROSS_HOST
+FW-c76391a3fb,2026-03-04 08:35:30,192.168.83.160,192.168.83.151,46294,3306,TCP,ALLOW,19977,3.47,Cross-host database connection from compromised host,UNKNOWN-00003,1,LOW_AND_SLOW_CROSS_HOST
+FW-47594c0ee1,2026-03-04 08:44:00,45.77.12.21,192.168.83.160,35224,443,TCP,ALLOW,16369,11.78,Repeated HTTPS access with uncommon user behavior,UNKNOWN-00004,1,LOW_AND_SLOW_CROSS_HOST
+FW-f682b80de6,2026-03-04 08:46:30,192.168.83.160,192.168.83.151,43055,3306,TCP,ALLOW,6821,11.38,Cross-host database connection from compromised host,UNKNOWN-00004,1,LOW_AND_SLOW_CROSS_HOST
+FW-cdd10239eb,2026-03-04 08:55:00,185.199.108.153,192.168.83.160,50773,443,TCP,ALLOW,12600,7.25,Repeated HTTPS access with uncommon user behavior,UNKNOWN-00005,1,LOW_AND_SLOW_CROSS_HOST
+FW-4ca35c7d40,2026-03-04 08:57:30,192.168.83.160,192.168.83.151,54275,3306,TCP,ALLOW,19960,8.1,Cross-host database connection from compromised host,UNKNOWN-00005,1,LOW_AND_SLOW_CROSS_HOST
+FW-3d469c680a,2026-03-04 09:06:00,185.199.108.153,192.168.83.160,38127,443,TCP,ALLOW,7613,11.84,Repeated HTTPS access with uncommon user behavior,UNKNOWN-00006,1,LOW_AND_SLOW_CROSS_HOST
+FW-14a36c21a9,2026-03-04 09:08:30,192.168.83.160,192.168.83.151,43824,3306,TCP,ALLOW,2789,6.77,Cross-host database connection from compromised host,UNKNOWN-00006,1,LOW_AND_SLOW_CROSS_HOST
+FW-15b5d7ce7a,2026-03-04 09:17:00,103.45.67.89,192.168.83.160,50143,443,TCP,ALLOW,2057,4.71,Repeated HTTPS access with uncommon user behavior,UNKNOWN-00007,1,LOW_AND_SLOW_CROSS_HOST
+FW-40f6a9da17,2026-03-04 09:19:30,192.168.83.160,192.168.83.151,58933,3306,TCP,ALLOW,2743,13.17,Cross-host database connection from compromised host,UNKNOWN-00007,1,LOW_AND_SLOW_CROSS_HOST
+FW-1c96f30f95,2026-03-04 09:28:00,8.219.88.10,192.168.83.160,51978,443,TCP,ALLOW,8317,6.22,Repeated HTTPS access with uncommon user behavior,UNKNOWN-00008,1,LOW_AND_SLOW_CROSS_HOST
+FW-2021aac551,2026-03-04 09:30:30,192.168.83.160,192.168.83.151,57956,3306,TCP,ALLOW,14167,9.75,Cross-host database connection from compromised host,UNKNOWN-00008,1,LOW_AND_SLOW_CROSS_HOST
+FW-72f3b60413,2026-03-04 09:39:00,202.120.36.11,192.168.83.160,54250,443,TCP,ALLOW,7916,7.39,Repeated HTTPS access with uncommon user behavior,UNKNOWN-00009,1,LOW_AND_SLOW_CROSS_HOST
+FW-1792500222,2026-03-04 09:41:30,192.168.83.160,192.168.83.151,50817,3306,TCP,ALLOW,18274,5.85,Cross-host database connection from compromised host,UNKNOWN-00009,1,LOW_AND_SLOW_CROSS_HOST
+FW-c6f30a2a24,2026-03-04 09:50:00,202.120.36.11,192.168.83.160,56957,443,TCP,ALLOW,14508,8.66,Repeated HTTPS access with uncommon user behavior,UNKNOWN-00010,1,LOW_AND_SLOW_CROSS_HOST
+FW-86238093e1,2026-03-04 09:52:30,192.168.83.160,192.168.83.151,58450,3306,TCP,ALLOW,8571,10.56,Cross-host database connection from compromised host,UNKNOWN-00010,1,LOW_AND_SLOW_CROSS_HOST
+FW-2588736ee9,2026-03-04 10:01:00,8.219.88.10,192.168.83.160,55807,443,TCP,ALLOW,18799,12.29,Repeated HTTPS access with uncommon user behavior,UNKNOWN-00011,1,LOW_AND_SLOW_CROSS_HOST
+FW-ae23f81b22,2026-03-04 10:03:30,192.168.83.160,192.168.83.151,57258,3306,TCP,ALLOW,13910,2.39,Cross-host database connection from compromised host,UNKNOWN-00011,1,LOW_AND_SLOW_CROSS_HOST
+FW-12082ea18a,2026-03-04 10:12:00,8.219.88.10,192.168.83.160,48668,443,TCP,ALLOW,13573,11.83,Repeated HTTPS access with uncommon user behavior,UNKNOWN-00012,1,LOW_AND_SLOW_CROSS_HOST
+FW-892329d49d,2026-03-04 10:14:30,192.168.83.160,192.168.83.151,45866,3306,TCP,ALLOW,4047,7.21,Cross-host database connection from compromised host,UNKNOWN-00012,1,LOW_AND_SLOW_CROSS_HOST
+FW-b87a831fb7,2026-03-04 10:23:00,45.77.12.21,192.168.83.160,37294,443,TCP,ALLOW,17781,12.33,Repeated HTTPS access with uncommon user behavior,UNKNOWN-00013,1,LOW_AND_SLOW_CROSS_HOST
+FW-df768f8a6c,2026-03-04 10:25:30,192.168.83.160,192.168.83.151,41734,3306,TCP,ALLOW,11134,13.38,Cross-host database connection from compromised host,UNKNOWN-00013,1,LOW_AND_SLOW_CROSS_HOST
+FW-60c3d13dd8,2026-03-04 10:34:00,185.199.108.153,192.168.83.160,36868,443,TCP,ALLOW,11269,12.42,Repeated HTTPS access with uncommon user behavior,UNKNOWN-00014,1,LOW_AND_SLOW_CROSS_HOST
+FW-a7547ee31d,2026-03-04 10:36:30,192.168.83.160,192.168.83.151,38281,3306,TCP,ALLOW,4153,13.41,Cross-host database connection from compromised host,UNKNOWN-00014,1,LOW_AND_SLOW_CROSS_HOST
+FW-2babe9aef4,2026-03-04 10:45:00,156.245.88.23,192.168.83.160,46276,443,TCP,ALLOW,15050,12.92,Repeated HTTPS access with uncommon user behavior,UNKNOWN-00015,1,LOW_AND_SLOW_CROSS_HOST
+FW-6f73ae04f1,2026-03-04 10:47:30,192.168.83.160,192.168.83.151,50814,3306,TCP,ALLOW,10773,2.51,Cross-host database connection from compromised host,UNKNOWN-00015,1,LOW_AND_SLOW_CROSS_HOST
+FW-f3e65fdc35,2026-03-04 10:56:00,77.88.55.10,192.168.83.160,53998,443,TCP,ALLOW,14417,6.91,Repeated HTTPS access with uncommon user behavior,UNKNOWN-00016,1,LOW_AND_SLOW_CROSS_HOST
+FW-e942b1760f,2026-03-04 10:58:30,192.168.83.160,192.168.83.151,52670,3306,TCP,ALLOW,13252,9.34,Cross-host database connection from compromised host,UNKNOWN-00016,1,LOW_AND_SLOW_CROSS_HOST
+FW-7661870b3b,2026-03-04 11:07:00,103.45.67.89,192.168.83.160,48479,443,TCP,ALLOW,9475,14.05,Repeated HTTPS access with uncommon user behavior,UNKNOWN-00017,1,LOW_AND_SLOW_CROSS_HOST
+FW-1fe9d20307,2026-03-04 11:09:30,192.168.83.160,192.168.83.151,54246,3306,TCP,ALLOW,1589,1.46,Cross-host database connection from compromised host,UNKNOWN-00017,1,LOW_AND_SLOW_CROSS_HOST
+FW-0d1097db2c,2026-03-04 11:18:00,156.245.88.23,192.168.83.160,46538,443,TCP,ALLOW,681,1.23,Repeated HTTPS access with uncommon user behavior,UNKNOWN-00018,1,LOW_AND_SLOW_CROSS_HOST
+FW-a358ed622e,2026-03-04 11:20:30,192.168.83.160,192.168.83.151,57216,3306,TCP,ALLOW,19149,3.45,Cross-host database connection from compromised host,UNKNOWN-00018,1,LOW_AND_SLOW_CROSS_HOST
+FW-567fde364d,2026-03-04 11:29:00,103.45.67.89,192.168.83.160,30308,443,TCP,ALLOW,3401,13.25,Repeated HTTPS access with uncommon user behavior,UNKNOWN-00019,1,LOW_AND_SLOW_CROSS_HOST
+FW-2a6d7c1b5d,2026-03-04 11:31:30,192.168.83.160,192.168.83.151,44972,3306,TCP,ALLOW,18484,4.07,Cross-host database connection from compromised host,UNKNOWN-00019,1,LOW_AND_SLOW_CROSS_HOST
+FW-9ad97a1a99,2026-03-04 11:40:00,8.219.88.10,192.168.83.160,30804,443,TCP,ALLOW,18413,9.72,Repeated HTTPS access with uncommon user behavior,UNKNOWN-00020,1,LOW_AND_SLOW_CROSS_HOST
+FW-04e5c2978e,2026-03-04 11:42:30,192.168.83.160,192.168.83.151,32475,3306,TCP,ALLOW,688,0.56,Cross-host database connection from compromised host,UNKNOWN-00020,1,LOW_AND_SLOW_CROSS_HOST
+FW-5cc755b3a4,2026-03-04 11:51:00,8.219.88.10,192.168.83.160,33258,443,TCP,ALLOW,3733,10.77,Repeated HTTPS access with uncommon user behavior,UNKNOWN-00021,1,LOW_AND_SLOW_CROSS_HOST
+FW-0b79b397c8,2026-03-04 11:53:30,192.168.83.160,192.168.83.151,31549,3306,TCP,ALLOW,4955,0.19,Cross-host database connection from compromised host,UNKNOWN-00021,1,LOW_AND_SLOW_CROSS_HOST
+FW-243b635235,2026-03-04 12:02:00,8.219.88.10,192.168.83.160,48850,443,TCP,ALLOW,12917,10.88,Repeated HTTPS access with uncommon user behavior,UNKNOWN-00022,1,LOW_AND_SLOW_CROSS_HOST
+FW-523fa74eca,2026-03-04 12:04:30,192.168.83.160,192.168.83.151,47024,3306,TCP,ALLOW,19717,6.81,Cross-host database connection from compromised host,UNKNOWN-00022,1,LOW_AND_SLOW_CROSS_HOST
+FW-fd738ff9f9,2026-03-04 12:13:00,77.88.55.10,192.168.83.160,45881,443,TCP,ALLOW,2799,7.95,Repeated HTTPS access with uncommon user behavior,UNKNOWN-00023,1,LOW_AND_SLOW_CROSS_HOST
+FW-fbe5c4afd1,2026-03-04 12:15:30,192.168.83.160,192.168.83.151,47687,3306,TCP,ALLOW,7875,10.48,Cross-host database connection from compromised host,UNKNOWN-00023,1,LOW_AND_SLOW_CROSS_HOST
+FW-ad4bad6dcf,2026-03-04 12:24:00,8.219.88.10,192.168.83.160,49493,443,TCP,ALLOW,6199,5.21,Repeated HTTPS access with uncommon user behavior,UNKNOWN-00024,1,LOW_AND_SLOW_CROSS_HOST
+FW-fa48028c27,2026-03-04 12:26:30,192.168.83.160,192.168.83.151,59525,3306,TCP,ALLOW,10804,0.69,Cross-host database connection from compromised host,UNKNOWN-00024,1,LOW_AND_SLOW_CROSS_HOST
+FW-ea06898b00,2026-03-04 12:35:00,45.77.12.21,192.168.83.160,36675,443,TCP,ALLOW,16940,2.01,Repeated HTTPS access with uncommon user behavior,UNKNOWN-00025,1,LOW_AND_SLOW_CROSS_HOST
+FW-c206ec8971,2026-03-04 12:37:30,192.168.83.160,192.168.83.151,31388,3306,TCP,ALLOW,14573,0.7,Cross-host database connection from compromised host,UNKNOWN-00025,1,LOW_AND_SLOW_CROSS_HOST
+FW-6148b71cdd,2026-03-04 12:46:00,156.245.88.23,192.168.83.160,31542,443,TCP,ALLOW,1007,12.86,Repeated HTTPS access with uncommon user behavior,UNKNOWN-00026,1,LOW_AND_SLOW_CROSS_HOST
+FW-d3723b117f,2026-03-04 12:48:30,192.168.83.160,192.168.83.151,30921,3306,TCP,ALLOW,2474,5.6,Cross-host database connection from compromised host,UNKNOWN-00026,1,LOW_AND_SLOW_CROSS_HOST
+FW-b8b032dc33,2026-03-04 12:57:00,103.45.67.89,192.168.83.160,48631,443,TCP,ALLOW,8959,0.18,Repeated HTTPS access with uncommon user behavior,UNKNOWN-00027,1,LOW_AND_SLOW_CROSS_HOST
+FW-ba29f175fd,2026-03-04 12:59:30,192.168.83.160,192.168.83.151,55919,3306,TCP,ALLOW,19649,1.09,Cross-host database connection from compromised host,UNKNOWN-00027,1,LOW_AND_SLOW_CROSS_HOST
+FW-75ad072ad8,2026-03-04 13:08:00,77.88.55.10,192.168.83.160,52030,443,TCP,ALLOW,14601,10.39,Repeated HTTPS access with uncommon user behavior,UNKNOWN-00028,1,LOW_AND_SLOW_CROSS_HOST
+FW-87b7b46118,2026-03-04 13:10:30,192.168.83.160,192.168.83.151,48116,3306,TCP,ALLOW,16100,8.79,Cross-host database connection from compromised host,UNKNOWN-00028,1,LOW_AND_SLOW_CROSS_HOST
+FW-3bf486a0d0,2026-03-04 13:19:00,156.245.88.23,192.168.83.160,49247,443,TCP,ALLOW,19549,13.29,Repeated HTTPS access with uncommon user behavior,UNKNOWN-00029,1,LOW_AND_SLOW_CROSS_HOST
+FW-1600a3539e,2026-03-04 13:21:30,192.168.83.160,192.168.83.151,42082,3306,TCP,ALLOW,472,4.07,Cross-host database connection from compromised host,UNKNOWN-00029,1,LOW_AND_SLOW_CROSS_HOST
+FW-d0cc65ef12,2026-03-04 13:30:00,77.88.55.10,192.168.83.160,31865,443,TCP,ALLOW,1547,5.52,Repeated HTTPS access with uncommon user behavior,UNKNOWN-00030,1,LOW_AND_SLOW_CROSS_HOST
+FW-8322691024,2026-03-04 13:32:30,192.168.83.160,192.168.83.151,40592,3306,TCP,ALLOW,517,7.48,Cross-host database connection from compromised host,UNKNOWN-00030,1,LOW_AND_SLOW_CROSS_HOST
+FW-a3febab77f,2026-03-04 13:41:00,8.219.88.10,192.168.83.160,42563,443,TCP,ALLOW,6636,0.33,Repeated HTTPS access with uncommon user behavior,UNKNOWN-00031,1,LOW_AND_SLOW_CROSS_HOST
+FW-0e4261f221,2026-03-04 13:43:30,192.168.83.160,192.168.83.151,51666,3306,TCP,ALLOW,349,10.67,Cross-host database connection from compromised host,UNKNOWN-00031,1,LOW_AND_SLOW_CROSS_HOST

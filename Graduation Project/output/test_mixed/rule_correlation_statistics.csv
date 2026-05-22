@@ -1,0 +1,2 @@
+﻿dataset,total_fused_events,candidate_chain_count,rule_attack_chain_count,high_risk_chain_count,medium_risk_chain_count,low_risk_chain_count,avg_rule_confidence,avg_stage_score,avg_keyword_score,avg_risk_score,attack_chain_count_for_evaluation,normal_chain_count_for_evaluation
+test_mixed,1035,133,101,73,23,5,0.7475,0.854,0.5655,0.8019,101,0

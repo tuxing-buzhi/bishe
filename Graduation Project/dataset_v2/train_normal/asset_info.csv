@@ -1,0 +1,6 @@
+﻿asset_id,ip,hostname,os,asset_type,importance,open_ports,vulnerabilities
+Windows7漏洞主机,192.168.83.149,win7-victim,Windows 7,漏洞测试服务器,5,"135,139,445,3389,80","MS17-010,CVE-2017-0144"
+Web服务器,192.168.83.150,web-server,Ubuntu 20.04,Web应用服务器,4,"22,80,443,8080","SQL Injection,Weak Password"
+数据库服务器,192.168.83.151,db-server,CentOS 7,数据库服务器,5,"22,3306",Weak Password
+安全网关,192.168.83.1,opnsense-gateway,OPNsense,防火墙网关,5,"53,80,443",
+办公终端,192.168.83.160,office-pc,Windows 10,办公主机,2,"135,139,445",
